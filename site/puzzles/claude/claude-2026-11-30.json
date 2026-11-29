@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-11-30",
+  "date": "2026-11-30",
+  "series": "claude",
+  "title": "Checkout Time",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "....#....#.....",
+    "....#....#.....",
+    "....#....#.....",
+    "............###",
+    "...#...#.......",
+    "#....#.....#...",
+    "#.....#...#....",
+    "###.........###",
+    "....#...#.....#",
+    "...#.....#....#",
+    ".......#...#...",
+    "###............",
+    ".....#....#....",
+    ".....#....#....",
+    ".....#....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:oVHv1bCxlVH44HOKBwUUvA0qF78tKxoRzcu8BLBFdR3L1JOQVf33CaN3HWfXBng1+9nvwkbHXwU8WvXOrGj96FclknjzolrWOJy35U+wbS7zUhH8BhBbMz/SbvUEPkBAkHtuGh7xwnLy27lixr+rsB83EPJfNSc64RP38xvlXW+oZRgiuwyU4JG0L+DQfPuVBEgSHJEJVEv9HZBBhl1HZVoj+y/o4vI3SfI0QzcNBfr33qKkei5OxT/jbCutUWtZyVh50riUKdT23ovyQrfv+hOYUmr8cL2u13dk76W00f/W",
+  "checksum": "84073732",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Cash machines, for short"
+      },
+      {
+        "num": 5,
+        "clue": "Tennis match segments"
+      },
+      {
+        "num": 9,
+        "clue": "Stitched lines on a shirt"
+      },
+      {
+        "num": 14,
+        "clue": "Get together"
+      },
+      {
+        "num": 15,
+        "clue": "Waterproof cover for a woodpile"
+      },
+      {
+        "num": 16,
+        "clue": "Nintendo plumber in a red cap"
+      },
+      {
+        "num": 17,
+        "clue": "Skin woe for many teens"
+      },
+      {
+        "num": 18,
+        "clue": "Great Lake that borders Ohio"
+      },
+      {
+        "num": 19,
+        "clue": "Regions or zones"
+      },
+      {
+        "num": 20,
+        "clue": "Online basket that holds items before you pay"
+      },
+      {
+        "num": 23,
+        "clue": "Polite title for a knight"
+      },
+      {
+        "num": 24,
+        "clue": "Number before two"
+      },
+      {
+        "num": 25,
+        "clue": "Narrow strip of land like Panama"
+      },
+      {
+        "num": 29,
+        "clue": "Hearing organs"
+      },
+      {
+        "num": 31,
+        "clue": "Flat boats for river trips"
+      },
+      {
+        "num": 33,
+        "clue": "Yoko who married John Lennon"
+      },
+      {
+        "num": 34,
+        "clue": "Shine on a polished surface"
+      },
+      {
+        "num": 36,
+        "clue": "Evergreen often used as a Christmas tree"
+      },
+      {
+        "num": 37,
+        "clue": "Big light in the night sky"
+      },
+      {
+        "num": 38,
+        "clue": "Discount you type in at checkout"
+      },
+      {
+        "num": 41,
+        "clue": "Blue birds"
+      },
+      {
+        "num": 44,
+        "clue": "Uncle, in Spanish"
+      },
+      {
+        "num": 45,
+        "clue": "From that time on"
+      },
+      {
+        "num": 48,
+        "clue": "Be in debt"
+      },
+      {
+        "num": 49,
+        "clue": "Scenic view"
+      },
+      {
+        "num": 51,
+        "clue": "U.S. island territory in the Pacific"
+      },
+      {
+        "num": 52,
+        "clue": "Beg earnestly"
+      },
+      {
+        "num": 54,
+        "clue": "Greek letter after sigma"
+      },
+      {
+        "num": 56,
+        "clue": "Brazil's ___ de Janeiro"
+      },
+      {
+        "num": 58,
+        "clue": "Delivery at no extra cost"
+      },
+      {
+        "num": 61,
+        "clue": "Subway system in Paris"
+      },
+      {
+        "num": 64,
+        "clue": "Tiny bit of matter"
+      },
+      {
+        "num": 65,
+        "clue": "Ride-hailing app"
+      },
+      {
+        "num": 66,
+        "clue": "Constellation with a famous belt"
+      },
+      {
+        "num": 67,
+        "clue": "Capital of Italy"
+      },
+      {
+        "num": 68,
+        "clue": "Solitary, like a ___ wolf"
+      },
+      {
+        "num": 69,
+        "clue": "Food from heaven, in the Bible"
+      },
+      {
+        "num": 70,
+        "clue": "Drove too fast"
+      },
+      {
+        "num": 71,
+        "clue": "Places down"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Gather a lot of"
+      },
+      {
+        "num": 2,
+        "clue": "Computer whizzes"
+      },
+      {
+        "num": 3,
+        "clue": "Candleholder lit during Hanukkah"
+      },
+      {
+        "num": 4,
+        "clue": "Stair"
+      },
+      {
+        "num": 5,
+        "clue": "Big beer mug"
+      },
+      {
+        "num": 6,
+        "clue": "Person who brings home a paycheck"
+      },
+      {
+        "num": 7,
+        "clue": "Math class with sines and cosines, for short"
+      },
+      {
+        "num": 8,
+        "clue": "Precise and detailed"
+      },
+      {
+        "num": 9,
+        "clue": "Brains or intelligence"
+      },
+      {
+        "num": 10,
+        "clue": "Our planet"
+      },
+      {
+        "num": 11,
+        "clue": "\"You ___ here\" (mall map label)"
+      },
+      {
+        "num": 12,
+        "clue": "Soccer star Hamm"
+      },
+      {
+        "num": 13,
+        "clue": "Distress signal"
+      },
+      {
+        "num": 21,
+        "clue": "Fake who just acts cool"
+      },
+      {
+        "num": 22,
+        "clue": "Houston baseball team"
+      },
+      {
+        "num": 26,
+        "clue": "Sound a cow makes"
+      },
+      {
+        "num": 27,
+        "clue": "Card game where you shout its name"
+      },
+      {
+        "num": 28,
+        "clue": "Male child"
+      },
+      {
+        "num": 30,
+        "clue": "Gym exercise counts"
+      },
+      {
+        "num": 32,
+        "clue": "Underway, as a plan"
+      },
+      {
+        "num": 35,
+        "clue": "Spot or observe"
+      },
+      {
+        "num": 37,
+        "clue": "List of dishes at a restaurant"
+      },
+      {
+        "num": 39,
+        "clue": "Gets wrong when listening"
+      },
+      {
+        "num": 40,
+        "clue": "Unearth"
+      },
+      {
+        "num": 41,
+        "clue": "Work you get paid for"
+      },
+      {
+        "num": 42,
+        "clue": "Wonder and amazement"
+      },
+      {
+        "num": 43,
+        "clue": "Opposite of no"
+      },
+      {
+        "num": 46,
+        "clue": "North American reindeer"
+      },
+      {
+        "num": 47,
+        "clue": "Distinguished and respected"
+      },
+      {
+        "num": 49,
+        "clue": "Shakespeare's city of two feuding families"
+      },
+      {
+        "num": 50,
+        "clue": "Not out, as on a snow day"
+      },
+      {
+        "num": 53,
+        "clue": "Zac of \"High School Musical\""
+      },
+      {
+        "num": 55,
+        "clue": "Pointed at a target"
+      },
+      {
+        "num": 57,
+        "clue": "Shrek and his kind"
+      },
+      {
+        "num": 59,
+        "clue": "Octagonal sign's message"
+      },
+      {
+        "num": 60,
+        "clue": "Bits in orange juice"
+      },
+      {
+        "num": 61,
+        "clue": "Mother"
+      },
+      {
+        "num": 62,
+        "clue": "Long period of history"
+      },
+      {
+        "num": 63,
+        "clue": "Metal in a can"
+      }
+    ]
+  },
+  "theme": "Online shopping on Cyber Monday",
+  "publishedAt": "2026-11-29T20:10:29.696Z"
+}

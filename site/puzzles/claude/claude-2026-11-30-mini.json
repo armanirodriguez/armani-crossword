@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-11-30-mini",
+  "date": "2026-11-30",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Point and Click",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:ebykTmJvWvqCBM0z9lIDEgWDYmtYMtyecA==",
+  "checksum": "3283c257",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Bills and coins"
+      },
+      {
+        "num": 5,
+        "clue": "Jolly man in a red suit"
+      },
+      {
+        "num": 6,
+        "clue": "What you place when you click \"Buy now\""
+      },
+      {
+        "num": 7,
+        "clue": "Feeling like there's nothing to do"
+      },
+      {
+        "num": 8,
+        "clue": "Snow day ride down a hill"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Holiday song sung door to door"
+      },
+      {
+        "num": 2,
+        "clue": "Tennis great Agassi"
+      },
+      {
+        "num": 3,
+        "clue": "Knight's horse"
+      },
+      {
+        "num": 4,
+        "clue": "Not easy"
+      },
+      {
+        "num": 5,
+        "clue": "Cries loudly"
+      }
+    ]
+  },
+  "theme": "Online shopping on Cyber Monday",
+  "publishedAt": "2026-11-29T20:10:29.366Z"
+}

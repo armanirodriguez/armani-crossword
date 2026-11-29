@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-11-30-midi",
+  "date": "2026-11-30",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Shop Talk",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....##...",
+    "....#....",
+    ".........",
+    "...#....#",
+    "###...###",
+    "#....#...",
+    ".........",
+    "....#....",
+    "...##...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:7KAfO0viqgJl0gDiKmszD/uUAv7Ed5TyvCmxwh412nnF1OjzcLVY07hggMk95+lpT5PD5JXfkptdtX1UGaoVBLAgpfrNcZuZQENeNFf/1+sq",
+  "checksum": "44e20cd3",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "North ___ (where Santa lives)"
+      },
+      {
+        "num": 5,
+        "clue": "Finish"
+      },
+      {
+        "num": 8,
+        "clue": "Wading bird with a curved bill"
+      },
+      {
+        "num": 9,
+        "clue": "Metric unit of weight"
+      },
+      {
+        "num": 10,
+        "clue": "Plastic presents loaded with store credit"
+      },
+      {
+        "num": 12,
+        "clue": "Look at"
+      },
+      {
+        "num": 13,
+        "clue": "Mona ___ (da Vinci painting)"
+      },
+      {
+        "num": 14,
+        "clue": "Harry Potter's friend Weasley"
+      },
+      {
+        "num": 15,
+        "clue": "Worry"
+      },
+      {
+        "num": 17,
+        "clue": "Faucet"
+      },
+      {
+        "num": 20,
+        "clue": "Super-short online deal event"
+      },
+      {
+        "num": 22,
+        "clue": "Worm on a fishing hook"
+      },
+      {
+        "num": 23,
+        "clue": "Love, in Spanish"
+      },
+      {
+        "num": 24,
+        "clue": "Small country hotel"
+      },
+      {
+        "num": 25,
+        "clue": "Seven days"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Farm animals that oink"
+      },
+      {
+        "num": 2,
+        "clue": "Theater award for off-Broadway shows"
+      },
+      {
+        "num": 3,
+        "clue": "Board game with spinning wheel and little cars"
+      },
+      {
+        "num": 4,
+        "clue": "Abbr. on a business sign before a year"
+      },
+      {
+        "num": 5,
+        "clue": "Makes a mistake"
+      },
+      {
+        "num": 6,
+        "clue": "Nothing at all"
+      },
+      {
+        "num": 7,
+        "clue": "Private social media messages, for short"
+      },
+      {
+        "num": 9,
+        "clue": "Opposite of loss"
+      },
+      {
+        "num": 11,
+        "clue": "Fabric"
+      },
+      {
+        "num": 14,
+        "clue": "Take a break"
+      },
+      {
+        "num": 15,
+        "clue": "Caramel custard dessert"
+      },
+      {
+        "num": 16,
+        "clue": "Reason to bring an umbrella"
+      },
+      {
+        "num": 17,
+        "clue": "Not wild"
+      },
+      {
+        "num": 18,
+        "clue": "Soothing plant gel for sunburn"
+      },
+      {
+        "num": 19,
+        "clue": "Job benefit"
+      },
+      {
+        "num": 20,
+        "clue": "J. Edgar Hoover's agency, for short"
+      },
+      {
+        "num": 21,
+        "clue": "Tool with teeth"
+      }
+    ]
+  },
+  "theme": "Online shopping on Cyber Monday",
+  "publishedAt": "2026-11-29T20:10:29.514Z"
+}
