@@ -1,0 +1,155 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-01-midi",
+  "date": "2026-12-01",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Playground Rules",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "...##....",
+    "....#....",
+    "....#....",
+    ".........",
+    "###...###",
+    ".........",
+    "....#....",
+    "....#....",
+    "....##..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:dREc2Csyo4KY4Q4qmnYN4yNVXMm5pm/L2bpSwmm+tRdHhGwL+ceL6R3pI6YbXSpagsZeaoSP49tiGNDeoL3sDCjErwDwG8bdIrl67wMSIIGX",
+  "checksum": "1b92af8a",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Needle's opening"
+      },
+      {
+        "num": 4,
+        "clue": "Chowder ingredient"
+      },
+      {
+        "num": 8,
+        "clue": "___ list (errand rundown)"
+      },
+      {
+        "num": 10,
+        "clue": "Angel's ring"
+      },
+      {
+        "num": 11,
+        "clue": "Short video snippet"
+      },
+      {
+        "num": 12,
+        "clue": "Stratford-upon-___"
+      },
+      {
+        "num": 13,
+        "clue": "Pass-it-fast circle game, or a touchy issue nobody wants to handle"
+      },
+      {
+        "num": 15,
+        "clue": "Hockey great Bobby"
+      },
+      {
+        "num": 16,
+        "clue": "Sidewalk-squares pastime, or to bounce from place to place"
+      },
+      {
+        "num": 22,
+        "clue": "Purple berry in smoothie bowls"
+      },
+      {
+        "num": 23,
+        "clue": "Honolulu's island"
+      },
+      {
+        "num": 24,
+        "clue": "Slender"
+      },
+      {
+        "num": 25,
+        "clue": "Castle's water barrier"
+      },
+      {
+        "num": 26,
+        "clue": "Track on an album"
+      },
+      {
+        "num": 27,
+        "clue": "Brother's sibling, informally"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Engrave"
+      },
+      {
+        "num": 2,
+        "clue": "\"You only live once,\" as a hashtag"
+      },
+      {
+        "num": 3,
+        "clue": "Revise"
+      },
+      {
+        "num": 4,
+        "clue": "Online spot for group talk"
+      },
+      {
+        "num": 5,
+        "clue": "Volcano output"
+      },
+      {
+        "num": 6,
+        "clue": "Tons"
+      },
+      {
+        "num": 7,
+        "clue": "Not stereo"
+      },
+      {
+        "num": 9,
+        "clue": "Rival, as teams"
+      },
+      {
+        "num": 14,
+        "clue": "Tolkien brute"
+      },
+      {
+        "num": 16,
+        "clue": "Fedoras and berets"
+      },
+      {
+        "num": 17,
+        "clue": "Eight, in Spanish"
+      },
+      {
+        "num": 18,
+        "clue": "Real nuisance"
+      },
+      {
+        "num": 19,
+        "clue": "New Mexico art town"
+      },
+      {
+        "num": 20,
+        "clue": "Spiced tea"
+      },
+      {
+        "num": 21,
+        "clue": "Simple shelters"
+      }
+    ]
+  },
+  "theme": "Playground games that double as everyday expressions",
+  "publishedAt": "2026-11-30T20:12:51.959Z"
+}

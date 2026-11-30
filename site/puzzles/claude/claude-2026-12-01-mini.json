@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-01-mini",
+  "date": "2026-12-01",
+  "kind": "mini",
+  "series": "claude",
+  "title": "No Strings Attached?",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:OgPAdWKnMGbNv5c0z49vQ7SbSQlH/hKndQ==",
+  "checksum": "792599a8",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Vessel on a lake"
+      },
+      {
+        "num": 5,
+        "clue": "Backyard ball-tossing game, or a hidden drawback"
+      },
+      {
+        "num": 6,
+        "clue": "Houston baseball player"
+      },
+      {
+        "num": 7,
+        "clue": "Guide, as a car"
+      },
+      {
+        "num": 8,
+        "clue": "Not his"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Moisten a turkey while it roasts"
+      },
+      {
+        "num": 2,
+        "clue": "Playful river animal"
+      },
+      {
+        "num": 3,
+        "clue": "Farm measurements"
+      },
+      {
+        "num": 4,
+        "clue": "Marvel god with a hammer"
+      },
+      {
+        "num": 5,
+        "clue": "Bills and coins"
+      }
+    ]
+  },
+  "theme": "Playground games that double as everyday expressions",
+  "publishedAt": "2026-11-30T20:12:51.856Z"
+}

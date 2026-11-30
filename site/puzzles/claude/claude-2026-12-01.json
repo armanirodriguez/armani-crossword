@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-01",
+  "date": "2026-12-01",
+  "series": "claude",
+  "title": "Recess Is Over",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "....#......#...",
+    "....#......#...",
+    "...........#...",
+    "...#......#....",
+    ".......##......",
+    "....##...#.....",
+    "###...#....#...",
+    "#.............#",
+    "...#....#...###",
+    ".....#...##....",
+    "......##.......",
+    "....#......#...",
+    "...#...........",
+    "...#......#....",
+    "...#......#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:2l6WElBe+UoqpiuOWe9F0edJw33Mux3bOpATuG1pMTPoMuIoxbp+8FQuvbDZ9MDReAkKKhsNSwtOq9dmpNjMd0zT1SEUHENYlLZmdUJGVXd/f5HInK0H7udHTsMVUxBHz81Nrk0vf4PeloB0bltSGH+GF9TrBc0nxEkIGtPz2bRG/lqdi9hYcVoZTHMDdD3gN719xaTQWJI8TBYsIarlJFmZKgmQag3KA+0o3ny8sN8SNSpZMJS2wxVDtnhMaCRxUQu7h+/e/xVvQdekSWojAqdorZtKe5XqW0ZYtniTKIJO",
+  "checksum": "cb09e17e",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Drove too fast"
+      },
+      {
+        "num": 5,
+        "clue": "Move out of, as an apartment"
+      },
+      {
+        "num": 11,
+        "clue": "Lifesaving technique, for short"
+      },
+      {
+        "num": 14,
+        "clue": "River through Florence"
+      },
+      {
+        "num": 15,
+        "clue": "Shiny coating on some cookware"
+      },
+      {
+        "num": 16,
+        "clue": "Garden tool for weeding"
+      },
+      {
+        "num": 17,
+        "clue": "Count-to-ten kids' pastime, or a celeb's dodge of the paparazzi"
+      },
+      {
+        "num": 19,
+        "clue": "Elbow's place"
+      },
+      {
+        "num": 20,
+        "clue": "Friend, in France"
+      },
+      {
+        "num": 21,
+        "clue": "Most unspoiled"
+      },
+      {
+        "num": 22,
+        "clue": "Singer James of \"At Last\""
+      },
+      {
+        "num": 23,
+        "clue": "Gear for backing up"
+      },
+      {
+        "num": 25,
+        "clue": "Space ___ (winter appliance)"
+      },
+      {
+        "num": 27,
+        "clue": "Square footage"
+      },
+      {
+        "num": 28,
+        "clue": "Quick humor"
+      },
+      {
+        "num": 31,
+        "clue": "Beverage"
+      },
+      {
+        "num": 32,
+        "clue": "\"Way more than I needed to know,\" in texts"
+      },
+      {
+        "num": 35,
+        "clue": "Long, tiring trudge"
+      },
+      {
+        "num": 37,
+        "clue": "Aliens, for short"
+      },
+      {
+        "num": 38,
+        "clue": "Recess game with one seat too few, or a big office shuffle"
+      },
+      {
+        "num": 42,
+        "clue": "Prohibit"
+      },
+      {
+        "num": 43,
+        "clue": "\"You bet!\""
+      },
+      {
+        "num": 44,
+        "clue": "Title for a married woman: Abbr."
+      },
+      {
+        "num": 45,
+        "clue": "Like a small, non-studio film"
+      },
+      {
+        "num": 47,
+        "clue": "List-ending abbr."
+      },
+      {
+        "num": 49,
+        "clue": "Milkshake flavor at a soda fountain"
+      },
+      {
+        "num": 53,
+        "clue": "___ Nevada (mountain range)"
+      },
+      {
+        "num": 55,
+        "clue": "Pan for a Thanksgiving bird"
+      },
+      {
+        "num": 58,
+        "clue": "To be, in Paris"
+      },
+      {
+        "num": 59,
+        "clue": "Casual top with short sleeves"
+      },
+      {
+        "num": 62,
+        "clue": "Greek letter after sigma"
+      },
+      {
+        "num": 63,
+        "clue": "Dairy farm resident"
+      },
+      {
+        "num": 64,
+        "clue": "Playground chase that also means a tense, drawn-out pursuit"
+      },
+      {
+        "num": 66,
+        "clue": "Schedule placeholder: Abbr."
+      },
+      {
+        "num": 67,
+        "clue": "Citrus fruit"
+      },
+      {
+        "num": 68,
+        "clue": "Bills in a tip jar"
+      },
+      {
+        "num": 69,
+        "clue": "Utter"
+      },
+      {
+        "num": 70,
+        "clue": "Rosier"
+      },
+      {
+        "num": 71,
+        "clue": "Celebration, informally"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Africa's largest desert"
+      },
+      {
+        "num": 2,
+        "clue": "Undercoat before painting"
+      },
+      {
+        "num": 3,
+        "clue": "Leafy salad green"
+      },
+      {
+        "num": 4,
+        "clue": "Female deer"
+      },
+      {
+        "num": 5,
+        "clue": "Planet named for a Roman goddess"
+      },
+      {
+        "num": 6,
+        "clue": "Garfield of \"The Amazing Spider-Man\""
+      },
+      {
+        "num": 7,
+        "clue": "Detective's assignment"
+      },
+      {
+        "num": 8,
+        "clue": "Iowa State's city"
+      },
+      {
+        "num": 9,
+        "clue": "What a dentist checks"
+      },
+      {
+        "num": 10,
+        "clue": "Antlered animal"
+      },
+      {
+        "num": 11,
+        "clue": "More talkative"
+      },
+      {
+        "num": 12,
+        "clue": "Omens"
+      },
+      {
+        "num": 13,
+        "clue": "Comments"
+      },
+      {
+        "num": 18,
+        "clue": "Mo. after Mar."
+      },
+      {
+        "num": 22,
+        "clue": "Corn on the cob piece"
+      },
+      {
+        "num": 24,
+        "clue": "Has a meal"
+      },
+      {
+        "num": 26,
+        "clue": "Poet ___ Allan Poe"
+      },
+      {
+        "num": 29,
+        "clue": "Tiny island"
+      },
+      {
+        "num": 30,
+        "clue": "Gentle attention, briefly"
+      },
+      {
+        "num": 33,
+        "clue": "Scrooge type"
+      },
+      {
+        "num": 34,
+        "clue": "Hospital unit: Abbr."
+      },
+      {
+        "num": 36,
+        "clue": "Electrical resistance measure"
+      },
+      {
+        "num": 38,
+        "clue": "Canadian province north of North Dakota"
+      },
+      {
+        "num": 39,
+        "clue": "In progress"
+      },
+      {
+        "num": 40,
+        "clue": "\"We ___ the Champions\""
+      },
+      {
+        "num": 41,
+        "clue": "Doctrines"
+      },
+      {
+        "num": 42,
+        "clue": "Cuts in two"
+      },
+      {
+        "num": 46,
+        "clue": "Anger"
+      },
+      {
+        "num": 48,
+        "clue": "React to an awkward moment"
+      },
+      {
+        "num": 50,
+        "clue": "Bring into harmony"
+      },
+      {
+        "num": 51,
+        "clue": "Rental agreements"
+      },
+      {
+        "num": 52,
+        "clue": "Most loyal"
+      },
+      {
+        "num": 54,
+        "clue": "Pong maker"
+      },
+      {
+        "num": 56,
+        "clue": "What a waiter takes"
+      },
+      {
+        "num": 57,
+        "clue": "Cash dispenser, for short"
+      },
+      {
+        "num": 60,
+        "clue": "Superfan, in slang"
+      },
+      {
+        "num": 61,
+        "clue": "Aaron of baseball fame"
+      },
+      {
+        "num": 64,
+        "clue": "Officer on patrol"
+      },
+      {
+        "num": 65,
+        "clue": "\"That hurts!\""
+      }
+    ]
+  },
+  "theme": "Playground games that double as everyday expressions",
+  "publishedAt": "2026-11-30T20:12:52.056Z"
+}
