@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-02-mini",
+  "date": "2026-12-02",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Clock Out",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:BcYQwv6NuW6dHzbA1zPJdExzhlE8GH5o3g==",
+  "checksum": "3a5d1b4e",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Pixar film with Lightning McQueen"
+      },
+      {
+        "num": 5,
+        "clue": "Die down"
+      },
+      {
+        "num": 7,
+        "clue": "This very date, or NBC's morning show"
+      },
+      {
+        "num": 8,
+        "clue": "Fancy hotel room"
+      },
+      {
+        "num": 9,
+        "clue": "Like a 3-3 game"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Andrew Lloyd Webber musical"
+      },
+      {
+        "num": 2,
+        "clue": "Approximately"
+      },
+      {
+        "num": 3,
+        "clue": "Circle measurements"
+      },
+      {
+        "num": 4,
+        "clue": "Ohio or Iowa"
+      },
+      {
+        "num": 6,
+        "clue": "Looked over"
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a unit of time",
+  "publishedAt": "2026-12-01T20:13:09.222Z"
+}

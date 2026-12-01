@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-02",
+  "date": "2026-12-02",
+  "series": "claude",
+  "title": "Closing Time",
+  "author": "Claude",
+  "note": "Watch how the three longest answers wrap up.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "......#....#...",
+    "......#....#...",
+    "...........#...",
+    "....#....##....",
+    "###....#.......",
+    "...#....#......",
+    ".....#......###",
+    "...............",
+    "###......#.....",
+    "......#....#...",
+    ".......#....###",
+    "....##....#....",
+    "...#...........",
+    "...#....#......",
+    "...#....#......"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:IKPDt6U+cYr+mDiH9RNq0wwbijNJCtituV2pQj0WrfTZol8Oa9i/9aG5cRUzzOZfDmuRINSDGWVJ8XIurbTdrBV2SDfzRKPhPecrjphwvKFVfbEc2A0hhfMB4trBOLWhG73Q+zF3bZC1UuewOIulOF9Wwc2QjgHUKd1+Ljt5qLF1HVbYvT1QCHg0HIC3PQS4KF5PhocW8PCn0cQ4CHs4o2z6cKyGLOiFoODWK7Ll6lzopyO+5KGe+bOq+gaPiBqQiEPDdZdYPlplhAevN2vfGQznvcCnDa4W3zTy+VzeGC1X",
+  "checksum": "fa6fd955",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Brand with three stripes"
+      },
+      {
+        "num": 7,
+        "clue": "Serves that can't be returned"
+      },
+      {
+        "num": 11,
+        "clue": "Down in the dumps"
+      },
+      {
+        "num": 14,
+        "clue": "Remember"
+      },
+      {
+        "num": 15,
+        "clue": "Spiced tea order"
+      },
+      {
+        "num": 16,
+        "clue": "Wonderment"
+      },
+      {
+        "num": 17,
+        "clue": "Embarrassingly unprofessional display"
+      },
+      {
+        "num": 19,
+        "clue": "Beret or beanie"
+      },
+      {
+        "num": 20,
+        "clue": "Something to pick?"
+      },
+      {
+        "num": 21,
+        "clue": "Sunbeams"
+      },
+      {
+        "num": 22,
+        "clue": "Make cookies, say"
+      },
+      {
+        "num": 23,
+        "clue": "iPhone assistant"
+      },
+      {
+        "num": 25,
+        "clue": "Extra songs at a concert's close"
+      },
+      {
+        "num": 28,
+        "clue": "Shark's dorsal feature"
+      },
+      {
+        "num": 31,
+        "clue": "Wall St. trading hub"
+      },
+      {
+        "num": 33,
+        "clue": "Straying from the proper course"
+      },
+      {
+        "num": 34,
+        "clue": "Reserves, as a table"
+      },
+      {
+        "num": 36,
+        "clue": "___ Ocean"
+      },
+      {
+        "num": 38,
+        "clue": "Holiday with fireworks every July 4"
+      },
+      {
+        "num": 43,
+        "clue": "Sparkly tree trim"
+      },
+      {
+        "num": 44,
+        "clue": "Eucalyptus-munching marsupial"
+      },
+      {
+        "num": 45,
+        "clue": "Measly"
+      },
+      {
+        "num": 48,
+        "clue": "Desperate"
+      },
+      {
+        "num": 50,
+        "clue": "Like a low-watt bulb"
+      },
+      {
+        "num": 51,
+        "clue": "Spring-blooming shrubs"
+      },
+      {
+        "num": 53,
+        "clue": "Spiritual guide"
+      },
+      {
+        "num": 55,
+        "clue": "City of seven hills"
+      },
+      {
+        "num": 56,
+        "clue": "Sounds of amazement"
+      },
+      {
+        "num": 58,
+        "clue": "March Madness org."
+      },
+      {
+        "num": 62,
+        "clue": "\"You ___ here\" (map phrase)"
+      },
+      {
+        "num": 63,
+        "clue": "Blink-and-you'll-miss-it instant"
+      },
+      {
+        "num": 66,
+        "clue": "Lion's home"
+      },
+      {
+        "num": 67,
+        "clue": "Persia, today"
+      },
+      {
+        "num": 68,
+        "clue": "Maui or Malta"
+      },
+      {
+        "num": 69,
+        "clue": "Superlative suffix"
+      },
+      {
+        "num": 70,
+        "clue": "Bacon source"
+      },
+      {
+        "num": 71,
+        "clue": "Peaks"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Saudi, e.g."
+      },
+      {
+        "num": 2,
+        "clue": "Sample track"
+      },
+      {
+        "num": 3,
+        "clue": "\"I think ___...\" (Little Engine That Could's mantra)"
+      },
+      {
+        "num": 4,
+        "clue": "Calendar entries"
+      },
+      {
+        "num": 5,
+        "clue": "Pub pour"
+      },
+      {
+        "num": 6,
+        "clue": "Watery mix of mud or cement"
+      },
+      {
+        "num": 7,
+        "clue": "Sore after a workout"
+      },
+      {
+        "num": 8,
+        "clue": "Opted for"
+      },
+      {
+        "num": 9,
+        "clue": "Water, in Paris"
+      },
+      {
+        "num": 10,
+        "clue": "Knight's title"
+      },
+      {
+        "num": 11,
+        "clue": "Largest hot desert"
+      },
+      {
+        "num": 12,
+        "clue": "Rouse"
+      },
+      {
+        "num": 13,
+        "clue": "Loathe"
+      },
+      {
+        "num": 18,
+        "clue": "Dried grapes"
+      },
+      {
+        "num": 22,
+        "clue": "Orangutan habitat in Southeast Asia"
+      },
+      {
+        "num": 24,
+        "clue": "Motivate"
+      },
+      {
+        "num": 26,
+        "clue": "No, in Berlin"
+      },
+      {
+        "num": 27,
+        "clue": "Saltine, e.g."
+      },
+      {
+        "num": 28,
+        "clue": "G-men's org."
+      },
+      {
+        "num": 29,
+        "clue": "Charged particle"
+      },
+      {
+        "num": 30,
+        "clue": "Sign of agreement"
+      },
+      {
+        "num": 32,
+        "clue": "Wrapped up"
+      },
+      {
+        "num": 35,
+        "clue": "One who calls the pot black?"
+      },
+      {
+        "num": 37,
+        "clue": "Great pleasure"
+      },
+      {
+        "num": 39,
+        "clue": "\"Orinoco Flow\" singer"
+      },
+      {
+        "num": 40,
+        "clue": "Pop"
+      },
+      {
+        "num": 41,
+        "clue": "Boxer who \"floated like a butterfly\""
+      },
+      {
+        "num": 42,
+        "clue": "Orange tuber"
+      },
+      {
+        "num": 45,
+        "clue": "Macy's Thanksgiving event"
+      },
+      {
+        "num": 46,
+        "clue": "Portuguese archipelago in the Atlantic"
+      },
+      {
+        "num": 47,
+        "clue": "Bemoan"
+      },
+      {
+        "num": 49,
+        "clue": "Moscow's country"
+      },
+      {
+        "num": 52,
+        "clue": "___ panel"
+      },
+      {
+        "num": 54,
+        "clue": "Cry of surrender"
+      },
+      {
+        "num": 57,
+        "clue": "Barnyard grunt"
+      },
+      {
+        "num": 59,
+        "clue": "Sweet-talk"
+      },
+      {
+        "num": 60,
+        "clue": "___ Hathaway of \"The Devil Wears Prada\""
+      },
+      {
+        "num": 61,
+        "clue": "Tacks on"
+      },
+      {
+        "num": 63,
+        "clue": "Small taste"
+      },
+      {
+        "num": 64,
+        "clue": "Expert"
+      },
+      {
+        "num": 65,
+        "clue": "Sixth sense, briefly"
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a unit of time",
+  "publishedAt": "2026-12-01T20:13:09.516Z"
+}
