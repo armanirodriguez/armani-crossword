@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-03-mini",
+  "date": "2026-12-03",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Going Soft",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:wVAyr8V6w24RQij6n/cKBW3lJjImmUm0cg==",
+  "checksum": "4605a1ff",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Cereal holder"
+      },
+      {
+        "num": 5,
+        "clue": "Marie with two Nobel Prizes"
+      },
+      {
+        "num": 6,
+        "clue": "It may melt at the sight of a puppy"
+      },
+      {
+        "num": 7,
+        "clue": "Poker pot starters"
+      },
+      {
+        "num": 8,
+        "clue": "Little piggies"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Good, in Spanish"
+      },
+      {
+        "num": 2,
+        "clue": "Speak from a podium"
+      },
+      {
+        "num": 3,
+        "clue": "Things that get crossed in a mix-up"
+      },
+      {
+        "num": 4,
+        "clue": "Allows"
+      },
+      {
+        "num": 5,
+        "clue": "Shoot the breeze"
+      }
+    ]
+  },
+  "theme": "Things that melt",
+  "publishedAt": "2026-12-02T20:08:52.098Z"
+}

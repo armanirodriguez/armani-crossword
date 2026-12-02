@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-03-midi",
+  "date": "2026-12-03",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Thaw Out",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    "...#.....",
+    "###...###",
+    ".....#...",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:YK4yDa1Xb7ZJRkJM3ubWbIhS+hIflp5aJHOCBEDus3fXlyVT3e7/LCZd00t+kSzhpxy678XtfROVQPg8mzE6rChRzafUA6mDdWuBNhpSZTlv",
+  "checksum": "d2a9d798",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Fist ___ (casual greeting)"
+      },
+      {
+        "num": 5,
+        "clue": "Duct ___"
+      },
+      {
+        "num": 9,
+        "clue": "Sunburn soother"
+      },
+      {
+        "num": 10,
+        "clue": "Lemon juice, chemically speaking"
+      },
+      {
+        "num": 11,
+        "clue": "No two are said to be alike"
+      },
+      {
+        "num": 13,
+        "clue": "Blue"
+      },
+      {
+        "num": 14,
+        "clue": "E.T., for one"
+      },
+      {
+        "num": 15,
+        "clue": "Small ___ (unimportant folks)"
+      },
+      {
+        "num": 16,
+        "clue": "Things you fill when you replace someone?"
+      },
+      {
+        "num": 19,
+        "clue": "Transcript fig."
+      },
+      {
+        "num": 22,
+        "clue": "Stick-y summer treats?"
+      },
+      {
+        "num": 24,
+        "clue": "Leave out"
+      },
+      {
+        "num": 25,
+        "clue": "Slam ___"
+      },
+      {
+        "num": 26,
+        "clue": "Golf pegs"
+      },
+      {
+        "num": 27,
+        "clue": "Capitol Hill VIPs: Abbr."
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Low part in a barbershop quartet"
+      },
+      {
+        "num": 2,
+        "clue": "Forearm bone"
+      },
+      {
+        "num": 3,
+        "clue": "Ring color that supposedly reveals yours?"
+      },
+      {
+        "num": 4,
+        "clue": "Church bench"
+      },
+      {
+        "num": 5,
+        "clue": "Running count"
+      },
+      {
+        "num": 6,
+        "clue": "Smoothie-bowl berry"
+      },
+      {
+        "num": 7,
+        "clue": "Toothy freshwater fish"
+      },
+      {
+        "num": 8,
+        "clue": "Paradise"
+      },
+      {
+        "num": 12,
+        "clue": "Language of Tehran"
+      },
+      {
+        "num": 15,
+        "clue": "Beer and film events"
+      },
+      {
+        "num": 16,
+        "clue": "Notice"
+      },
+      {
+        "num": 17,
+        "clue": "Base where runs are scored"
+      },
+      {
+        "num": 18,
+        "clue": "Andy Taylor's boy on old TV"
+      },
+      {
+        "num": 19,
+        "clue": "Elmer's product"
+      },
+      {
+        "num": 20,
+        "clue": "Ivy in Philly"
+      },
+      {
+        "num": 21,
+        "clue": "Poses, as a question"
+      },
+      {
+        "num": 23,
+        "clue": "Discs in a jewel case"
+      }
+    ]
+  },
+  "theme": "Things that melt",
+  "publishedAt": "2026-12-02T20:08:52.256Z"
+}

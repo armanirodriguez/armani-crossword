@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-03",
+  "date": "2026-12-03",
+  "series": "claude",
+  "title": "Total Meltdown",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "...#....#......",
+    "...#....#......",
+    "........#......",
+    "##............#",
+    "....##...#.....",
+    ".......#...#...",
+    "......#...#....",
+    "###.........###",
+    "....#...#......",
+    "...#...#.......",
+    ".....#...##....",
+    "#............##",
+    "......#........",
+    "......#....#...",
+    "......#....#..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:uoJjw89Ikuo51mFbk17LwfYmxYiU31+sEp9kodi1pi+6Z32Ubh9SlCXNwZ1UIK/FZR8g3jT9ZRJgE+/r0VuXETHOxRB96Swf1sG2jRa+91tA1B5gGDC/BJBWPRxnyv8NBEHRcx+uaBYXS+VVIllghf6XnqysKKbPAm45nu6GBDoPAKH7qjipZZkzOyRvU2jjjmrUgKg3KE/9lyHEH0KtLiCuN0Yv7IeDJ5sX+LB9KExANRK4/9GUDoLf8SkFhplTQOFkjk1RQlTLYOA9CxdFMZy4fGyFIaWYoIIOc9/wecfA",
+  "checksum": "380bfe0b",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Hypotheticals"
+      },
+      {
+        "num": 4,
+        "clue": "Hand over, as territory"
+      },
+      {
+        "num": 8,
+        "clue": "Hail Mary, e.g."
+      },
+      {
+        "num": 14,
+        "clue": "Knock"
+      },
+      {
+        "num": 15,
+        "clue": "Square footage, e.g."
+      },
+      {
+        "num": 16,
+        "clue": "Arizona town with red-hued buttes"
+      },
+      {
+        "num": 17,
+        "clue": "___ stone (means to an end)"
+      },
+      {
+        "num": 19,
+        "clue": "Like L.A. air on a bad day"
+      },
+      {
+        "num": 20,
+        "clue": "Snack that's a goner in a hot car"
+      },
+      {
+        "num": 22,
+        "clue": "Really digging"
+      },
+      {
+        "num": 24,
+        "clue": "Perfect score, once, in gymnastics"
+      },
+      {
+        "num": 25,
+        "clue": "Garage band recordings"
+      },
+      {
+        "num": 27,
+        "clue": "___ Mutant Ninja Turtles"
+      },
+      {
+        "num": 30,
+        "clue": "Like a good martini or a deadpan wit"
+      },
+      {
+        "num": 32,
+        "clue": "Fireplace leftover"
+      },
+      {
+        "num": 33,
+        "clue": "Union action"
+      },
+      {
+        "num": 34,
+        "clue": "To and ___"
+      },
+      {
+        "num": 35,
+        "clue": "Online marketplace for crafters"
+      },
+      {
+        "num": 36,
+        "clue": "It drips down a taper"
+      },
+      {
+        "num": 39,
+        "clue": "Liberal ___"
+      },
+      {
+        "num": 42,
+        "clue": "Logan of \"Succession\""
+      },
+      {
+        "num": 43,
+        "clue": "Slip away, as minutes"
+      },
+      {
+        "num": 47,
+        "clue": "Director Spike"
+      },
+      {
+        "num": 48,
+        "clue": "Dover's state: Abbr."
+      },
+      {
+        "num": 49,
+        "clue": "Not budging an inch"
+      },
+      {
+        "num": 50,
+        "clue": "Roadside emergency light"
+      },
+      {
+        "num": 52,
+        "clue": "Lifesaving skill, for short"
+      },
+      {
+        "num": 54,
+        "clue": "Social ___"
+      },
+      {
+        "num": 55,
+        "clue": "Drippy treat from a summer truck"
+      },
+      {
+        "num": 59,
+        "clue": "Bring back on staff"
+      },
+      {
+        "num": 60,
+        "clue": "Joined, as circuit wires"
+      },
+      {
+        "num": 63,
+        "clue": "Made level"
+      },
+      {
+        "num": 64,
+        "clue": "Factual"
+      },
+      {
+        "num": 65,
+        "clue": "Pasture sound"
+      },
+      {
+        "num": 66,
+        "clue": "Song parts between choruses"
+      },
+      {
+        "num": 67,
+        "clue": "Peepers"
+      },
+      {
+        "num": 68,
+        "clue": "Loneliest number, per Three Dog Night"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "April 15 org."
+      },
+      {
+        "num": 2,
+        "clue": "Kind of chance that's actually slim?"
+      },
+      {
+        "num": 3,
+        "clue": "Looming threat"
+      },
+      {
+        "num": 4,
+        "clue": "Guitarist's clamp"
+      },
+      {
+        "num": 5,
+        "clue": "Clapton of rock"
+      },
+      {
+        "num": 6,
+        "clue": "Signify"
+      },
+      {
+        "num": 7,
+        "clue": "Two under par"
+      },
+      {
+        "num": 8,
+        "clue": "\"Hey, over here!\""
+      },
+      {
+        "num": 9,
+        "clue": "Fix"
+      },
+      {
+        "num": 10,
+        "clue": "Southwestern building material"
+      },
+      {
+        "num": 11,
+        "clue": "Spot for a downward dog?"
+      },
+      {
+        "num": 12,
+        "clue": "Totally absorb"
+      },
+      {
+        "num": 13,
+        "clue": "Manta, e.g."
+      },
+      {
+        "num": 18,
+        "clue": "Hooked on ___"
+      },
+      {
+        "num": 21,
+        "clue": "Agassi of tennis"
+      },
+      {
+        "num": 22,
+        "clue": "Belonging to that thing"
+      },
+      {
+        "num": 23,
+        "clue": "Clear, as profit"
+      },
+      {
+        "num": 26,
+        "clue": "Bashful"
+      },
+      {
+        "num": 28,
+        "clue": "Alias intro"
+      },
+      {
+        "num": 29,
+        "clue": "Rom-com or thriller"
+      },
+      {
+        "num": 31,
+        "clue": "Pulled oars"
+      },
+      {
+        "num": 34,
+        "clue": "Button-up item?"
+      },
+      {
+        "num": 35,
+        "clue": "Look over carefully"
+      },
+      {
+        "num": 37,
+        "clue": "Sweet, in Italian"
+      },
+      {
+        "num": 38,
+        "clue": "___ carte"
+      },
+      {
+        "num": 39,
+        "clue": "Furry sitcom alien"
+      },
+      {
+        "num": 40,
+        "clue": "Take over for, as a pitcher"
+      },
+      {
+        "num": 41,
+        "clue": "One with a lot of class?"
+      },
+      {
+        "num": 44,
+        "clue": "Sicilian capital"
+      },
+      {
+        "num": 45,
+        "clue": "Long-running NBC sketch show"
+      },
+      {
+        "num": 46,
+        "clue": "Saucer riders, briefly"
+      },
+      {
+        "num": 48,
+        "clue": "Royal order"
+      },
+      {
+        "num": 49,
+        "clue": "Weapons storehouse"
+      },
+      {
+        "num": 51,
+        "clue": "Bridle straps"
+      },
+      {
+        "num": 53,
+        "clue": "Copy's partner"
+      },
+      {
+        "num": 56,
+        "clue": "Cincinnati nine"
+      },
+      {
+        "num": 57,
+        "clue": "Hint"
+      },
+      {
+        "num": 58,
+        "clue": "Keats works"
+      },
+      {
+        "num": 59,
+        "clue": "Gun, as an engine"
+      },
+      {
+        "num": 61,
+        "clue": "Ages and ages"
+      },
+      {
+        "num": 62,
+        "clue": "Female deer"
+      }
+    ]
+  },
+  "theme": "Things that melt",
+  "publishedAt": "2026-12-02T20:08:52.394Z"
+}
