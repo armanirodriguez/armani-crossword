@@ -1,0 +1,155 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-04-midi",
+  "date": "2026-12-04",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Gone Fishing",
+  "author": "Claude",
+  "note": "The two longest answers each have something swimming inside them.",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "...###...",
+    "....#....",
+    "....#....",
+    ".........",
+    "###...###",
+    ".........",
+    "....#....",
+    "....#....",
+    "...###..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:gpbokDTJHKs8T5xhLpI8Ngjj8XYpn2dgbhEW00XaYXzOE5QLiHQNb2nuU/gAJiT2xJkx/Pbw58QF9nk8mZElCASaMy5RzB+AYfrquRlr6Ywm",
+  "checksum": "768cf137",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Be in the red"
+      },
+      {
+        "num": 4,
+        "clue": "\"Antiques Roadshow\" network"
+      },
+      {
+        "num": 7,
+        "clue": "Pepper, as with snowballs"
+      },
+      {
+        "num": 9,
+        "clue": "Wall Street optimist"
+      },
+      {
+        "num": 10,
+        "clue": "Cold War letters"
+      },
+      {
+        "num": 11,
+        "clue": "Square footage"
+      },
+      {
+        "num": 12,
+        "clue": "Calypso instrument hammered out of an oil barrel"
+      },
+      {
+        "num": 14,
+        "clue": "Start of the work wk."
+      },
+      {
+        "num": 15,
+        "clue": "Lip, so to speak"
+      },
+      {
+        "num": 21,
+        "clue": "Tie up at the dock"
+      },
+      {
+        "num": 22,
+        "clue": "Signed, ___, delivered"
+      },
+      {
+        "num": 23,
+        "clue": "Old adages"
+      },
+      {
+        "num": 24,
+        "clue": "Sonic's company"
+      },
+      {
+        "num": 25,
+        "clue": "Sounds of surprise"
+      },
+      {
+        "num": 26,
+        "clue": "Room with a recliner, maybe"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Magnum ___"
+      },
+      {
+        "num": 2,
+        "clue": "Left, on a map"
+      },
+      {
+        "num": 3,
+        "clue": "Otherwise"
+      },
+      {
+        "num": 4,
+        "clue": "Feline hum"
+      },
+      {
+        "num": 5,
+        "clue": "Cordon ___"
+      },
+      {
+        "num": 6,
+        "clue": "Poetry ___"
+      },
+      {
+        "num": 8,
+        "clue": "Aftershocks"
+      },
+      {
+        "num": 9,
+        "clue": "Wickedness"
+      },
+      {
+        "num": 13,
+        "clue": "Text reaction to a joke"
+      },
+      {
+        "num": 15,
+        "clue": "\"___ sorry!\""
+      },
+      {
+        "num": 16,
+        "clue": "Ark builder"
+      },
+      {
+        "num": 17,
+        "clue": "Plants, as seeds"
+      },
+      {
+        "num": 18,
+        "clue": "Can't do without"
+      },
+      {
+        "num": 19,
+        "clue": "Batting ___"
+      },
+      {
+        "num": 20,
+        "clue": "Flair"
+      }
+    ]
+  },
+  "theme": "Fish hidden in words and phrases",
+  "publishedAt": "2026-12-03T20:18:16.176Z"
+}

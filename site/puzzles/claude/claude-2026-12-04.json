@@ -1,0 +1,344 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-04",
+  "date": "2026-12-04",
+  "series": "claude",
+  "title": "Something Fishy",
+  "author": "Claude",
+  "note": "Look closely at the three longest answers: each one is hiding a catch.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "....#....#...##",
+    "....#....#.....",
+    "....#....#.....",
+    "...........#...",
+    "...#...##......",
+    ".....#....#....",
+    "###...#...#....",
+    "#.............#",
+    "....#...#...###",
+    "....#....#.....",
+    "......##...#...",
+    "...#...........",
+    ".....#....#....",
+    ".....#....#....",
+    "##...#....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:dvg3XwSghtcIfYCgLR1pHvbOgMmmjeDjwy1Fe0FE3w8RLvzytGVlYxiggVo0+6uIHJGiDsmcfLQKjW6dHwqy6mldWb3FQWVufWIg/RqEts6od/42dlOR18T/OA1gnW3Zul6+bOIwV1rnJzmMn2lyKXszDIWP5qckzMu0AUDlSDBASYc3hcC0SNqAJkwIotM0m0Ext5HW+wPM61vklFXFlPtw7brJ27YbTYaYSB6KLN4naE7yHpZERwJVVr/J284PIe8ZQ3/zhRIfZJ68VviOrwtloZ3HHq7ExD42LYvQ35G8",
+  "checksum": "afabc399",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Bartlett or Bosc"
+      },
+      {
+        "num": 5,
+        "clue": "Stat, on a memo"
+      },
+      {
+        "num": 9,
+        "clue": "Visitors from far, far away, for short"
+      },
+      {
+        "num": 12,
+        "clue": "Like cutting in line"
+      },
+      {
+        "num": 13,
+        "clue": "Give one to five stars, say"
+      },
+      {
+        "num": 14,
+        "clue": "Pitcher's place"
+      },
+      {
+        "num": 17,
+        "clue": "Cupid's Greek counterpart"
+      },
+      {
+        "num": 18,
+        "clue": "Dr. ___ (Mike Myers villain)"
+      },
+      {
+        "num": 19,
+        "clue": "Free-for-all"
+      },
+      {
+        "num": 20,
+        "clue": "As luck would have it"
+      },
+      {
+        "num": 23,
+        "clue": "Chew the ___ (gab)"
+      },
+      {
+        "num": 24,
+        "clue": "Mimic"
+      },
+      {
+        "num": 25,
+        "clue": "Tandoor-baked bread"
+      },
+      {
+        "num": 26,
+        "clue": "Promise"
+      },
+      {
+        "num": 28,
+        "clue": "Headquartered"
+      },
+      {
+        "num": 30,
+        "clue": "Three-pointer, in hoops slang"
+      },
+      {
+        "num": 33,
+        "clue": "Olympian with a war portfolio"
+      },
+      {
+        "num": 34,
+        "clue": "Fanatic"
+      },
+      {
+        "num": 36,
+        "clue": "Boxer who floated like a butterfly"
+      },
+      {
+        "num": 37,
+        "clue": "Lean to one side, as a ship"
+      },
+      {
+        "num": 38,
+        "clue": "Rules the whole office is expected to follow"
+      },
+      {
+        "num": 42,
+        "clue": "Easy gait"
+      },
+      {
+        "num": 43,
+        "clue": "Chart with slices"
+      },
+      {
+        "num": 44,
+        "clue": "Grasp"
+      },
+      {
+        "num": 45,
+        "clue": "Dua of pop"
+      },
+      {
+        "num": 46,
+        "clue": "Slips up"
+      },
+      {
+        "num": 48,
+        "clue": "Knock off"
+      },
+      {
+        "num": 52,
+        "clue": "Hooded jacket"
+      },
+      {
+        "num": 54,
+        "clue": "Wharton deg."
+      },
+      {
+        "num": 56,
+        "clue": "Reno's state: Abbr."
+      },
+      {
+        "num": 57,
+        "clue": "Staff, as a booth"
+      },
+      {
+        "num": 58,
+        "clue": "Highway strip reserved for shared rides"
+      },
+      {
+        "num": 62,
+        "clue": "Ten-percenter"
+      },
+      {
+        "num": 64,
+        "clue": "Vibe"
+      },
+      {
+        "num": 65,
+        "clue": "Snape portrayer Rickman"
+      },
+      {
+        "num": 66,
+        "clue": "Touch, for one"
+      },
+      {
+        "num": 67,
+        "clue": "\"SVU\" actor with a chilly stage name"
+      },
+      {
+        "num": 68,
+        "clue": "Show of hands, e.g."
+      },
+      {
+        "num": 69,
+        "clue": "Smidgen"
+      },
+      {
+        "num": 70,
+        "clue": "Minus"
+      },
+      {
+        "num": 71,
+        "clue": "Like fine cheddar"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Built in sections off-site"
+      },
+      {
+        "num": 2,
+        "clue": "Icy moon of Jupiter"
+      },
+      {
+        "num": 3,
+        "clue": "Loves to pieces"
+      },
+      {
+        "num": 4,
+        "clue": "Remainder"
+      },
+      {
+        "num": 5,
+        "clue": "Concert venue"
+      },
+      {
+        "num": 6,
+        "clue": "Prodigy"
+      },
+      {
+        "num": 7,
+        "clue": "Hard ___ (busy)"
+      },
+      {
+        "num": 8,
+        "clue": "Brazilian soccer legend"
+      },
+      {
+        "num": 9,
+        "clue": "Statuettes with wings"
+      },
+      {
+        "num": 10,
+        "clue": "Little piggy"
+      },
+      {
+        "num": 11,
+        "clue": "Kind of acid in car batteries"
+      },
+      {
+        "num": 15,
+        "clue": "Most proximate"
+      },
+      {
+        "num": 16,
+        "clue": "Can't stand"
+      },
+      {
+        "num": 21,
+        "clue": "Excessive"
+      },
+      {
+        "num": 22,
+        "clue": "___ down the law"
+      },
+      {
+        "num": 27,
+        "clue": "Toast"
+      },
+      {
+        "num": 29,
+        "clue": "Make beloved"
+      },
+      {
+        "num": 31,
+        "clue": "Pit stop taker"
+      },
+      {
+        "num": 32,
+        "clue": "\"Mr. Blue Sky\" band, briefly"
+      },
+      {
+        "num": 35,
+        "clue": "Kansas capital"
+      },
+      {
+        "num": 38,
+        "clue": "Newly minted word, say"
+      },
+      {
+        "num": 39,
+        "clue": "Rival"
+      },
+      {
+        "num": 40,
+        "clue": "Tree often trimmed in December"
+      },
+      {
+        "num": 41,
+        "clue": "Sticker"
+      },
+      {
+        "num": 42,
+        "clue": "Andes pack animals"
+      },
+      {
+        "num": 47,
+        "clue": "Campfire treats"
+      },
+      {
+        "num": 49,
+        "clue": "Not digital"
+      },
+      {
+        "num": 50,
+        "clue": "Body of 100"
+      },
+      {
+        "num": 51,
+        "clue": "Squared, as a score"
+      },
+      {
+        "num": 53,
+        "clue": "Played a part"
+      },
+      {
+        "num": 55,
+        "clue": "Gravy holders"
+      },
+      {
+        "num": 59,
+        "clue": "Banister"
+      },
+      {
+        "num": 60,
+        "clue": "Brownish purple"
+      },
+      {
+        "num": 61,
+        "clue": "Volcanic flow"
+      },
+      {
+        "num": 63,
+        "clue": "Intelligence org."
+      }
+    ]
+  },
+  "theme": "Fish hidden in words and phrases",
+  "publishedAt": "2026-12-03T20:18:16.317Z"
+}

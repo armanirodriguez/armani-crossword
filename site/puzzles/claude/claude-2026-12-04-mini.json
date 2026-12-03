@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-04-mini",
+  "date": "2026-12-04",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Catch of the Day",
+  "author": "Claude",
+  "note": "Look closely at SPIKE: something's swimming in it.",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:jutkIyHuJmLZdAP7Ei+5H2M1AE7PLAzRGA==",
+  "checksum": "41083fb7",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Prying"
+      },
+      {
+        "num": 5,
+        "clue": "Trade shows"
+      },
+      {
+        "num": 7,
+        "clue": "Put up with"
+      },
+      {
+        "num": 8,
+        "clue": "Arcade coin"
+      },
+      {
+        "num": 9,
+        "clue": "Join with heat"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Without ice, at the bar"
+      },
+      {
+        "num": 2,
+        "clue": "U-shaped river bend"
+      },
+      {
+        "num": 3,
+        "clue": "Volleyball slam that's hiding a catch"
+      },
+      {
+        "num": 4,
+        "clue": "Sing like a Swiss mountaineer"
+      },
+      {
+        "num": 6,
+        "clue": "Hit the button on, as an email"
+      }
+    ]
+  },
+  "theme": "Fish hidden in words and phrases",
+  "publishedAt": "2026-12-03T20:18:16.040Z"
+}
