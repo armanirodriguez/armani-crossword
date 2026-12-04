@@ -1,0 +1,360 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-05",
+  "date": "2026-12-05",
+  "series": "claude",
+  "title": "Back and Forth",
+  "author": "Claude",
+  "note": "Handy hint: the three longest answers work in both directions.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....##....#...",
+    "......#....#...",
+    "......#........",
+    "###............",
+    "...#...##...###",
+    "....#....##....",
+    "......#....#...",
+    "...............",
+    "...#....#......",
+    "....##....#....",
+    "###...##...#...",
+    "............###",
+    "........#......",
+    "...#....#......",
+    "...#....##....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:FG1ypY4xK4YjzkbVx4jFec2ADBix/KvHOAHXaoUgYD0YxHDE61vSCmJI3ZnRzUocJQ5XCnqUWp8lHTe9JjkkZsXLPbI/MEF2S86u4Uvaaif1kwneln8Jvo5Di9un4VGpP9ZuRGGnShzG+xp94iDGkPpwPgiAeLA3L4Udq1W6Z8jaMzNKnzEcHaND7bXKM2Ixot6EE+IeswZ6Bb7xUH9+g/EJFXG6tM0Azi0/vSWGXuOezefXZqeyoze32e3TazYHWHZi7dy+l5s4ABcScUPgzUvHBSkYgRFRDikcOTLOCXpX",
+  "checksum": "c8d4aea8",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Like a committee formed for one job"
+      },
+      {
+        "num": 6,
+        "clue": "They're downloaded and swiped through"
+      },
+      {
+        "num": 10,
+        "clue": "Fixed-term bank offerings, briefly"
+      },
+      {
+        "num": 13,
+        "clue": "Seismograph blip"
+      },
+      {
+        "num": 15,
+        "clue": "Chemist's counting unit"
+      },
+      {
+        "num": 16,
+        "clue": "Serve that gets a do-over"
+      },
+      {
+        "num": 17,
+        "clue": "Its flag shows an eagle perched on a cactus"
+      },
+      {
+        "num": 18,
+        "clue": "Interim"
+      },
+      {
+        "num": 20,
+        "clue": "Why an owl might stay quiet in a heat wave, forward or backward?"
+      },
+      {
+        "num": 22,
+        "clue": "New Deal monogram"
+      },
+      {
+        "num": 25,
+        "clue": "Friend, to François"
+      },
+      {
+        "num": 26,
+        "clue": "Low number for an ace"
+      },
+      {
+        "num": 27,
+        "clue": "It vibrates in a sax"
+      },
+      {
+        "num": 29,
+        "clue": "Garden that was ruined by a bite"
+      },
+      {
+        "num": 32,
+        "clue": "Fat rolls of cash"
+      },
+      {
+        "num": 36,
+        "clue": "Formally charge"
+      },
+      {
+        "num": 38,
+        "clue": "Exec's right hand: Abbr."
+      },
+      {
+        "num": 41,
+        "clue": "Where the recliner often lives"
+      },
+      {
+        "num": 42,
+        "clue": "Old car-ad slogan that's the same coming and going"
+      },
+      {
+        "num": 45,
+        "clue": "Bled in the wash"
+      },
+      {
+        "num": 46,
+        "clue": "Soccer's \"O Rei\""
+      },
+      {
+        "num": 47,
+        "clue": "Act before the headliner"
+      },
+      {
+        "num": 48,
+        "clue": "Snow-day ride"
+      },
+      {
+        "num": 50,
+        "clue": "Kerfuffle"
+      },
+      {
+        "num": 52,
+        "clue": "Awesome, in skater slang"
+      },
+      {
+        "num": 53,
+        "clue": "Bling, slangily"
+      },
+      {
+        "num": 56,
+        "clue": "Place to get wrapped up?"
+      },
+      {
+        "num": 58,
+        "clue": "Teen's bedroom, to a parent"
+      },
+      {
+        "num": 59,
+        "clue": "Careful walker's rule at the shelter, in either direction?"
+      },
+      {
+        "num": 65,
+        "clue": "Caped ___ (Batman nickname)"
+      },
+      {
+        "num": 66,
+        "clue": "Gathered in, as a harvest"
+      },
+      {
+        "num": 70,
+        "clue": "Put on TV"
+      },
+      {
+        "num": 71,
+        "clue": "Like legs the day after leg day"
+      },
+      {
+        "num": 72,
+        "clue": "Deli stick"
+      },
+      {
+        "num": 73,
+        "clue": "Kanga's kid"
+      },
+      {
+        "num": 74,
+        "clue": "Terrible ___ (toddler phase)"
+      },
+      {
+        "num": 75,
+        "clue": "Honeydew, e.g."
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Bill dispenser, briefly"
+      },
+      {
+        "num": 2,
+        "clue": "Dr. with Beats"
+      },
+      {
+        "num": 3,
+        "clue": "Witch's work"
+      },
+      {
+        "num": 4,
+        "clue": "Skip over"
+      },
+      {
+        "num": 5,
+        "clue": "Marshmallow's mugmate"
+      },
+      {
+        "num": 6,
+        "clue": "Talking points, figuratively"
+      },
+      {
+        "num": 7,
+        "clue": "Frost, for one"
+      },
+      {
+        "num": 8,
+        "clue": "Dish"
+      },
+      {
+        "num": 9,
+        "clue": "Mister, in Madrid"
+      },
+      {
+        "num": 10,
+        "clue": "Muse of history"
+      },
+      {
+        "num": 11,
+        "clue": "Trial version"
+      },
+      {
+        "num": 12,
+        "clue": "Editor's \"never mind\""
+      },
+      {
+        "num": 14,
+        "clue": "Private compartment on a sleeper train"
+      },
+      {
+        "num": 19,
+        "clue": "Warming in relations"
+      },
+      {
+        "num": 21,
+        "clue": "Lay low"
+      },
+      {
+        "num": 22,
+        "clue": "Tuck and others"
+      },
+      {
+        "num": 23,
+        "clue": "___ floss"
+      },
+      {
+        "num": 24,
+        "clue": "Like a renovated kitchen"
+      },
+      {
+        "num": 28,
+        "clue": "Like a weekend project without a contractor, briefly"
+      },
+      {
+        "num": 30,
+        "clue": "Stand in a studio"
+      },
+      {
+        "num": 31,
+        "clue": "Govt. code-breaking org."
+      },
+      {
+        "num": 33,
+        "clue": "Hunk of myth"
+      },
+      {
+        "num": 34,
+        "clue": "Pick up, as a signal"
+      },
+      {
+        "num": 35,
+        "clue": "Sarcastic and then some"
+      },
+      {
+        "num": 37,
+        "clue": "Snag, as new sneakers"
+      },
+      {
+        "num": 39,
+        "clue": "Sink plugs"
+      },
+      {
+        "num": 40,
+        "clue": "Spinning toy"
+      },
+      {
+        "num": 43,
+        "clue": "Furry alien of '80s TV"
+      },
+      {
+        "num": 44,
+        "clue": "\"You got it\""
+      },
+      {
+        "num": 49,
+        "clue": "Salsa and queso"
+      },
+      {
+        "num": 51,
+        "clue": "Egyptian cobra"
+      },
+      {
+        "num": 54,
+        "clue": "Glide downhill"
+      },
+      {
+        "num": 55,
+        "clue": "Fund, as a professorship"
+      },
+      {
+        "num": 57,
+        "clue": "Mr. T's TV squad, with \"The\""
+      },
+      {
+        "num": 59,
+        "clue": "Mufasa's brother"
+      },
+      {
+        "num": 60,
+        "clue": "Destiny's Child, at their peak"
+      },
+      {
+        "num": 61,
+        "clue": "Money in Rome"
+      },
+      {
+        "num": 62,
+        "clue": "Emperor of fiddling legend"
+      },
+      {
+        "num": 63,
+        "clue": "Mine finds"
+      },
+      {
+        "num": 64,
+        "clue": "Black Friday event"
+      },
+      {
+        "num": 67,
+        "clue": "Buddy"
+      },
+      {
+        "num": 68,
+        "clue": "My Chemical Romance genre"
+      },
+      {
+        "num": 69,
+        "clue": "Racket"
+      }
+    ]
+  },
+  "theme": "Palindromes: words and phrases that read the same backward",
+  "publishedAt": "2026-12-04T20:14:43.022Z"
+}

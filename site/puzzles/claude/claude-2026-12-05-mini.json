@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-05-mini",
+  "date": "2026-12-05",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Same Difference",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:ZcDnt3x49N9fq3eleTJoAPdPdZiE+edSRQ==",
+  "checksum": "54525132",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Sport where a handicap helps"
+      },
+      {
+        "num": 5,
+        "clue": "October birthstones"
+      },
+      {
+        "num": 7,
+        "clue": "Skylit lobbies"
+      },
+      {
+        "num": 8,
+        "clue": "Flat, whichever way you read it?"
+      },
+      {
+        "num": 9,
+        "clue": "Bolt"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Net result?"
+      },
+      {
+        "num": 2,
+        "clue": "Chose (to)"
+      },
+      {
+        "num": 3,
+        "clue": "Caterpillar, e.g."
+      },
+      {
+        "num": 4,
+        "clue": "Bulletin-board handout"
+      },
+      {
+        "num": 6,
+        "clue": "Margarita rim coating"
+      }
+    ]
+  },
+  "theme": "Palindromes: words and phrases that read the same backward",
+  "publishedAt": "2026-12-04T20:14:42.761Z"
+}

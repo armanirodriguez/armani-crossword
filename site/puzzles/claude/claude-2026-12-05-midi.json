@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-05-midi",
+  "date": "2026-12-05",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Either Way",
+  "author": "Claude",
+  "note": "Try reading the four five-letter theme answers in reverse.",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "...#.....",
+    "...#.....",
+    "...#.....",
+    "......###",
+    "....#....",
+    "###......",
+    ".....#...",
+    ".....#...",
+    ".....#..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:1CJjUvX8m9vX5eZWp11kxBo0KCFxpBPjsMxtMWrJS8ZiFFnIYW9lhWSGpSEQWobAvFADpdIjewa/CMpa4XxaX9wBEMjXk/7gy4thuCb7PWvt",
+  "checksum": "24713705",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Cheese's comfort-food partner"
+      },
+      {
+        "num": 4,
+        "clue": "Something the undecided sit on"
+      },
+      {
+        "num": 9,
+        "clue": "He floated like a butterfly"
+      },
+      {
+        "num": 10,
+        "clue": "Be of use"
+      },
+      {
+        "num": 11,
+        "clue": "Network that launched with \"Video Killed the Radio Star\""
+      },
+      {
+        "num": 12,
+        "clue": "Craft whose name is the same from either end"
+      },
+      {
+        "num": 13,
+        "clue": "Ready to be cast, as a hook"
+      },
+      {
+        "num": 15,
+        "clue": "Gateway ___ (St. Louis landmark)"
+      },
+      {
+        "num": 16,
+        "clue": "The ___ Tour (Taylor Swift blockbuster)"
+      },
+      {
+        "num": 20,
+        "clue": "Black out, as classified text"
+      },
+      {
+        "num": 22,
+        "clue": "Core belief (or a Nolan film that runs both ways)"
+      },
+      {
+        "num": 25,
+        "clue": "Expected"
+      },
+      {
+        "num": 26,
+        "clue": "Software excess"
+      },
+      {
+        "num": 27,
+        "clue": "Had dinner"
+      },
+      {
+        "num": 28,
+        "clue": "Accord maker"
+      },
+      {
+        "num": 29,
+        "clue": "Single lift at the gym"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Fast-moving African snake"
+      },
+      {
+        "num": 2,
+        "clue": "Wedding focal point"
+      },
+      {
+        "num": 3,
+        "clue": "Like jury duty"
+      },
+      {
+        "num": 4,
+        "clue": "Phony"
+      },
+      {
+        "num": 5,
+        "clue": "Dodged"
+      },
+      {
+        "num": 6,
+        "clue": "Vote against"
+      },
+      {
+        "num": 7,
+        "clue": "Langley org."
+      },
+      {
+        "num": 8,
+        "clue": "Antlered grazer"
+      },
+      {
+        "num": 14,
+        "clue": "Reddit discussion"
+      },
+      {
+        "num": 17,
+        "clue": "Air traffic controller's screen"
+      },
+      {
+        "num": 18,
+        "clue": "Keen, as hearing"
+      },
+      {
+        "num": 19,
+        "clue": "Pricey"
+      },
+      {
+        "num": 21,
+        "clue": "Singer James of \"At Last\""
+      },
+      {
+        "num": 22,
+        "clue": "Candid intro in a DM"
+      },
+      {
+        "num": 23,
+        "clue": "\"Mr. Blue Sky\" band, briefly"
+      },
+      {
+        "num": 24,
+        "clue": "___-stick (pan type)"
+      }
+    ]
+  },
+  "theme": "Palindromes: words and phrases that read the same backward",
+  "publishedAt": "2026-12-04T20:14:42.906Z"
+}
