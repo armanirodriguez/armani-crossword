@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-06-mini",
+  "date": "2026-12-06",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Top Billing",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:HWNblixUuO9xgYUdofcHlnJizMm/erI8sQ==",
+  "checksum": "5e947137",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Bills and coins"
+      },
+      {
+        "num": 5,
+        "clue": "Marinara or alfredo"
+      },
+      {
+        "num": 6,
+        "clue": "Broadway backer (or a figure atop many Christmas trees)"
+      },
+      {
+        "num": 7,
+        "clue": "Healthy and whole"
+      },
+      {
+        "num": 8,
+        "clue": "\"Present!\""
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Paddler's craft"
+      },
+      {
+        "num": 2,
+        "clue": "Foretell"
+      },
+      {
+        "num": 3,
+        "clue": "Part of a play"
+      },
+      {
+        "num": 4,
+        "clue": "Kept in one's arms"
+      },
+      {
+        "num": 5,
+        "clue": "Pageant winner's wear"
+      }
+    ]
+  },
+  "theme": "Christmas tree trimmings used in other senses",
+  "publishedAt": "2026-12-05T20:10:19.518Z"
+}

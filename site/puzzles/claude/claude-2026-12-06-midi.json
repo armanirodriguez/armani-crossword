@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-06-midi",
+  "date": "2026-12-06",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Tree Trimmers",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "...##....",
+    "....#....",
+    ".........",
+    "#....#...",
+    "###...###",
+    "...#....#",
+    ".........",
+    "....#....",
+    "....##..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:iOle3v6XgdeEbYLu42OJWNMVJbZxQPBcpgDk9x4zqjKbdCr/Qh/cN7wyuN3xNI0oCbET3jp13F4XFWld9k6g+vn1CSmqulDNP7d1y1YFr6lG",
+  "checksum": "2e103607",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Kendrick Lamar's genre"
+      },
+      {
+        "num": 4,
+        "clue": "Fuel for an argument, figuratively"
+      },
+      {
+        "num": 8,
+        "clue": "March 15th, notably"
+      },
+      {
+        "num": 10,
+        "clue": "Earth goddess of Greek myth"
+      },
+      {
+        "num": 11,
+        "clue": "Clicky pen (it opens with an ornament that dangles from a branch)"
+      },
+      {
+        "num": 13,
+        "clue": "Brunch or supper"
+      },
+      {
+        "num": 14,
+        "clue": "Trash-talk"
+      },
+      {
+        "num": 15,
+        "clue": "Carry-on, e.g."
+      },
+      {
+        "num": 17,
+        "clue": "Caribbean or Coral"
+      },
+      {
+        "num": 20,
+        "clue": "Like fingers after a snowball fight"
+      },
+      {
+        "num": 23,
+        "clue": "Astronomical distance (its first word, pluralized, gets strung on the fir)"
+      },
+      {
+        "num": 26,
+        "clue": "Square footage"
+      },
+      {
+        "num": 27,
+        "clue": "Like a one-person act"
+      },
+      {
+        "num": 28,
+        "clue": "Nuisance"
+      },
+      {
+        "num": 29,
+        "clue": "Charlotte's creation"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Tease playfully"
+      },
+      {
+        "num": 2,
+        "clue": "Sandler of \"Happy Gilmore\""
+      },
+      {
+        "num": 3,
+        "clue": "Brazilian soccer legend"
+      },
+      {
+        "num": 4,
+        "clue": "In the past"
+      },
+      {
+        "num": 5,
+        "clue": "Hotel housekeeper"
+      },
+      {
+        "num": 6,
+        "clue": "Little crossword, like this one's sibling"
+      },
+      {
+        "num": 7,
+        "clue": "Steel-cut breakfast grains"
+      },
+      {
+        "num": 9,
+        "clue": "Thick slice of stone"
+      },
+      {
+        "num": 12,
+        "clue": "Factory"
+      },
+      {
+        "num": 16,
+        "clue": "Dudes"
+      },
+      {
+        "num": 17,
+        "clue": "Kind of shot in hockey"
+      },
+      {
+        "num": 18,
+        "clue": "Ireland, to the Irish"
+      },
+      {
+        "num": 19,
+        "clue": "A very long time"
+      },
+      {
+        "num": 21,
+        "clue": "Tabby's remark"
+      },
+      {
+        "num": 22,
+        "clue": "Bundle of hay"
+      },
+      {
+        "num": 24,
+        "clue": "Fedora, e.g."
+      },
+      {
+        "num": 25,
+        "clue": "Hold up"
+      }
+    ]
+  },
+  "theme": "Christmas tree trimmings used in other senses",
+  "publishedAt": "2026-12-05T20:10:19.635Z"
+}

@@ -1,0 +1,360 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-06",
+  "date": "2026-12-06",
+  "series": "claude",
+  "title": "All Decked Out",
+  "author": "Claude",
+  "note": "Look closely at how the three longest answers begin.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....##....#...",
+    ".....#.....#...",
+    "...........#...",
+    "###....##......",
+    "....#....#.....",
+    "...#......#....",
+    ".....##.....###",
+    "#.............#",
+    "###.....##.....",
+    "....#......#...",
+    ".....#....#....",
+    "......##....###",
+    "...#...........",
+    "...#.....#.....",
+    "...#....##....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:lMPxMKC2e7g6cux4qbe40KTBezbkS4CgKzi8igG/sRX9o/gdxXw4SFn3CeNZA1qwLCmLTN6Dzv7nyKgkKYeVpZHTOkKBIYur8dnY3QNVV+C+5OZXaYwZgBNck0o2osTLZ+XnKzIXha6/uWRMJsZQrxUNkDGR1Uaz/3+VHwG23WldqjlVQcq3FKsYfWS/Emt4d5wnv+IAps7pH731R3hv0RTFsspHtBvnFY6f3Ii/fnfsWD2g1S6xXys6tg4AgEPJopHX6qeYG2Mw0y+QCiqp9+A2BNoakfvX2lWbYea3EseG",
+  "checksum": "3ff734de",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "One who might rage-quit"
+      },
+      {
+        "num": 6,
+        "clue": "Feathery accessories for divas"
+      },
+      {
+        "num": 10,
+        "clue": "Turntable setting, for short"
+      },
+      {
+        "num": 13,
+        "clue": "\"Someone Like You\" singer"
+      },
+      {
+        "num": 14,
+        "clue": "Like a venti, compared to a tall"
+      },
+      {
+        "num": 15,
+        "clue": "\"Evil Woman\" band, briefly"
+      },
+      {
+        "num": 16,
+        "clue": "Archer's gear (the first part also goes on gifts under the fir)"
+      },
+      {
+        "num": 18,
+        "clue": "Firework that fizzles"
+      },
+      {
+        "num": 19,
+        "clue": "Talk up"
+      },
+      {
+        "num": 20,
+        "clue": "Full set of genetic instructions"
+      },
+      {
+        "num": 22,
+        "clue": "Sherlock's assignment"
+      },
+      {
+        "num": 25,
+        "clue": "Fuzzy brown fruit"
+      },
+      {
+        "num": 28,
+        "clue": "Has a meal out"
+      },
+      {
+        "num": 29,
+        "clue": "Feel under the weather"
+      },
+      {
+        "num": 30,
+        "clue": "Lease signer"
+      },
+      {
+        "num": 32,
+        "clue": "Home with a twiggy roof?"
+      },
+      {
+        "num": 33,
+        "clue": "Movie teaser, e.g."
+      },
+      {
+        "num": 35,
+        "clue": "Talent spotter"
+      },
+      {
+        "num": 37,
+        "clue": "Headliner (it begins with what crowns the evergreen)"
+      },
+      {
+        "num": 42,
+        "clue": "Seoul's peninsula"
+      },
+      {
+        "num": 43,
+        "clue": "Application piece"
+      },
+      {
+        "num": 45,
+        "clue": "Land unit of 43,560 square feet"
+      },
+      {
+        "num": 48,
+        "clue": "Panhandler"
+      },
+      {
+        "num": 51,
+        "clue": "Fib"
+      },
+      {
+        "num": 52,
+        "clue": "Pool hustler"
+      },
+      {
+        "num": 54,
+        "clue": "Ego"
+      },
+      {
+        "num": 55,
+        "clue": "Tater ___"
+      },
+      {
+        "num": 56,
+        "clue": "Picked up on"
+      },
+      {
+        "num": 58,
+        "clue": "Cookie often twisted apart"
+      },
+      {
+        "num": 60,
+        "clue": "Get under the skin of"
+      },
+      {
+        "num": 61,
+        "clue": "Flared '70s pants (they lead off with a jingler on a branch)"
+      },
+      {
+        "num": 67,
+        "clue": "Take to court"
+      },
+      {
+        "num": 68,
+        "clue": "Soothing gel plants"
+      },
+      {
+        "num": 69,
+        "clue": "Spokes, geometrically speaking"
+      },
+      {
+        "num": 70,
+        "clue": "Not yet set, in sched. lingo"
+      },
+      {
+        "num": 71,
+        "clue": "Quick snack"
+      },
+      {
+        "num": 72,
+        "clue": "Choose at the polls"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Chat idly"
+      },
+      {
+        "num": 2,
+        "clue": "Fuss"
+      },
+      {
+        "num": 3,
+        "clue": "Kitten's cry"
+      },
+      {
+        "num": 4,
+        "clue": "Thrill"
+      },
+      {
+        "num": 5,
+        "clue": "\"The Biggest Little City in the World\""
+      },
+      {
+        "num": 6,
+        "clue": "Place to order a round"
+      },
+      {
+        "num": 7,
+        "clue": "Bobby of hockey fame"
+      },
+      {
+        "num": 8,
+        "clue": "Wide-eyed with excitement"
+      },
+      {
+        "num": 9,
+        "clue": "Stitched"
+      },
+      {
+        "num": 10,
+        "clue": "Given a makeover"
+      },
+      {
+        "num": 11,
+        "clue": "Big feathers on a hat"
+      },
+      {
+        "num": 12,
+        "clue": "Not one to brag"
+      },
+      {
+        "num": 14,
+        "clue": "Language of Caesar"
+      },
+      {
+        "num": 17,
+        "clue": "Blue Devils' school"
+      },
+      {
+        "num": 21,
+        "clue": "Fractions with a denominator of 9"
+      },
+      {
+        "num": 22,
+        "clue": "Limit"
+      },
+      {
+        "num": 23,
+        "clue": "Broadcasts"
+      },
+      {
+        "num": 24,
+        "clue": "Vending machine opening"
+      },
+      {
+        "num": 26,
+        "clue": "Amount lost to spillage, say"
+      },
+      {
+        "num": 27,
+        "clue": "Move very slowly"
+      },
+      {
+        "num": 30,
+        "clue": "Bull in a ring"
+      },
+      {
+        "num": 31,
+        "clue": "This piggy went to market"
+      },
+      {
+        "num": 34,
+        "clue": "Creators"
+      },
+      {
+        "num": 36,
+        "clue": "Account holder"
+      },
+      {
+        "num": 38,
+        "clue": "Royal sphere"
+      },
+      {
+        "num": 39,
+        "clue": "Service charges"
+      },
+      {
+        "num": 40,
+        "clue": "Norwegian capital"
+      },
+      {
+        "num": 41,
+        "clue": "\"Hold on!\""
+      },
+      {
+        "num": 44,
+        "clue": "\"You bet!\""
+      },
+      {
+        "num": 45,
+        "clue": "Point guard's stat"
+      },
+      {
+        "num": 46,
+        "clue": "Rosy-cheeked tyke"
+      },
+      {
+        "num": 47,
+        "clue": "Like top-25 college teams"
+      },
+      {
+        "num": 49,
+        "clue": "Gooey blobs"
+      },
+      {
+        "num": 50,
+        "clue": "Big, bushy hairdo"
+      },
+      {
+        "num": 53,
+        "clue": "Food on a skewer"
+      },
+      {
+        "num": 55,
+        "clue": "Bottom line"
+      },
+      {
+        "num": 57,
+        "clue": "Sandwich shop"
+      },
+      {
+        "num": 59,
+        "clue": "To be, in Paris"
+      },
+      {
+        "num": 62,
+        "clue": "Parking area"
+      },
+      {
+        "num": 63,
+        "clue": "Spike of film"
+      },
+      {
+        "num": 64,
+        "clue": "Poem of praise"
+      },
+      {
+        "num": 65,
+        "clue": "Item dropped for effect"
+      },
+      {
+        "num": 66,
+        "clue": "Command for a pup"
+      }
+    ]
+  },
+  "theme": "Christmas tree trimmings used in other senses",
+  "publishedAt": "2026-12-05T20:10:37.745Z"
+}
