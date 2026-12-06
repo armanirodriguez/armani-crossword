@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-07-mini",
+  "date": "2026-12-07",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Slice of Heaven",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:VYZOHpRmBfZnmw/l5YP5PMz5M0RVnUbKKw==",
+  "checksum": "7e4ed661",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Web video devices, for short"
+      },
+      {
+        "num": 5,
+        "clue": "One more time"
+      },
+      {
+        "num": 7,
+        "clue": "Pie that may come with pepperoni and extra cheese"
+      },
+      {
+        "num": 8,
+        "clue": "What you do in bed at night"
+      },
+      {
+        "num": 9,
+        "clue": "Snow queen in \"Frozen\""
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Baseball hats"
+      },
+      {
+        "num": 2,
+        "clue": "Nimble"
+      },
+      {
+        "num": 3,
+        "clue": "___ tov! (\"Congratulations!\")"
+      },
+      {
+        "num": 4,
+        "clue": "Small, medium and large"
+      },
+      {
+        "num": 6,
+        "clue": "California's ___ Valley"
+      }
+    ]
+  },
+  "theme": "Italian-American restaurant favorites",
+  "publishedAt": "2026-12-06T20:09:40.217Z"
+}

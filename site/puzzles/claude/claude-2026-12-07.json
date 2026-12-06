@@ -1,0 +1,360 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-07",
+  "date": "2026-12-07",
+  "series": "claude",
+  "title": "Mangia!",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "....#......#...",
+    "....#......#...",
+    "...........#...",
+    "###....##......",
+    ".....#...##....",
+    "...##.....#....",
+    "......#.....###",
+    "#.............#",
+    "###.....#......",
+    "....#.....##...",
+    "....##...#.....",
+    "......##....###",
+    "...#...........",
+    "...#......#....",
+    "...#......#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:1uYvRJjC07Q5KSmuCRE97DaN71WRhr/MsqhYtspfPiHM9zwaJHTxKt80vopRLAgZbcvfBzzn16eWnVM+uiRrwNLR7VJwIH5JygA7toNtHNp0tPWVvlelDvrk5fj6fLY4qY86Zxi5WXYMQDLyv/0cDR6TgWBItsK7YmaUA8YosB/BTf9mz7WfVtNxZOBLzrTPce4yJq4YVQuLF6LiWgixBIzn9uIUVd5yB/vwQIlHW2KhLanSDdaUYe/yAv/DNZIMgSFS4+7dFbnogU+yW01EwVhjCSbLZthRN54PSeClaZbF",
+  "checksum": "d18dae69",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Actress Remini of \"The King of Queens\""
+      },
+      {
+        "num": 5,
+        "clue": "On time"
+      },
+      {
+        "num": 11,
+        "clue": "U.S. codebreaking org."
+      },
+      {
+        "num": 14,
+        "clue": "Opera solo"
+      },
+      {
+        "num": 15,
+        "clue": "___ borealis (northern lights)"
+      },
+      {
+        "num": 16,
+        "clue": "Fitting"
+      },
+      {
+        "num": 17,
+        "clue": "Buttery, toasty side basket at an Italian joint"
+      },
+      {
+        "num": 19,
+        "clue": "Bar bill"
+      },
+      {
+        "num": 20,
+        "clue": "Choir voice"
+      },
+      {
+        "num": 21,
+        "clue": "Grown-up"
+      },
+      {
+        "num": 23,
+        "clue": "Sidewalk art supply"
+      },
+      {
+        "num": 26,
+        "clue": "To and ___"
+      },
+      {
+        "num": 29,
+        "clue": "Olympian god of war"
+      },
+      {
+        "num": 30,
+        "clue": "\"Ouch!\""
+      },
+      {
+        "num": 31,
+        "clue": "In flames"
+      },
+      {
+        "num": 33,
+        "clue": "Relax"
+      },
+      {
+        "num": 34,
+        "clue": "Egged on"
+      },
+      {
+        "num": 37,
+        "clue": "Car parker at a fancy hotel"
+      },
+      {
+        "num": 39,
+        "clue": "Crispy squid rings served with marinara"
+      },
+      {
+        "num": 43,
+        "clue": "Jolly Roger image"
+      },
+      {
+        "num": 44,
+        "clue": "Loose, knee-length garments"
+      },
+      {
+        "num": 46,
+        "clue": "Oceans"
+      },
+      {
+        "num": 49,
+        "clue": "Break down grammatically"
+      },
+      {
+        "num": 51,
+        "clue": "Zodiac lion"
+      },
+      {
+        "num": 52,
+        "clue": "Bat's home"
+      },
+      {
+        "num": 53,
+        "clue": "Cheyenne's state: Abbr."
+      },
+      {
+        "num": 54,
+        "clue": "Songs for two singers"
+      },
+      {
+        "num": 56,
+        "clue": "Stage whispers"
+      },
+      {
+        "num": 59,
+        "clue": "Part of the face below the mouth"
+      },
+      {
+        "num": 61,
+        "clue": "Pot top"
+      },
+      {
+        "num": 62,
+        "clue": "Breaded cutlet smothered in sauce and mozzarella, for short"
+      },
+      {
+        "num": 68,
+        "clue": "Slippery swimmer"
+      },
+      {
+        "num": 69,
+        "clue": "\"Come ___!\" (old-fashioned summons)"
+      },
+      {
+        "num": 70,
+        "clue": "Teen heartthrob"
+      },
+      {
+        "num": 71,
+        "clue": "Not wet"
+      },
+      {
+        "num": 72,
+        "clue": "At the office, as work"
+      },
+      {
+        "num": 73,
+        "clue": "Silent \"yes\" replies"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Fall behind"
+      },
+      {
+        "num": 2,
+        "clue": "Historical period"
+      },
+      {
+        "num": 3,
+        "clue": "What we breathe"
+      },
+      {
+        "num": 4,
+        "clue": "Permissible under Islamic dietary law"
+      },
+      {
+        "num": 5,
+        "clue": "Agreement"
+      },
+      {
+        "num": 6,
+        "clue": "Wear away"
+      },
+      {
+        "num": 7,
+        "clue": "Hockey great Bobby"
+      },
+      {
+        "num": 8,
+        "clue": "Bartender on \"The Simpsons\""
+      },
+      {
+        "num": 9,
+        "clue": "Baby carriage, in Britain"
+      },
+      {
+        "num": 10,
+        "clue": "Magician's \"Behold!\""
+      },
+      {
+        "num": 11,
+        "clue": "Mother ___"
+      },
+      {
+        "num": 12,
+        "clue": "Extras"
+      },
+      {
+        "num": 13,
+        "clue": "Under ideal conditions"
+      },
+      {
+        "num": 18,
+        "clue": "Kind or sort"
+      },
+      {
+        "num": 22,
+        "clue": "Scottish plaid"
+      },
+      {
+        "num": 23,
+        "clue": "Tooth on a gear"
+      },
+      {
+        "num": 24,
+        "clue": "Horse's foot"
+      },
+      {
+        "num": 25,
+        "clue": "From a distance"
+      },
+      {
+        "num": 27,
+        "clue": "Yankees vs. Red Sox, e.g."
+      },
+      {
+        "num": 28,
+        "clue": "Spoken, as an exam"
+      },
+      {
+        "num": 31,
+        "clue": "Make sense"
+      },
+      {
+        "num": 32,
+        "clue": "Thrill"
+      },
+      {
+        "num": 35,
+        "clue": "Insulted, in slang"
+      },
+      {
+        "num": 36,
+        "clue": "Shriek at a mouse"
+      },
+      {
+        "num": 38,
+        "clue": "Flightless Australian bird"
+      },
+      {
+        "num": 40,
+        "clue": "Cat's nail"
+      },
+      {
+        "num": 41,
+        "clue": "Anger"
+      },
+      {
+        "num": 42,
+        "clue": "Rapper-actor on \"Law & Order: SVU\""
+      },
+      {
+        "num": 45,
+        "clue": "Distress signal"
+      },
+      {
+        "num": 46,
+        "clue": "Climbed"
+      },
+      {
+        "num": 47,
+        "clue": "Less hard"
+      },
+      {
+        "num": 48,
+        "clue": "Eagerly"
+      },
+      {
+        "num": 50,
+        "clue": "Wall outlet"
+      },
+      {
+        "num": 54,
+        "clue": "Loud noise"
+      },
+      {
+        "num": 55,
+        "clue": "Remove, as a corsage"
+      },
+      {
+        "num": 57,
+        "clue": "Sound in a canyon"
+      },
+      {
+        "num": 58,
+        "clue": "Front of the lower leg"
+      },
+      {
+        "num": 60,
+        "clue": "\"Present!\""
+      },
+      {
+        "num": 63,
+        "clue": "Belonging to it"
+      },
+      {
+        "num": 64,
+        "clue": "Greek letter after phi"
+      },
+      {
+        "num": 65,
+        "clue": "Fuss"
+      },
+      {
+        "num": 66,
+        "clue": "Fishing pole"
+      },
+      {
+        "num": 67,
+        "clue": "U.S. soccer league: Abbr."
+      }
+    ]
+  },
+  "theme": "Italian-American restaurant favorites",
+  "publishedAt": "2026-12-06T20:09:40.457Z"
+}

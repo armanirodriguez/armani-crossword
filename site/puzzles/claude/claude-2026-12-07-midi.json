@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-07-midi",
+  "date": "2026-12-07",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Pasta la Vista",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    "...#.....",
+    "###...###",
+    ".....#...",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:PhOBUcUXEf132TjpRnrF9htfkl5BiXLNIUQUG13X4sORK5S/u3Nq3+rghAObYj3P22CHwXuq39DlUlRrZknKD32i/abzwxCMNhD1gekEvakE",
+  "checksum": "0fe16322",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Copied, like a monkey"
+      },
+      {
+        "num": 5,
+        "clue": "Ireland, to the Irish"
+      },
+      {
+        "num": 9,
+        "clue": "Tall farm tower for grain"
+      },
+      {
+        "num": 10,
+        "clue": "Tie up, as a boat"
+      },
+      {
+        "num": 11,
+        "clue": "Long noodles often twirled around a fork"
+      },
+      {
+        "num": 13,
+        "clue": "Number of fingers"
+      },
+      {
+        "num": 14,
+        "clue": "Rub out, as a pencil mark"
+      },
+      {
+        "num": 15,
+        "clue": "Pig's pen"
+      },
+      {
+        "num": 16,
+        "clue": "Short Japanese poem"
+      },
+      {
+        "num": 19,
+        "clue": "Sigh of relief"
+      },
+      {
+        "num": 22,
+        "clue": "Platter of cured meats and cheeses served before the main course"
+      },
+      {
+        "num": 24,
+        "clue": "Flower stalk"
+      },
+      {
+        "num": 25,
+        "clue": "Floppy"
+      },
+      {
+        "num": 26,
+        "clue": "Skirt edges"
+      },
+      {
+        "num": 27,
+        "clue": "Buddies"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Helper: Abbr."
+      },
+      {
+        "num": 2,
+        "clue": "Plumber's tube"
+      },
+      {
+        "num": 3,
+        "clue": "Flair"
+      },
+      {
+        "num": 4,
+        "clue": "Fido or Rover"
+      },
+      {
+        "num": 5,
+        "clue": "___ board (nail file)"
+      },
+      {
+        "num": 6,
+        "clue": "Tiny bit"
+      },
+      {
+        "num": 7,
+        "clue": "Goes bad"
+      },
+      {
+        "num": 8,
+        "clue": "Great Lake next to Ohio"
+      },
+      {
+        "num": 12,
+        "clue": "Worked up, informally"
+      },
+      {
+        "num": 15,
+        "clue": "Reads quickly"
+      },
+      {
+        "num": 16,
+        "clue": "Corned beef ___"
+      },
+      {
+        "num": 17,
+        "clue": "Poker table starter bet"
+      },
+      {
+        "num": 18,
+        "clue": "Thing on a list"
+      },
+      {
+        "num": 19,
+        "clue": "Largest continent"
+      },
+      {
+        "num": 20,
+        "clue": "Web page code"
+      },
+      {
+        "num": 21,
+        "clue": "Jumps on one foot"
+      },
+      {
+        "num": 23,
+        "clue": "Swiss peak"
+      }
+    ]
+  },
+  "theme": "Italian-American restaurant favorites",
+  "publishedAt": "2026-12-06T20:09:40.337Z"
+}
