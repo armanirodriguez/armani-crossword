@@ -1,0 +1,344 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-08",
+  "date": "2026-12-08",
+  "series": "claude",
+  "title": "Lamp Lighters",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....##....#...",
+    ".....#.....#...",
+    "...........#...",
+    "....#....#....#",
+    ".......##......",
+    "...#......#....",
+    "#....##........",
+    "###.........###",
+    "........##....#",
+    "....#......#...",
+    "......##.......",
+    "#....#....#....",
+    "...#...........",
+    "...#.....#.....",
+    "...#....##....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:v1hOxjifkBNULB4nMFt5T8jANsYwa57qyN4Pf/PHo2kWGMF/gATkrJrm2Yb5+hILWIbR2zripozavyQDSZFxK9b4OTl9Iu2Z2uRh8rdwgakY/dmudwqC9ODDt9uNEX8Q4FIYGU+r5Ii9SLE1biAcg6fMQ3G+74JJjWzfhyOBv1XJ7PueagW/GCIIKseduZBwLYKUg/eIMgPOrWBMvIotaVLUg8tsBZdH9rniJFE9ikKS5dsPQ/CB91h3s1O9XpWOrhMbePawY6G0AvasXR0elM0WHmZkpeGHfviYMIYN38d6",
+  "checksum": "01ca1545",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "No longer fresh, as bread"
+      },
+      {
+        "num": 6,
+        "clue": "Swanky"
+      },
+      {
+        "num": 10,
+        "clue": "Phone download"
+      },
+      {
+        "num": 13,
+        "clue": "Ice cream holders"
+      },
+      {
+        "num": 14,
+        "clue": "Salty, like the sea"
+      },
+      {
+        "num": 15,
+        "clue": "Dr. ___ (rapper and Beats co-founder)"
+      },
+      {
+        "num": 16,
+        "clue": "Pixar hit where a rodent becomes a Paris chef"
+      },
+      {
+        "num": 18,
+        "clue": "Moving vehicle"
+      },
+      {
+        "num": 19,
+        "clue": "March 15th, famously"
+      },
+      {
+        "num": 20,
+        "clue": "Places to lift weights"
+      },
+      {
+        "num": 21,
+        "clue": "Hammer's target"
+      },
+      {
+        "num": 23,
+        "clue": "Tiny opening in a homemade eclipse viewer"
+      },
+      {
+        "num": 25,
+        "clue": "TV collie who often went for help"
+      },
+      {
+        "num": 27,
+        "clue": "Perfect score in gymnastics"
+      },
+      {
+        "num": 28,
+        "clue": "Read over"
+      },
+      {
+        "num": 31,
+        "clue": "Campsite shelter"
+      },
+      {
+        "num": 32,
+        "clue": "Identical"
+      },
+      {
+        "num": 34,
+        "clue": "False teeth"
+      },
+      {
+        "num": 36,
+        "clue": "2015 movie whose characters include Joy, Sadness and Anger"
+      },
+      {
+        "num": 39,
+        "clue": "\"Under ___\" (Queen and David Bowie hit)"
+      },
+      {
+        "num": 42,
+        "clue": "Hive dwellers"
+      },
+      {
+        "num": 45,
+        "clue": "Ages and ages"
+      },
+      {
+        "num": 46,
+        "clue": "Scold harshly"
+      },
+      {
+        "num": 49,
+        "clue": "Tape format of old home movies"
+      },
+      {
+        "num": 51,
+        "clue": "Birch-family trees"
+      },
+      {
+        "num": 53,
+        "clue": "Long-haired cat breed"
+      },
+      {
+        "num": 55,
+        "clue": "Misplace"
+      },
+      {
+        "num": 56,
+        "clue": "Achy after a workout"
+      },
+      {
+        "num": 58,
+        "clue": "Furry red \"Sesame Street\" Muppet"
+      },
+      {
+        "num": 59,
+        "clue": "At this moment"
+      },
+      {
+        "num": 60,
+        "clue": "2003 animated tale of a clownfish search across the ocean"
+      },
+      {
+        "num": 63,
+        "clue": "Shade of color"
+      },
+      {
+        "num": 64,
+        "clue": "Inbox message"
+      },
+      {
+        "num": 65,
+        "clue": "Up to now"
+      },
+      {
+        "num": 66,
+        "clue": "Co. relative, in Britain"
+      },
+      {
+        "num": 67,
+        "clue": "Lasso material"
+      },
+      {
+        "num": 68,
+        "clue": "Run-down and shady"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Screenplay"
+      },
+      {
+        "num": 2,
+        "clue": "Suck-ups"
+      },
+      {
+        "num": 3,
+        "clue": "Insect's feeler"
+      },
+      {
+        "num": 4,
+        "clue": "Dog walker's strap"
+      },
+      {
+        "num": 5,
+        "clue": "N.Y. winter clock setting"
+      },
+      {
+        "num": 6,
+        "clue": "Prissy and proper"
+      },
+      {
+        "num": 7,
+        "clue": "Some artists' paints"
+      },
+      {
+        "num": 8,
+        "clue": "Late-night sketch program, for short"
+      },
+      {
+        "num": 9,
+        "clue": "Laughing animal of the savanna"
+      },
+      {
+        "num": 10,
+        "clue": "Counselor"
+      },
+      {
+        "num": 11,
+        "clue": "Pecan candy from New Orleans"
+      },
+      {
+        "num": 12,
+        "clue": "Ballpoint, e.g."
+      },
+      {
+        "num": 14,
+        "clue": "Shopper"
+      },
+      {
+        "num": 17,
+        "clue": "Stare at"
+      },
+      {
+        "num": 22,
+        "clue": "Sharp-witted"
+      },
+      {
+        "num": 24,
+        "clue": "Unlocks"
+      },
+      {
+        "num": 25,
+        "clue": "Longtime \"Tonight Show\" host Jay"
+      },
+      {
+        "num": 26,
+        "clue": "Little green men, for short"
+      },
+      {
+        "num": 29,
+        "clue": "Part of a cow that's milked"
+      },
+      {
+        "num": 30,
+        "clue": "Understand"
+      },
+      {
+        "num": 33,
+        "clue": "Fails to catch"
+      },
+      {
+        "num": 35,
+        "clue": "Potato, botanically"
+      },
+      {
+        "num": 37,
+        "clue": "Hoagies"
+      },
+      {
+        "num": 38,
+        "clue": "Anger"
+      },
+      {
+        "num": 39,
+        "clue": "Pod veggie"
+      },
+      {
+        "num": 40,
+        "clue": "Product launch"
+      },
+      {
+        "num": 41,
+        "clue": "Funded, as a university chair"
+      },
+      {
+        "num": 43,
+        "clue": "Hostile glare"
+      },
+      {
+        "num": 44,
+        "clue": "Faked it"
+      },
+      {
+        "num": 47,
+        "clue": "Month of showers"
+      },
+      {
+        "num": 48,
+        "clue": "Thirteen-year-old, e.g."
+      },
+      {
+        "num": 50,
+        "clue": "Stuck-up"
+      },
+      {
+        "num": 52,
+        "clue": "Send to a specialist"
+      },
+      {
+        "num": 54,
+        "clue": "Taste or touch"
+      },
+      {
+        "num": 56,
+        "clue": "Finger sound"
+      },
+      {
+        "num": 57,
+        "clue": "Garfield's canine pal"
+      },
+      {
+        "num": 59,
+        "clue": "Stanley Cup org."
+      },
+      {
+        "num": 61,
+        "clue": "\"As I see it,\" in texts"
+      },
+      {
+        "num": 62,
+        "clue": "Fuel at the pump"
+      }
+    ]
+  },
+  "theme": "Pixar movies",
+  "publishedAt": "2026-12-07T20:08:48.317Z"
+}

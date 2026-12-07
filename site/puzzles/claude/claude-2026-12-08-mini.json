@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-08-mini",
+  "date": "2026-12-08",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Toy Box",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:J6v7U0Rcu870u2D+oXeXDku84Wjp7ESShw==",
+  "checksum": "e8edc794",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Eyelid hair"
+      },
+      {
+        "num": 5,
+        "clue": "Soothing gel plants"
+      },
+      {
+        "num": 7,
+        "clue": "Pixar robot who tidies up an abandoned Earth"
+      },
+      {
+        "num": 8,
+        "clue": "Grin"
+      },
+      {
+        "num": 9,
+        "clue": "Smell"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Rules passed by Congress"
+      },
+      {
+        "num": 2,
+        "clue": "Famous mission in San Antonio"
+      },
+      {
+        "num": 3,
+        "clue": "Not liquid or gas"
+      },
+      {
+        "num": 4,
+        "clue": "Common greeting"
+      },
+      {
+        "num": 6,
+        "clue": "Fortune-teller"
+      }
+    ]
+  },
+  "theme": "Pixar movies",
+  "publishedAt": "2026-12-07T20:08:48.057Z"
+}

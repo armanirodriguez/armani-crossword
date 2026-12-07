@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-08-midi",
+  "date": "2026-12-08",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Short Features",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    "...#.....",
+    "###...###",
+    ".....#...",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:Ek+39/uyJW57calWrb/uTXwDdWwbRpPjSTJ4XNIBpkr9xiN6nfG5OUlyw+XpaaqF4pwunhNIPDb38xmD0NUhBJVwvqCwgzCnOdCZfpCuPQbP",
+  "checksum": "f4ef3da8",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Giraffe's long feature"
+      },
+      {
+        "num": 5,
+        "clue": "\"Smooth Operator\" singer"
+      },
+      {
+        "num": 9,
+        "clue": "Sunburn soother"
+      },
+      {
+        "num": 10,
+        "clue": "Right away, on a memo"
+      },
+      {
+        "num": 11,
+        "clue": "1998 Pixar film about an ant colony and a troupe of circus performers"
+      },
+      {
+        "num": 13,
+        "clue": "Afternoon snooze"
+      },
+      {
+        "num": 14,
+        "clue": "Hurry"
+      },
+      {
+        "num": 15,
+        "clue": "Young fellow"
+      },
+      {
+        "num": 16,
+        "clue": "Well-known"
+      },
+      {
+        "num": 19,
+        "clue": "Place for a massage"
+      },
+      {
+        "num": 22,
+        "clue": "2023 animated romance between a fire girl and a water guy"
+      },
+      {
+        "num": 24,
+        "clue": "Squad"
+      },
+      {
+        "num": 25,
+        "clue": "Cinderella's big night out"
+      },
+      {
+        "num": 26,
+        "clue": "East, in Spanish"
+      },
+      {
+        "num": 27,
+        "clue": "Navy's football rival"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Indian flatbread"
+      },
+      {
+        "num": 2,
+        "clue": "Island of Napoleon's first exile"
+      },
+      {
+        "num": 3,
+        "clue": "Masterstroke"
+      },
+      {
+        "num": 4,
+        "clue": "Tapped barrel at a party"
+      },
+      {
+        "num": 5,
+        "clue": "Caesar or Cobb"
+      },
+      {
+        "num": 6,
+        "clue": "Sold without a warranty"
+      },
+      {
+        "num": 7,
+        "clue": "Silly"
+      },
+      {
+        "num": 8,
+        "clue": "Fencing sword"
+      },
+      {
+        "num": 12,
+        "clue": "Shelter from the sun"
+      },
+      {
+        "num": 15,
+        "clue": "\"___ think about it\" (casual stalling words)"
+      },
+      {
+        "num": 16,
+        "clue": "Gala celebration"
+      },
+      {
+        "num": 17,
+        "clue": "Pub pours"
+      },
+      {
+        "num": 18,
+        "clue": "Butcher's stock"
+      },
+      {
+        "num": 19,
+        "clue": "Top of a Christmas tree, often"
+      },
+      {
+        "num": 20,
+        "clue": "Coconut-bearing plant"
+      },
+      {
+        "num": 21,
+        "clue": "Friend in a fight"
+      },
+      {
+        "num": 23,
+        "clue": "League of the Lakers and Celtics"
+      }
+    ]
+  },
+  "theme": "Pixar movies",
+  "publishedAt": "2026-12-07T20:08:48.197Z"
+}
