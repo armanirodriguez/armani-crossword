@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-09-midi",
+  "date": "2026-12-09",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Last Trick",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    ".....#...",
+    "###...###",
+    "...#.....",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:vPnjA8dpbMaPpAfY58cMPaoRt0IYznrEitbvh7CDg/zWNhVlbot3Jz+athSwh8IDUT0qsDKvxGG/jGTYodENQfxLJzXSdrmPjTWK3+dC5jJK",
+  "checksum": "3053884b",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Puts to work"
+      },
+      {
+        "num": 5,
+        "clue": "Play divisions"
+      },
+      {
+        "num": 9,
+        "clue": "The Eternal City"
+      },
+      {
+        "num": 10,
+        "clue": "Down in the dumps"
+      },
+      {
+        "num": 11,
+        "clue": "Top dog, in Spanish-flavored slang"
+      },
+      {
+        "num": 13,
+        "clue": "Bowling frame marked with a slash"
+      },
+      {
+        "num": 14,
+        "clue": "Grocery store tote"
+      },
+      {
+        "num": 15,
+        "clue": "Sketch show since 1975, briefly"
+      },
+      {
+        "num": 17,
+        "clue": "Place to get a facial"
+      },
+      {
+        "num": 20,
+        "clue": "Buccaneers home on the Gulf Coast"
+      },
+      {
+        "num": 24,
+        "clue": "Faster-than-light travel on \"Star Trek\""
+      },
+      {
+        "num": 26,
+        "clue": "___ mater"
+      },
+      {
+        "num": 27,
+        "clue": "Auctioneer's last word"
+      },
+      {
+        "num": 28,
+        "clue": "Garden nuisance"
+      },
+      {
+        "num": 29,
+        "clue": "Flock females"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Coffee dispensers at a banquet"
+      },
+      {
+        "num": 2,
+        "clue": "Minestrone, e.g."
+      },
+      {
+        "num": 3,
+        "clue": "Jane Austen novel"
+      },
+      {
+        "num": 4,
+        "clue": "Fortune-tellers"
+      },
+      {
+        "num": 5,
+        "clue": "Years ___"
+      },
+      {
+        "num": 6,
+        "clue": "Golfer's iron, e.g."
+      },
+      {
+        "num": 7,
+        "clue": "Sandwich fish"
+      },
+      {
+        "num": 8,
+        "clue": "Urban haze"
+      },
+      {
+        "num": 12,
+        "clue": "Doesn't buy, maybe"
+      },
+      {
+        "num": 16,
+        "clue": "Slip of memory"
+      },
+      {
+        "num": 17,
+        "clue": "Trade"
+      },
+      {
+        "num": 18,
+        "clue": "Lacking color"
+      },
+      {
+        "num": 19,
+        "clue": "Sleeves cover them"
+      },
+      {
+        "num": 21,
+        "clue": "Kitty's call"
+      },
+      {
+        "num": 22,
+        "clue": "Soccer legend with three World Cup titles"
+      },
+      {
+        "num": 23,
+        "clue": "Tacks on"
+      },
+      {
+        "num": 25,
+        "clue": "Gentle tap"
+      }
+    ]
+  },
+  "theme": "Phrases that end with a card game",
+  "publishedAt": "2026-12-08T20:17:46.558Z"
+}

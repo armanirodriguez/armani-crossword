@@ -1,0 +1,344 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-09",
+  "date": "2026-12-09",
+  "series": "claude",
+  "title": "Final Hand",
+  "author": "Claude",
+  "note": "Handy hint: look at how the three longest answers end.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "......###......",
+    "......#........",
+    "......#........",
+    "....#.......###",
+    "##...#.....#...",
+    "...#.....#.....",
+    "......#...#....",
+    "....#.....#....",
+    "....#...#......",
+    ".....#.....#...",
+    "...#.....#...##",
+    "###.......#....",
+    "........#......",
+    "........#......",
+    "......###......"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:7j5R0R169BypmM4fqQ8raPR6xvQ8BUwowMeAv6SZnCI+MpexzTuXIZqxDa5zIBfByyWqG7NuCj4oqLviH5Ffz/LRZ5IJaePkhHWU8HdA8HM0R0esC+AieWCAnrzCKNzYERsqPu4lSNNMzD1+31dJ7ECcLVY5w6MpedPL2hRt+VKExwul2nLFqM4w1xk+XyFcxHIl42chT4OA94Vx6PWL1PpwcOh9zpBJ+GxlKqOhQCzHX0KgFeCoddlTLArheyfgwZcgPe8O4PQsQAuTvZtWRUsdA9PPiBmWIWPFJmoal2tD",
+  "checksum": "502372fe",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Summer buzzer"
+      },
+      {
+        "num": 7,
+        "clue": "Kitchen feature that might hold a sink"
+      },
+      {
+        "num": 13,
+        "clue": "Language that gave us \"algebra\""
+      },
+      {
+        "num": 14,
+        "clue": "Program that translates source code"
+      },
+      {
+        "num": 16,
+        "clue": "Get by"
+      },
+      {
+        "num": 17,
+        "clue": "Antonym"
+      },
+      {
+        "num": 18,
+        "clue": "Wraps up"
+      },
+      {
+        "num": 19,
+        "clue": "Process, as film"
+      },
+      {
+        "num": 21,
+        "clue": "Craving"
+      },
+      {
+        "num": 23,
+        "clue": "Streep of \"The Devil Wears Prada\""
+      },
+      {
+        "num": 24,
+        "clue": "King, in France"
+      },
+      {
+        "num": 27,
+        "clue": "German cry of dismay"
+      },
+      {
+        "num": 29,
+        "clue": "Extreme"
+      },
+      {
+        "num": 31,
+        "clue": "Strict"
+      },
+      {
+        "num": 33,
+        "clue": "Burnt ___ (crayon color)"
+      },
+      {
+        "num": 35,
+        "clue": "UFO passengers, for short"
+      },
+      {
+        "num": 37,
+        "clue": "They may be stacked against you"
+      },
+      {
+        "num": 38,
+        "clue": "Potter's material"
+      },
+      {
+        "num": 39,
+        "clue": "Runway walker"
+      },
+      {
+        "num": 41,
+        "clue": "Sharpen, as an appetite"
+      },
+      {
+        "num": 42,
+        "clue": "Ireland, in Irish"
+      },
+      {
+        "num": 43,
+        "clue": "Texter's \"one sec\""
+      },
+      {
+        "num": 44,
+        "clue": "Leave on read, say"
+      },
+      {
+        "num": 46,
+        "clue": "Like pecan pie"
+      },
+      {
+        "num": 48,
+        "clue": "Fuss in front of a mirror"
+      },
+      {
+        "num": 50,
+        "clue": "Recipe amt."
+      },
+      {
+        "num": 51,
+        "clue": "Private Instagram notes, briefly"
+      },
+      {
+        "num": 52,
+        "clue": "Work ___"
+      },
+      {
+        "num": 54,
+        "clue": "Phone download"
+      },
+      {
+        "num": 56,
+        "clue": "Events with floats"
+      },
+      {
+        "num": 58,
+        "clue": "El tomate's hue"
+      },
+      {
+        "num": 61,
+        "clue": "Open area in a forest"
+      },
+      {
+        "num": 64,
+        "clue": "Roused from sleep"
+      },
+      {
+        "num": 66,
+        "clue": "Figure out what's wrong with"
+      },
+      {
+        "num": 67,
+        "clue": "Intense, as a storm"
+      },
+      {
+        "num": 68,
+        "clue": "Emphasis"
+      },
+      {
+        "num": 69,
+        "clue": "Special delivery providers?"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Showed up"
+      },
+      {
+        "num": 2,
+        "clue": "Tehran's country"
+      },
+      {
+        "num": 3,
+        "clue": "Chalky Valentine's Day sweets with short messages"
+      },
+      {
+        "num": 4,
+        "clue": "Humble"
+      },
+      {
+        "num": 5,
+        "clue": "Archaeological site"
+      },
+      {
+        "num": 6,
+        "clue": "Nailed, as a test"
+      },
+      {
+        "num": 7,
+        "clue": "Hint at"
+      },
+      {
+        "num": 8,
+        "clue": "Thread holders"
+      },
+      {
+        "num": 9,
+        "clue": "Say \"thilly,\" say?"
+      },
+      {
+        "num": 10,
+        "clue": "\"The Greatest\" of boxing"
+      },
+      {
+        "num": 11,
+        "clue": "Earn after taxes"
+      },
+      {
+        "num": 12,
+        "clue": "Rapper Dr. ___"
+      },
+      {
+        "num": 14,
+        "clue": "Roofed river crossing in rural New England"
+      },
+      {
+        "num": 15,
+        "clue": "Run, as machinery"
+      },
+      {
+        "num": 20,
+        "clue": "First responder, for short"
+      },
+      {
+        "num": 22,
+        "clue": "Sister in a habit"
+      },
+      {
+        "num": 24,
+        "clue": "Fireplace tool left too long in the flames"
+      },
+      {
+        "num": 25,
+        "clue": "What a waiter takes"
+      },
+      {
+        "num": 26,
+        "clue": "Arch of the foot"
+      },
+      {
+        "num": 27,
+        "clue": "Climb"
+      },
+      {
+        "num": 28,
+        "clue": "Hairlike cell projection"
+      },
+      {
+        "num": 30,
+        "clue": "Gentle soul"
+      },
+      {
+        "num": 32,
+        "clue": "Burg"
+      },
+      {
+        "num": 34,
+        "clue": "Russian refusal"
+      },
+      {
+        "num": 36,
+        "clue": "Slender"
+      },
+      {
+        "num": 40,
+        "clue": "Annie and Oliver Twist, for two"
+      },
+      {
+        "num": 45,
+        "clue": "Report card stat, briefly"
+      },
+      {
+        "num": 47,
+        "clue": "Pines"
+      },
+      {
+        "num": 49,
+        "clue": "Rink surface"
+      },
+      {
+        "num": 53,
+        "clue": "Groups of three"
+      },
+      {
+        "num": 55,
+        "clue": "Utah city home to BYU"
+      },
+      {
+        "num": 56,
+        "clue": "Call over the PA"
+      },
+      {
+        "num": 57,
+        "clue": "Back talk"
+      },
+      {
+        "num": 59,
+        "clue": "Yank"
+      },
+      {
+        "num": 60,
+        "clue": "Single bills"
+      },
+      {
+        "num": 61,
+        "clue": "Bank savings options, briefly"
+      },
+      {
+        "num": 62,
+        "clue": "Illuminated"
+      },
+      {
+        "num": 63,
+        "clue": "Corn unit"
+      },
+      {
+        "num": 65,
+        "clue": "Soaked"
+      }
+    ]
+  },
+  "theme": "Phrases that end with a card game",
+  "publishedAt": "2026-12-08T20:17:40.941Z"
+}
