@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-10",
+  "date": "2026-12-10",
+  "series": "claude",
+  "title": "Breaking Point",
+  "author": "Claude",
+  "note": "Handy hint: each theme answer is something you can break.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....#....#....",
+    ".....#....#....",
+    ".....#....#....",
+    "#............##",
+    ".......#...#...",
+    "....#....#.....",
+    "...#....#......",
+    "###.........###",
+    "......#....#...",
+    ".....#....#....",
+    "...#...#.......",
+    "##............#",
+    "....#....#.....",
+    "....#....#.....",
+    "....#....#....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:s3kNwsxE9j8BBiiF55N1jbKAw9Eo6viHmq6nf1/qSg/sLwdvskLf8eKiw2+/OJTduPZodj1yuENgF5Scs02HDb+wWIJJVj/RlV+P3zlvMNLbqdpCSBM3vtYPOvYKQyvgsEkkO+jDSHMmkptfVhGvqncBFcuZ1xFKw71lUEvQmsHuV4p+qQi9EdFJiMO4l+WJ0rlXbVZI4vGF7YEcEkL/7jKJ/K5lQIJ6kn6chzYUtfMpfaeZw3ahHt3at27o4JlKAXkgwN5SYHeP0z4S2qRHYdsNA3Eqd7TDFkxpwNrq/IZO",
+  "checksum": "2b3e3415",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Turf torn up on the fairway"
+      },
+      {
+        "num": 6,
+        "clue": "Ruler's length?"
+      },
+      {
+        "num": 10,
+        "clue": "Noggin, slangily"
+      },
+      {
+        "num": 14,
+        "clue": "___ acid (protein building block)"
+      },
+      {
+        "num": 15,
+        "clue": "Up to the task"
+      },
+      {
+        "num": 16,
+        "clue": "Choir part below soprano"
+      },
+      {
+        "num": 17,
+        "clue": "Lightweight wood for hobby planes"
+      },
+      {
+        "num": 18,
+        "clue": "Silent yeses"
+      },
+      {
+        "num": 19,
+        "clue": "Guns, as an engine"
+      },
+      {
+        "num": 20,
+        "clue": "Barrier to advancement that trailblazers break"
+      },
+      {
+        "num": 23,
+        "clue": "In the pink"
+      },
+      {
+        "num": 24,
+        "clue": "Something to lend"
+      },
+      {
+        "num": 25,
+        "clue": "\"You've got mail\" company"
+      },
+      {
+        "num": 28,
+        "clue": "Itch"
+      },
+      {
+        "num": 29,
+        "clue": "Hoop edges"
+      },
+      {
+        "num": 31,
+        "clue": "Sorta"
+      },
+      {
+        "num": 33,
+        "clue": "Tournament pass"
+      },
+      {
+        "num": 34,
+        "clue": "Ahi, by another name"
+      },
+      {
+        "num": 35,
+        "clue": "Freshly struck, as currency"
+      },
+      {
+        "num": 36,
+        "clue": "Oinker that savers smash open"
+      },
+      {
+        "num": 38,
+        "clue": "Sinks"
+      },
+      {
+        "num": 41,
+        "clue": "Report from a starting pistol"
+      },
+      {
+        "num": 42,
+        "clue": "Deadpan"
+      },
+      {
+        "num": 45,
+        "clue": "Group of eight singers"
+      },
+      {
+        "num": 46,
+        "clue": "Ernie's roommate"
+      },
+      {
+        "num": 47,
+        "clue": "On the house"
+      },
+      {
+        "num": 48,
+        "clue": "Vote in favor"
+      },
+      {
+        "num": 49,
+        "clue": "\"Mr. Blue Sky\" band, for short"
+      },
+      {
+        "num": 51,
+        "clue": "Dependent (on)"
+      },
+      {
+        "num": 53,
+        "clue": "It's broken when a long-quiet friend finally texts again"
+      },
+      {
+        "num": 56,
+        "clue": "Thor's father"
+      },
+      {
+        "num": 58,
+        "clue": "Sneaker or loafer"
+      },
+      {
+        "num": 59,
+        "clue": "Size up"
+      },
+      {
+        "num": 61,
+        "clue": "Litter's smallest"
+      },
+      {
+        "num": 62,
+        "clue": "Strapped"
+      },
+      {
+        "num": 63,
+        "clue": "Place for a strike?"
+      },
+      {
+        "num": 64,
+        "clue": "Marshy spots"
+      },
+      {
+        "num": 65,
+        "clue": "Juniors, often"
+      },
+      {
+        "num": 66,
+        "clue": "Rental agreement"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Tiny bit"
+      },
+      {
+        "num": 2,
+        "clue": "Vivid language in a poem"
+      },
+      {
+        "num": 3,
+        "clue": "It takes one to raise a child, it's said"
+      },
+      {
+        "num": 4,
+        "clue": "Marked down"
+      },
+      {
+        "num": 5,
+        "clue": "Wedding reception speech"
+      },
+      {
+        "num": 6,
+        "clue": "Taking a shine to"
+      },
+      {
+        "num": 7,
+        "clue": "Double-reed instrument"
+      },
+      {
+        "num": 8,
+        "clue": "Classic hits station fare"
+      },
+      {
+        "num": 9,
+        "clue": "Model S maker"
+      },
+      {
+        "num": 10,
+        "clue": "Hayloft's home"
+      },
+      {
+        "num": 11,
+        "clue": "Classy"
+      },
+      {
+        "num": 12,
+        "clue": "Four-wheeler, for short"
+      },
+      {
+        "num": 13,
+        "clue": "Refusals"
+      },
+      {
+        "num": 21,
+        "clue": "\"Who knows?\" gestures"
+      },
+      {
+        "num": 22,
+        "clue": "Bugging"
+      },
+      {
+        "num": 23,
+        "clue": "Airline center"
+      },
+      {
+        "num": 26,
+        "clue": "Keats work"
+      },
+      {
+        "num": 27,
+        "clue": "Young fellow"
+      },
+      {
+        "num": 30,
+        "clue": "Noncommittal answer"
+      },
+      {
+        "num": 32,
+        "clue": "Tattoo artist's supply"
+      },
+      {
+        "num": 34,
+        "clue": "Like some car windows"
+      },
+      {
+        "num": 35,
+        "clue": "Stocking holder"
+      },
+      {
+        "num": 36,
+        "clue": "Kind of chart"
+      },
+      {
+        "num": 37,
+        "clue": "Hurdles"
+      },
+      {
+        "num": 38,
+        "clue": "\"Oh, ___!\""
+      },
+      {
+        "num": 39,
+        "clue": "Unreturnable serve"
+      },
+      {
+        "num": 40,
+        "clue": "Gawking"
+      },
+      {
+        "num": 42,
+        "clue": "Count with fangs"
+      },
+      {
+        "num": 43,
+        "clue": "Goes back on one's word"
+      },
+      {
+        "num": 44,
+        "clue": "However"
+      },
+      {
+        "num": 46,
+        "clue": "Sarcastic \"how sad for you\""
+      },
+      {
+        "num": 47,
+        "clue": "Last act"
+      },
+      {
+        "num": 50,
+        "clue": "Speaks like Daffy Duck"
+      },
+      {
+        "num": 52,
+        "clue": "Kosher"
+      },
+      {
+        "num": 54,
+        "clue": "Picnic crashers"
+      },
+      {
+        "num": 55,
+        "clue": "Any minute now"
+      },
+      {
+        "num": 56,
+        "clue": "Sphere"
+      },
+      {
+        "num": 57,
+        "clue": "Pair"
+      },
+      {
+        "num": 60,
+        "clue": "Hurricane's calm middle"
+      }
+    ]
+  },
+  "theme": "Things that can be broken",
+  "publishedAt": "2026-12-09T20:08:52.182Z"
+}

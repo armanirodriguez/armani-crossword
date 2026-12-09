@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-10-mini",
+  "date": "2026-12-10",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Snap!",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:slLeOp4/tHU6BMX1vQ+TM2fmr5qAylUZnQ==",
+  "checksum": "01da33df",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Harbor"
+      },
+      {
+        "num": 5,
+        "clue": "Money in Mumbai"
+      },
+      {
+        "num": 6,
+        "clue": "Witch's curse that true love's kiss might break"
+      },
+      {
+        "num": 7,
+        "clue": "Like a widely shared video"
+      },
+      {
+        "num": 8,
+        "clue": "Broadway show"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Student, or part of the eye"
+      },
+      {
+        "num": 2,
+        "clue": "\"Carmen,\" for one"
+      },
+      {
+        "num": 3,
+        "clue": "Baton race"
+      },
+      {
+        "num": 4,
+        "clue": "Poker giveaway"
+      },
+      {
+        "num": 5,
+        "clue": "Invitation reply, briefly"
+      }
+    ]
+  },
+  "theme": "Things that can be broken",
+  "publishedAt": "2026-12-09T20:08:52.003Z"
+}

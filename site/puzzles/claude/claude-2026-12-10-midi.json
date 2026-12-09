@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-10-midi",
+  "date": "2026-12-10",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Break Room",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    "...#.....",
+    "###...###",
+    ".....#...",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:xf/id6zJ2XbiU2XB6GdSxKQMd91qydzj2l3qeJ0J2rwVcakPrfTd2sMzx3AhFZl1u6UJg+1qBzVB/gGcqUFKu8pOu+PSnaH8rQjvNVwXPY5m",
+  "checksum": "644d420c",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Guitarist's fret clamp"
+      },
+      {
+        "num": 5,
+        "clue": "Pad, slangily"
+      },
+      {
+        "num": 9,
+        "clue": "From scratch"
+      },
+      {
+        "num": 10,
+        "clue": "Top-notch"
+      },
+      {
+        "num": 11,
+        "clue": "Deadlock that negotiators try to break"
+      },
+      {
+        "num": 13,
+        "clue": "Contact info abbr."
+      },
+      {
+        "num": 14,
+        "clue": "Knight's suit"
+      },
+      {
+        "num": 15,
+        "clue": "Weep"
+      },
+      {
+        "num": 16,
+        "clue": "Like some bulls?"
+      },
+      {
+        "num": 19,
+        "clue": "Garden plot"
+      },
+      {
+        "num": 22,
+        "clue": "You're breaking it if you wear jeans to a black-tie gala"
+      },
+      {
+        "num": 24,
+        "clue": "Penalty"
+      },
+      {
+        "num": 25,
+        "clue": "Wasted, as money"
+      },
+      {
+        "num": 26,
+        "clue": "Beach blanket?"
+      },
+      {
+        "num": 27,
+        "clue": "PlayStation maker"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Ensemble"
+      },
+      {
+        "num": 2,
+        "clue": "Pot starter"
+      },
+      {
+        "num": 3,
+        "clue": "Bell's ring"
+      },
+      {
+        "num": 4,
+        "clue": "Night hooter"
+      },
+      {
+        "num": 5,
+        "clue": "Toyota sedan"
+      },
+      {
+        "num": 6,
+        "clue": "Wander"
+      },
+      {
+        "num": 7,
+        "clue": "Big on"
+      },
+      {
+        "num": 8,
+        "clue": "Keg contents"
+      },
+      {
+        "num": 12,
+        "clue": "British nobles"
+      },
+      {
+        "num": 15,
+        "clue": "Boxed up"
+      },
+      {
+        "num": 16,
+        "clue": "Email attachments, often"
+      },
+      {
+        "num": 17,
+        "clue": "Opera solo"
+      },
+      {
+        "num": 18,
+        "clue": "Ivy in Philly"
+      },
+      {
+        "num": 19,
+        "clue": "Western string tie"
+      },
+      {
+        "num": 20,
+        "clue": "Paradise"
+      },
+      {
+        "num": 21,
+        "clue": "Like morning grass"
+      },
+      {
+        "num": 23,
+        "clue": "Network with an eye logo"
+      }
+    ]
+  },
+  "theme": "Things that can be broken",
+  "publishedAt": "2026-12-09T20:08:52.090Z"
+}
