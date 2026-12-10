@@ -1,0 +1,155 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-11-midi",
+  "date": "2026-12-11",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Launch Points",
+  "author": "Claude",
+  "note": "Space-age hint: check how the two longest answers begin.",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "...###...",
+    ".....#...",
+    ".....#...",
+    ".........",
+    "###...###",
+    ".........",
+    "...#.....",
+    "...#.....",
+    "...###..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:CAA61Xu3Va08Yv+vKV4l3+jNKMdbx4V4YEfgsnRTeDneBI8I7j5jIEbSLNsurxB6XW9p7pmi2cuAep4VF6d0dkjWUeaJmao1wJsEDeljDuK3",
+  "checksum": "b40fca61",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "April 15 org."
+      },
+      {
+        "num": 4,
+        "clue": "Got together"
+      },
+      {
+        "num": 7,
+        "clue": "Engine"
+      },
+      {
+        "num": 10,
+        "clue": "Pub pour"
+      },
+      {
+        "num": 11,
+        "clue": "___ acid"
+      },
+      {
+        "num": 12,
+        "clue": "Olympics chant"
+      },
+      {
+        "num": 13,
+        "clue": "Pouch-bearing mammal, like a wombat"
+      },
+      {
+        "num": 15,
+        "clue": "It may get bruised"
+      },
+      {
+        "num": 16,
+        "clue": "Wriggler a robin might pull from a lawn"
+      },
+      {
+        "num": 22,
+        "clue": "Exist"
+      },
+      {
+        "num": 23,
+        "clue": "Spine-tingling"
+      },
+      {
+        "num": 24,
+        "clue": "Hoop's edge"
+      },
+      {
+        "num": 25,
+        "clue": "Gown"
+      },
+      {
+        "num": 26,
+        "clue": "Vote against"
+      },
+      {
+        "num": 27,
+        "clue": "Green-lights"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Mosque leader"
+      },
+      {
+        "num": 2,
+        "clue": "Tomato variety"
+      },
+      {
+        "num": 3,
+        "clue": "Commotion"
+      },
+      {
+        "num": 4,
+        "clue": "Hawaiian island, or the demigod in \"Moana\""
+      },
+      {
+        "num": 5,
+        "clue": "\"Frozen\" queen"
+      },
+      {
+        "num": 6,
+        "clue": "Duck or its color"
+      },
+      {
+        "num": 8,
+        "clue": "Beginning"
+      },
+      {
+        "num": 9,
+        "clue": "___ up (manhandled)"
+      },
+      {
+        "num": 14,
+        "clue": "Electricity"
+      },
+      {
+        "num": 16,
+        "clue": "Take home"
+      },
+      {
+        "num": 17,
+        "clue": "Opera solo"
+      },
+      {
+        "num": 18,
+        "clue": "\"Ratatouille\" rat"
+      },
+      {
+        "num": 19,
+        "clue": "Cookie with a twist"
+      },
+      {
+        "num": 20,
+        "clue": "Board game of world domination"
+      },
+      {
+        "num": 21,
+        "clue": "Pigsty"
+      }
+    ]
+  },
+  "theme": "Words and phrases that begin with a planet's name",
+  "publishedAt": "2026-12-10T20:07:52.718Z"
+}

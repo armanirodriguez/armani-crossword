@@ -1,0 +1,336 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-11",
+  "date": "2026-12-11",
+  "series": "claude",
+  "title": "Out of This World",
+  "author": "Claude",
+  "note": "Handy hint: look at how the three longest answers begin.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "...#......#....",
+    "...#......#....",
+    "...#...........",
+    "........##.....",
+    "##.....#.......",
+    "....#......#...",
+    "....###.....###",
+    "...............",
+    "###.....###....",
+    "...#......#....",
+    ".......#.....##",
+    ".....##........",
+    "...........#...",
+    "....#......#...",
+    "....#......#..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:eZYiZrZoop5DgjIMmQXIBTsVEvWa/zpkwAMr+w9NLwcp412RWhAiUXG1Di2Pr5kM9B4gxZYkNojPLHExCSzQXb4aVob5DavqWhaecp0Umu9ubnHqo7nZyC6JpD4MleMvs2JEm6snOCh3Spqf5ZBeeSTlSTXaZ3eHMuz+jVhFfef/2XoEEXs42UQHGb5q497bs7P/PKHEqldWP2en6QinmeUhYp7r9NgWdEjJCdAt0jxzngnsTl15dhZgOIGEnI8IAwSCGoGVWZ0m4y/jfwnpqqIna/f5B8jKhf/2WC/pBaNe",
+  "checksum": "2f4469ff",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Network with an eye for a logo"
+      },
+      {
+        "num": 4,
+        "clue": "Washed-out"
+      },
+      {
+        "num": 10,
+        "clue": "Column in the standings"
+      },
+      {
+        "num": 14,
+        "clue": "Solo with a Wookiee co-pilot"
+      },
+      {
+        "num": 15,
+        "clue": "Grande of pop"
+      },
+      {
+        "num": 16,
+        "clue": "\"___ just me?\""
+      },
+      {
+        "num": 17,
+        "clue": "Stretch on a timeline"
+      },
+      {
+        "num": 18,
+        "clue": "Armless beauty at the Louvre"
+      },
+      {
+        "num": 20,
+        "clue": "Rooted (out)"
+      },
+      {
+        "num": 22,
+        "clue": "Shown the door"
+      },
+      {
+        "num": 23,
+        "clue": "\"Tik Tok\" singer"
+      },
+      {
+        "num": 24,
+        "clue": "Drifting through the air, as an aroma"
+      },
+      {
+        "num": 26,
+        "clue": "Follow covertly"
+      },
+      {
+        "num": 28,
+        "clue": "Up, in Spanish"
+      },
+      {
+        "num": 30,
+        "clue": "Messy room, metaphorically"
+      },
+      {
+        "num": 31,
+        "clue": "Flat-pack furniture giant"
+      },
+      {
+        "num": 32,
+        "clue": "Choose by ballot"
+      },
+      {
+        "num": 34,
+        "clue": "Monumental"
+      },
+      {
+        "num": 41,
+        "clue": "Picky ___"
+      },
+      {
+        "num": 42,
+        "clue": "Rush order initials"
+      },
+      {
+        "num": 43,
+        "clue": "Taste of wine"
+      },
+      {
+        "num": 46,
+        "clue": "Rappers' contributions"
+      },
+      {
+        "num": 49,
+        "clue": "Patrol officers"
+      },
+      {
+        "num": 50,
+        "clue": "Issue forth"
+      },
+      {
+        "num": 52,
+        "clue": "Printed falsehood that may lead to a lawsuit"
+      },
+      {
+        "num": 54,
+        "clue": "Part of a stage nearest the audience"
+      },
+      {
+        "num": 55,
+        "clue": "Old-timer, so to speak"
+      },
+      {
+        "num": 58,
+        "clue": "1996 Tim Burton sci-fi spoof"
+      },
+      {
+        "num": 61,
+        "clue": "Sched. placeholder"
+      },
+      {
+        "num": 62,
+        "clue": "Sunburn soother"
+      },
+      {
+        "num": 63,
+        "clue": "World ___"
+      },
+      {
+        "num": 64,
+        "clue": "Cry upon spotting a mouse"
+      },
+      {
+        "num": 65,
+        "clue": "D.C. ballclub, informally"
+      },
+      {
+        "num": 66,
+        "clue": "Place for canned goods"
+      },
+      {
+        "num": 67,
+        "clue": "Dr. ___ (Beats co-founder)"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Toque wearer"
+      },
+      {
+        "num": 2,
+        "clue": "Unadorned"
+      },
+      {
+        "num": 3,
+        "clue": "More sarcastic"
+      },
+      {
+        "num": 4,
+        "clue": "Blacktops"
+      },
+      {
+        "num": 5,
+        "clue": "Queen of Soul"
+      },
+      {
+        "num": 6,
+        "clue": "Straightforward, as a plot"
+      },
+      {
+        "num": 7,
+        "clue": "Sing the praises of"
+      },
+      {
+        "num": 8,
+        "clue": "Useful connections"
+      },
+      {
+        "num": 9,
+        "clue": "Teller of corny jokes, stereotypically"
+      },
+      {
+        "num": 10,
+        "clue": "Speed ___"
+      },
+      {
+        "num": 11,
+        "clue": "Egyptian god of the afterlife"
+      },
+      {
+        "num": 12,
+        "clue": "Like the K in \"knot\""
+      },
+      {
+        "num": 13,
+        "clue": "Old-fashioned and dull"
+      },
+      {
+        "num": 19,
+        "clue": "Rub out"
+      },
+      {
+        "num": 21,
+        "clue": "Identify (with)"
+      },
+      {
+        "num": 24,
+        "clue": "Droop"
+      },
+      {
+        "num": 25,
+        "clue": "Help in a heist"
+      },
+      {
+        "num": 26,
+        "clue": "Even result"
+      },
+      {
+        "num": 27,
+        "clue": "Letters before an alias"
+      },
+      {
+        "num": 29,
+        "clue": "Raises"
+      },
+      {
+        "num": 33,
+        "clue": "Copies with tissue paper"
+      },
+      {
+        "num": 35,
+        "clue": "Camila Cabello hit named for a capital"
+      },
+      {
+        "num": 36,
+        "clue": "Editor's \"leave it\""
+      },
+      {
+        "num": 37,
+        "clue": "Roll-call reply"
+      },
+      {
+        "num": 38,
+        "clue": "Cut off"
+      },
+      {
+        "num": 39,
+        "clue": "Siesta"
+      },
+      {
+        "num": 40,
+        "clue": "Recalculating device, for short"
+      },
+      {
+        "num": 43,
+        "clue": "Sailor"
+      },
+      {
+        "num": 44,
+        "clue": "Leaping antelope"
+      },
+      {
+        "num": 45,
+        "clue": "Repeat mindlessly"
+      },
+      {
+        "num": 47,
+        "clue": "Evoke"
+      },
+      {
+        "num": 48,
+        "clue": "Hook, line and ___"
+      },
+      {
+        "num": 51,
+        "clue": "Snoops"
+      },
+      {
+        "num": 53,
+        "clue": "Domineering"
+      },
+      {
+        "num": 55,
+        "clue": "Mend, as a sock"
+      },
+      {
+        "num": 56,
+        "clue": "Ride-hailing app"
+      },
+      {
+        "num": 57,
+        "clue": "Leaf-gathering tool"
+      },
+      {
+        "num": 59,
+        "clue": "Recipe amt."
+      },
+      {
+        "num": 60,
+        "clue": "Gossip, in slang"
+      }
+    ]
+  },
+  "theme": "Words and phrases that begin with a planet's name",
+  "publishedAt": "2026-12-10T20:07:52.816Z"
+}
