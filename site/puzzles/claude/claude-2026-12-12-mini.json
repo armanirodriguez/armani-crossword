@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-12-mini",
+  "date": "2026-12-12",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Say Cheese",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:+RPkvY+X1ow7a8MhuYYPrRYpEJLs7tN7Bw==",
+  "checksum": "eafce99b",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Doctrines"
+      },
+      {
+        "num": 5,
+        "clue": "Inbox arrival"
+      },
+      {
+        "num": 6,
+        "clue": "Cheese named for a Dutch town"
+      },
+      {
+        "num": 7,
+        "clue": "Bold"
+      },
+      {
+        "num": 8,
+        "clue": "\"Leave it in,\" to an editor"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Folder's words at the poker table"
+      },
+      {
+        "num": 2,
+        "clue": "Brown in a pan"
+      },
+      {
+        "num": 3,
+        "clue": "Thick of things"
+      },
+      {
+        "num": 4,
+        "clue": "Totally crush it, in slang"
+      },
+      {
+        "num": 5,
+        "clue": "Over-easy order"
+      }
+    ]
+  },
+  "theme": "Foods and drinks named after places",
+  "publishedAt": "2026-12-11T20:08:02.850Z"
+}

@@ -1,0 +1,336 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-12",
+  "date": "2026-12-12",
+  "series": "claude",
+  "title": "Local Flavor",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "....#...###....",
+    "....#...#......",
+    "........#......",
+    "###............",
+    "#......#....###",
+    "#....#...##....",
+    "......#....#...",
+    "...............",
+    "...#....#......",
+    "....##...#....#",
+    "###....#......#",
+    "............###",
+    "......#........",
+    "......#...#....",
+    "....###...#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:pycJOQ05H+tC2o2aRp0x7WniNlumW04nfw4RLQLE4wf4sg4C6qlQcibILSgwPYy3NoSvoHSufDvxNPAHaEgtZhUWt5oy2Z9EiDUpWOvvvBwl4HJ8wz8EyCY6KUxYxGRaP7hKwh7WxTwypYTwUGVFG13dVICmRu2B/I1XsATAj0FmSbyXYljDs3SRbNC8/nC1P2HI3kBxxrszcJJU1NvHbZcaT6pYJgBBxbJwdy5GwPMb1o1jjngEwuXWtW7BwzmMeFxwt7VzjTIGhdINTLmPFK/0A+HgMSZ9gXsHgTRScbbw",
+  "checksum": "8544e82c",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Grouse"
+      },
+      {
+        "num": 5,
+        "clue": "Eye network"
+      },
+      {
+        "num": 8,
+        "clue": "Left at sea"
+      },
+      {
+        "num": 12,
+        "clue": "Crumbly topping for a Greek salad"
+      },
+      {
+        "num": 13,
+        "clue": "Sign of late summer"
+      },
+      {
+        "num": 14,
+        "clue": "National park on Mount Desert Island"
+      },
+      {
+        "num": 16,
+        "clue": "Spoil at dinnertime, perhaps"
+      },
+      {
+        "num": 18,
+        "clue": "Lugging"
+      },
+      {
+        "num": 19,
+        "clue": "Spicy bar order that originated upstate"
+      },
+      {
+        "num": 21,
+        "clue": "Ultimatum ender"
+      },
+      {
+        "num": 23,
+        "clue": "\"___ over it!\""
+      },
+      {
+        "num": 24,
+        "clue": "Make a convincing case for"
+      },
+      {
+        "num": 25,
+        "clue": "Lunes, por ejemplo"
+      },
+      {
+        "num": 27,
+        "clue": "Kerfuffle"
+      },
+      {
+        "num": 31,
+        "clue": "They may be bobbed"
+      },
+      {
+        "num": 33,
+        "clue": "Corner"
+      },
+      {
+        "num": 36,
+        "clue": "Yoko who co-wrote \"Imagine\""
+      },
+      {
+        "num": 37,
+        "clue": "Mini cabbages with a capital connection"
+      },
+      {
+        "num": 40,
+        "clue": "Do-over on the court"
+      },
+      {
+        "num": 41,
+        "clue": "Side"
+      },
+      {
+        "num": 42,
+        "clue": "Caesar's ally turned rival"
+      },
+      {
+        "num": 43,
+        "clue": "Sizes up"
+      },
+      {
+        "num": 45,
+        "clue": "Labor Day's mo."
+      },
+      {
+        "num": 47,
+        "clue": "Well, in Grenoble"
+      },
+      {
+        "num": 48,
+        "clue": "Elects (to)"
+      },
+      {
+        "num": 51,
+        "clue": "Brought up short"
+      },
+      {
+        "num": 53,
+        "clue": "Mile High breakfast"
+      },
+      {
+        "num": 57,
+        "clue": "Pal of Jerry, George and Kramer"
+      },
+      {
+        "num": 58,
+        "clue": "Hostile"
+      },
+      {
+        "num": 62,
+        "clue": "Trees that quake"
+      },
+      {
+        "num": 63,
+        "clue": "Blubber"
+      },
+      {
+        "num": 64,
+        "clue": "Simba's mate"
+      },
+      {
+        "num": 65,
+        "clue": "Hold up"
+      },
+      {
+        "num": 66,
+        "clue": "\"Didn't need to know that!\""
+      },
+      {
+        "num": 67,
+        "clue": "Handle"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "One who keeps the books, briefly"
+      },
+      {
+        "num": 2,
+        "clue": "Gun"
+      },
+      {
+        "num": 3,
+        "clue": "Had"
+      },
+      {
+        "num": 4,
+        "clue": "They're pressed in a weight room"
+      },
+      {
+        "num": 5,
+        "clue": "Staff symbols"
+      },
+      {
+        "num": 6,
+        "clue": "Bulked (up)"
+      },
+      {
+        "num": 7,
+        "clue": "Pop"
+      },
+      {
+        "num": 8,
+        "clue": "Places for grills"
+      },
+      {
+        "num": 9,
+        "clue": "Thor's father"
+      },
+      {
+        "num": 10,
+        "clue": "Boxing venue"
+      },
+      {
+        "num": 11,
+        "clue": "What \"it\" does?"
+      },
+      {
+        "num": 14,
+        "clue": "Building block of matter"
+      },
+      {
+        "num": 15,
+        "clue": "Intimidates"
+      },
+      {
+        "num": 17,
+        "clue": "Most stuffed"
+      },
+      {
+        "num": 20,
+        "clue": "Pants-on-fire types"
+      },
+      {
+        "num": 21,
+        "clue": "Fish hawk"
+      },
+      {
+        "num": 22,
+        "clue": "Standing"
+      },
+      {
+        "num": 26,
+        "clue": "Answer to a knock"
+      },
+      {
+        "num": 28,
+        "clue": "Rug not found on the floor"
+      },
+      {
+        "num": 29,
+        "clue": "Mean"
+      },
+      {
+        "num": 30,
+        "clue": "Promising"
+      },
+      {
+        "num": 31,
+        "clue": "Up to the task"
+      },
+      {
+        "num": 32,
+        "clue": "Date"
+      },
+      {
+        "num": 34,
+        "clue": "Something to download"
+      },
+      {
+        "num": 35,
+        "clue": "Issue"
+      },
+      {
+        "num": 38,
+        "clue": "Rodeo rope"
+      },
+      {
+        "num": 39,
+        "clue": "Leaving out"
+      },
+      {
+        "num": 44,
+        "clue": "Like Sputnik"
+      },
+      {
+        "num": 46,
+        "clue": "Wunderkind"
+      },
+      {
+        "num": 49,
+        "clue": "Ivy in Philly"
+      },
+      {
+        "num": 50,
+        "clue": "Uno + dos"
+      },
+      {
+        "num": 52,
+        "clue": "Excuse, maybe"
+      },
+      {
+        "num": 53,
+        "clue": "Pass out cards"
+      },
+      {
+        "num": 54,
+        "clue": "Queen who lets it go"
+      },
+      {
+        "num": 55,
+        "clue": "Catches some Z's"
+      },
+      {
+        "num": 56,
+        "clue": "Fine spray"
+      },
+      {
+        "num": 59,
+        "clue": "Sedan or coupe"
+      },
+      {
+        "num": 60,
+        "clue": "Champ who floated like a butterfly"
+      },
+      {
+        "num": 61,
+        "clue": "Circuit"
+      }
+    ]
+  },
+  "theme": "Foods and drinks named after places",
+  "publishedAt": "2026-12-11T20:08:03.169Z"
+}

@@ -1,0 +1,155 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-12-midi",
+  "date": "2026-12-12",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Place Settings",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "...##....",
+    "...#.....",
+    "...#.....",
+    ".........",
+    "###...###",
+    ".........",
+    ".....#...",
+    ".....#...",
+    "....##..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:7LjB1WdZts9YkknMTCt9zCmvmnENvQhln5VQkfDmTHilJyzGd4gWcsZd1CjaApDY2QjodFmrrJ1ndZPiZr/6oA2OOWjnNpkf7p0YHL+QpzBn",
+  "checksum": "da730fcd",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Crib"
+      },
+      {
+        "num": 4,
+        "clue": "Flew"
+      },
+      {
+        "num": 8,
+        "clue": "Ripen"
+      },
+      {
+        "num": 9,
+        "clue": "Rock that splits into layers"
+      },
+      {
+        "num": 10,
+        "clue": "Day after Mon."
+      },
+      {
+        "num": 11,
+        "clue": "Past or future, e.g."
+      },
+      {
+        "num": 12,
+        "clue": "Patty whose name hails from a German port"
+      },
+      {
+        "num": 14,
+        "clue": "Plate caller, briefly"
+      },
+      {
+        "num": 15,
+        "clue": "Bubbly from northeastern France"
+      },
+      {
+        "num": 21,
+        "clue": "\"___ see that!\" (\"Give it here!\")"
+      },
+      {
+        "num": 22,
+        "clue": "Sound of happy munching"
+      },
+      {
+        "num": 23,
+        "clue": "Ready to go off, as an alarm"
+      },
+      {
+        "num": 24,
+        "clue": "Point"
+      },
+      {
+        "num": 25,
+        "clue": "Golf club with a big head"
+      },
+      {
+        "num": 26,
+        "clue": "Dryly funny"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Course"
+      },
+      {
+        "num": 2,
+        "clue": "Oaxaca water"
+      },
+      {
+        "num": 3,
+        "clue": "Judge"
+      },
+      {
+        "num": 4,
+        "clue": "Everest guide"
+      },
+      {
+        "num": 5,
+        "clue": "Twinge"
+      },
+      {
+        "num": 6,
+        "clue": "Additionally"
+      },
+      {
+        "num": 7,
+        "clue": "Bucks, say"
+      },
+      {
+        "num": 9,
+        "clue": "At a loss"
+      },
+      {
+        "num": 13,
+        "clue": "Down"
+      },
+      {
+        "num": 15,
+        "clue": "Scratch"
+      },
+      {
+        "num": 16,
+        "clue": "Rescuer of the day"
+      },
+      {
+        "num": 17,
+        "clue": "Fuel for an argument, figuratively"
+      },
+      {
+        "num": 18,
+        "clue": "Worry (at)"
+      },
+      {
+        "num": 19,
+        "clue": "Dark film genre"
+      },
+      {
+        "num": 20,
+        "clue": "Award for a sitcom star"
+      }
+    ]
+  },
+  "theme": "Foods and drinks named after places",
+  "publishedAt": "2026-12-11T20:08:03.003Z"
+}
