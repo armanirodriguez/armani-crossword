@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-13-mini",
+  "date": "2026-12-13",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Flip Side",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    "....#",
+    ".....",
+    "#....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:J/NpxPDH1G+2XElT6kC4/XXW1+HhritFcA==",
+  "checksum": "2dd7b81b",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Taylor Swift's The ___ Tour"
+      },
+      {
+        "num": 5,
+        "clue": "\"___ Mia!\" (ABBA hit)"
+      },
+      {
+        "num": 6,
+        "clue": "Like a light switch with just two settings"
+      },
+      {
+        "num": 8,
+        "clue": "Street ___ (respect, in slang)"
+      },
+      {
+        "num": 9,
+        "clue": "German title for a man"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Moody rock genre"
+      },
+      {
+        "num": 2,
+        "clue": "Dressing for wings"
+      },
+      {
+        "num": 3,
+        "clue": "Love, in Italian"
+      },
+      {
+        "num": 4,
+        "clue": "Less risky"
+      },
+      {
+        "num": 7,
+        "clue": "New Deal prez"
+      }
+    ]
+  },
+  "theme": "Phrases built from a pair of opposites",
+  "publishedAt": "2026-12-12T20:10:00.691Z"
+}

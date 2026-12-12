@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-13",
+  "date": "2026-12-13",
+  "series": "claude",
+  "title": "Opposites Attract",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "....#....#.....",
+    "....#....#.....",
+    "....#....#.....",
+    "#............##",
+    "...#...#.......",
+    ".....#.....#...",
+    "......#...#....",
+    "###.........###",
+    "....#...#......",
+    "...#.....#.....",
+    ".......#...#...",
+    "##............#",
+    ".....#....#....",
+    ".....#....#....",
+    ".....#....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:WwB/j/FiR2+LFI9Dv/kiaQHdmUpL8uttnBE2eeCBkh9mwP6Uqn/2hSSFBgZ303Zm1AyxV+Q1jTMtchyRdBnQxMnTyH9Oii2S0HhVfPQnDvQEJuuucsroEeHK7+fByhT04pQ1IqNLwDvm5DUZa7sXeJKDp0D3yB30rmKRVzrJdYB3BgGwKDWKBmbMPP8AthRJeapRIRRRbU6CgeLD8EuPUHQQUSk/XSRa5sQBMwzZm2xbZdHawX6By/X0hBzZJLBBBZ+raJGQya+umQzMla87MWS8uQjGU9impZrZkcDtmAUO",
+  "checksum": "b9d46385",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Spring warming, in a way"
+      },
+      {
+        "num": 5,
+        "clue": "It may be shoveled"
+      },
+      {
+        "num": 9,
+        "clue": "Rack up"
+      },
+      {
+        "num": 14,
+        "clue": "Draped garment from Delhi"
+      },
+      {
+        "num": 15,
+        "clue": "Skirt that reaches the ankles"
+      },
+      {
+        "num": 16,
+        "clue": "Totally for real, in slang"
+      },
+      {
+        "num": 17,
+        "clue": "It's driven to the net on ice"
+      },
+      {
+        "num": 18,
+        "clue": "Black cat, to the superstitious"
+      },
+      {
+        "num": 19,
+        "clue": "One voting on another's behalf"
+      },
+      {
+        "num": 20,
+        "clue": "Good times and bad, as a loyal friend sticks through"
+      },
+      {
+        "num": 23,
+        "clue": "Side out of the wind"
+      },
+      {
+        "num": 24,
+        "clue": "Serve that gets redone"
+      },
+      {
+        "num": 25,
+        "clue": "Pastime with oars or sails"
+      },
+      {
+        "num": 28,
+        "clue": "Engine booster"
+      },
+      {
+        "num": 30,
+        "clue": "Lugs"
+      },
+      {
+        "num": 32,
+        "clue": "Chaotic scene, figuratively"
+      },
+      {
+        "num": 33,
+        "clue": "Lose moisture, as a sponge left in the sun"
+      },
+      {
+        "num": 35,
+        "clue": "Producer Dr. ___"
+      },
+      {
+        "num": 36,
+        "clue": "Give a little, as rules"
+      },
+      {
+        "num": 37,
+        "clue": "Rush-hour traffic description"
+      },
+      {
+        "num": 40,
+        "clue": "December 24 and 31, e.g."
+      },
+      {
+        "num": 43,
+        "clue": "Snag, as a deal"
+      },
+      {
+        "num": 44,
+        "clue": "Pint parts"
+      },
+      {
+        "num": 48,
+        "clue": "Madre's sister"
+      },
+      {
+        "num": 49,
+        "clue": "Looked closely (over)"
+      },
+      {
+        "num": 51,
+        "clue": "Sound of someone sawing logs?"
+      },
+      {
+        "num": 52,
+        "clue": "Ride share to the office"
+      },
+      {
+        "num": 54,
+        "clue": "Kind of milk at a coffee shop"
+      },
+      {
+        "num": 56,
+        "clue": "Acorn or almond"
+      },
+      {
+        "num": 57,
+        "clue": "Where a missing glove might turn up at school"
+      },
+      {
+        "num": 60,
+        "clue": "Came to"
+      },
+      {
+        "num": 62,
+        "clue": "Pose master?"
+      },
+      {
+        "num": 63,
+        "clue": "Grind away"
+      },
+      {
+        "num": 65,
+        "clue": "Grave and clear-thinking"
+      },
+      {
+        "num": 66,
+        "clue": "\"Best day ___!\""
+      },
+      {
+        "num": 67,
+        "clue": "\"___ girl!\""
+      },
+      {
+        "num": 68,
+        "clue": "Equals"
+      },
+      {
+        "num": 69,
+        "clue": "Truth's alternative at a sleepover"
+      },
+      {
+        "num": 70,
+        "clue": "Take to heart"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Recipe amt."
+      },
+      {
+        "num": 2,
+        "clue": "Snooty pride"
+      },
+      {
+        "num": 3,
+        "clue": "Sport for Robin Hood"
+      },
+      {
+        "num": 4,
+        "clue": "User-edited website"
+      },
+      {
+        "num": 5,
+        "clue": "Signal from a chimney"
+      },
+      {
+        "num": 6,
+        "clue": "Broadway Joe of the Jets"
+      },
+      {
+        "num": 7,
+        "clue": "Team in a yoke"
+      },
+      {
+        "num": 8,
+        "clue": "Red cheeks after a day on the slopes, maybe"
+      },
+      {
+        "num": 9,
+        "clue": "Pack leaders"
+      },
+      {
+        "num": 10,
+        "clue": "Deserve"
+      },
+      {
+        "num": 11,
+        "clue": "Fret endlessly"
+      },
+      {
+        "num": 12,
+        "clue": "Number opposite one on a die"
+      },
+      {
+        "num": 13,
+        "clue": "Messy bedroom, hyperbolically"
+      },
+      {
+        "num": 21,
+        "clue": "Influence"
+      },
+      {
+        "num": 22,
+        "clue": "Ohio city on Lake Erie"
+      },
+      {
+        "num": 23,
+        "clue": "Co. relative, in Britain"
+      },
+      {
+        "num": 26,
+        "clue": "\"No,\" in Nice"
+      },
+      {
+        "num": 27,
+        "clue": "Thor or Apollo"
+      },
+      {
+        "num": 29,
+        "clue": "Person in charge"
+      },
+      {
+        "num": 31,
+        "clue": "\"Haste makes waste,\" for one"
+      },
+      {
+        "num": 34,
+        "clue": "Besides"
+      },
+      {
+        "num": 36,
+        "clue": "Beethoven's birthplace"
+      },
+      {
+        "num": 38,
+        "clue": "Leveraged (a small edge) into something bigger"
+      },
+      {
+        "num": 39,
+        "clue": "Zest"
+      },
+      {
+        "num": 40,
+        "clue": "List shortener"
+      },
+      {
+        "num": 41,
+        "clue": "By way of"
+      },
+      {
+        "num": 42,
+        "clue": "Common piercing spot"
+      },
+      {
+        "num": 45,
+        "clue": "Imply"
+      },
+      {
+        "num": 46,
+        "clue": "Well-read"
+      },
+      {
+        "num": 47,
+        "clue": "Tennis unit"
+      },
+      {
+        "num": 49,
+        "clue": "Wannabes"
+      },
+      {
+        "num": 50,
+        "clue": "Los Angeles ballplayer"
+      },
+      {
+        "num": 53,
+        "clue": "Game with a royal flush"
+      },
+      {
+        "num": 55,
+        "clue": "Ablaze"
+      },
+      {
+        "num": 58,
+        "clue": "Brilliant star burst"
+      },
+      {
+        "num": 59,
+        "clue": "The Beehive State"
+      },
+      {
+        "num": 60,
+        "clue": "Cleopatra's snake"
+      },
+      {
+        "num": 61,
+        "clue": "Sorrow"
+      },
+      {
+        "num": 64,
+        "clue": "Young fellow"
+      }
+    ]
+  },
+  "theme": "Phrases built from a pair of opposites",
+  "publishedAt": "2026-12-12T20:10:00.929Z"
+}

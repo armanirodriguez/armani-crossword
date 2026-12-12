@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-13-midi",
+  "date": "2026-12-13",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Polar Opposites",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    "...#.....",
+    "###...###",
+    ".....#...",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:zCJ4ITLPioBsf5TaKRsx5MPsFDQ8e1QpMEWENvU3ZZEZHKfTGYWsPHMxx2zatDMbG7mfMNCjpHSy155NqCdSCbhHiFnCBcJXRYMNVi3A8YWM",
+  "checksum": "22987f9c",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Garden patch"
+      },
+      {
+        "num": 5,
+        "clue": "Banister"
+      },
+      {
+        "num": 9,
+        "clue": "Stitch's best friend in a Disney film"
+      },
+      {
+        "num": 10,
+        "clue": "Soothing gel source"
+      },
+      {
+        "num": 11,
+        "clue": "How a yo-yo travels"
+      },
+      {
+        "num": 13,
+        "clue": "Month for Mother's Day"
+      },
+      {
+        "num": 14,
+        "clue": "Smidgens"
+      },
+      {
+        "num": 15,
+        "clue": "Cable news channel since 1980"
+      },
+      {
+        "num": 16,
+        "clue": "Look without blinking"
+      },
+      {
+        "num": 19,
+        "clue": "Set, as a table"
+      },
+      {
+        "num": 22,
+        "clue": "Regardless of the final score"
+      },
+      {
+        "num": 24,
+        "clue": "Picnic crashers"
+      },
+      {
+        "num": 25,
+        "clue": "Showstopper at the opera"
+      },
+      {
+        "num": 26,
+        "clue": "Weeks off in an NFL season"
+      },
+      {
+        "num": 27,
+        "clue": "Grizzly, e.g."
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Choice, as a job"
+      },
+      {
+        "num": 2,
+        "clue": "Dua of \"Levitating\""
+      },
+      {
+        "num": 3,
+        "clue": "Skin care brand"
+      },
+      {
+        "num": 4,
+        "clue": "Whole bunch"
+      },
+      {
+        "num": 5,
+        "clue": "Gas in a basement test"
+      },
+      {
+        "num": 6,
+        "clue": "\"Thanks ___!\""
+      },
+      {
+        "num": 7,
+        "clue": "Hawkeye State"
+      },
+      {
+        "num": 8,
+        "clue": "Camera part"
+      },
+      {
+        "num": 12,
+        "clue": "Spot for a late-night stack of pancakes"
+      },
+      {
+        "num": 15,
+        "clue": "Annoyed"
+      },
+      {
+        "num": 16,
+        "clue": "Cotton-tipped stick"
+      },
+      {
+        "num": 17,
+        "clue": "Itty-bitty"
+      },
+      {
+        "num": 18,
+        "clue": "Chip in before the deal"
+      },
+      {
+        "num": 19,
+        "clue": "Tales passed along through generations"
+      },
+      {
+        "num": 20,
+        "clue": "Largest continent"
+      },
+      {
+        "num": 21,
+        "clue": "It ends at midnight on December 31"
+      },
+      {
+        "num": 23,
+        "clue": "Popular retriever, for short"
+      }
+    ]
+  },
+  "theme": "Phrases built from a pair of opposites",
+  "publishedAt": "2026-12-12T20:10:00.813Z"
+}
