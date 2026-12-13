@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-14",
+  "date": "2026-12-14",
+  "series": "claude",
+  "title": "Child's Play",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "....###....#...",
+    "......#....#...",
+    "......#....#...",
+    "##............#",
+    ".......#.......",
+    "....##...##....",
+    "...#....#......",
+    "###.........###",
+    "......#....#...",
+    "....##...##....",
+    ".......#.......",
+    "#............##",
+    "...#....#......",
+    "...#....#......",
+    "...#....###...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:L/lZe6W7svZhc2pKN8CZICIdfpsb604M/3qNhCn3fUt2loXzbvELFuDOY6rZ2Gm8MYbCgm5TlqilgQ1g7mjJEl2umOAXencEe6YpUXLh+5PcFvy6HpdxYVC5mo7G669NIyUx0odq9+v41m4evxDym43X1Ir+FZIZLO85N8IJqO0I5irwj99XIoSgOPv48KNbvVXjbfgLttA9etAwmuVlmCf63eYoPrzEO6iJwOfog8OsfKf7QHiGaWLTnWs+mzCPqFvetNqRiGPG/cHIZ0ZnJRkefVCYR+79c4lFocIrfQ3+",
+  "checksum": "f0fc653a",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Latte topper"
+      },
+      {
+        "num": 5,
+        "clue": "Shade trees"
+      },
+      {
+        "num": 9,
+        "clue": "Table support"
+      },
+      {
+        "num": 12,
+        "clue": "Not finished"
+      },
+      {
+        "num": 15,
+        "clue": "Diving bird with an eerie call"
+      },
+      {
+        "num": 16,
+        "clue": "Texting shorthand for \"I think\""
+      },
+      {
+        "num": 17,
+        "clue": "Big cosmetics brand"
+      },
+      {
+        "num": 18,
+        "clue": "U2 frontman"
+      },
+      {
+        "num": 19,
+        "clue": "Petty complaint"
+      },
+      {
+        "num": 20,
+        "clue": "Kids' kitchen gadget that once used a light bulb for heat"
+      },
+      {
+        "num": 23,
+        "clue": "\"No joke!\""
+      },
+      {
+        "num": 25,
+        "clue": "Now and then"
+      },
+      {
+        "num": 27,
+        "clue": "\"Oh, darn!\""
+      },
+      {
+        "num": 28,
+        "clue": "Ambulance worker, for short"
+      },
+      {
+        "num": 30,
+        "clue": "Breathe hard"
+      },
+      {
+        "num": 31,
+        "clue": "Tax agency, for short"
+      },
+      {
+        "num": 32,
+        "clue": "Columbus ship alongside the Pinta"
+      },
+      {
+        "num": 34,
+        "clue": "Number of questions in a classic guessing game"
+      },
+      {
+        "num": 36,
+        "clue": "Cuddly plaything named for Theodore Roosevelt"
+      },
+      {
+        "num": 38,
+        "clue": "Oscars and Emmys"
+      },
+      {
+        "num": 41,
+        "clue": "Very skinny"
+      },
+      {
+        "num": 42,
+        "clue": "Beach bronze"
+      },
+      {
+        "num": 45,
+        "clue": "Molten rock"
+      },
+      {
+        "num": 46,
+        "clue": "Gentlemen"
+      },
+      {
+        "num": 47,
+        "clue": "Cry of frustration"
+      },
+      {
+        "num": 48,
+        "clue": "Basic idea of a story"
+      },
+      {
+        "num": 51,
+        "clue": "Archangel who visited Mary"
+      },
+      {
+        "num": 54,
+        "clue": "Spud-shaped toy with removable eyes, ears and mustache"
+      },
+      {
+        "num": 56,
+        "clue": "\"Ready, ___, go!\""
+      },
+      {
+        "num": 57,
+        "clue": "Mood of a piece of writing"
+      },
+      {
+        "num": 58,
+        "clue": "Although"
+      },
+      {
+        "num": 61,
+        "clue": "Utilize"
+      },
+      {
+        "num": 62,
+        "clue": "Opera solo"
+      },
+      {
+        "num": 63,
+        "clue": "Window coverings"
+      },
+      {
+        "num": 64,
+        "clue": "Airline schedule abbr."
+      },
+      {
+        "num": 65,
+        "clue": "Fortune-teller"
+      },
+      {
+        "num": 66,
+        "clue": "Perched on"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Mink coat material"
+      },
+      {
+        "num": 2,
+        "clue": "Single"
+      },
+      {
+        "num": 3,
+        "clue": "Commercials, in Britain"
+      },
+      {
+        "num": 4,
+        "clue": "Grinding teeth"
+      },
+      {
+        "num": 5,
+        "clue": "Island where Napoleon was exiled"
+      },
+      {
+        "num": 6,
+        "clue": "Observe"
+      },
+      {
+        "num": 7,
+        "clue": "French painter of water lilies"
+      },
+      {
+        "num": 8,
+        "clue": "Schnozz"
+      },
+      {
+        "num": 9,
+        "clue": "Football blocker"
+      },
+      {
+        "num": 10,
+        "clue": "Famous and respected"
+      },
+      {
+        "num": 11,
+        "clue": "Received"
+      },
+      {
+        "num": 13,
+        "clue": "Smelling organ"
+      },
+      {
+        "num": 14,
+        "clue": "Irish singer of \"Orinoco Flow\""
+      },
+      {
+        "num": 21,
+        "clue": "Mix together"
+      },
+      {
+        "num": 22,
+        "clue": "Venomous snake"
+      },
+      {
+        "num": 23,
+        "clue": "Day before Sat."
+      },
+      {
+        "num": 24,
+        "clue": "Rowboat paddle"
+      },
+      {
+        "num": 26,
+        "clue": "Pig's pen"
+      },
+      {
+        "num": 29,
+        "clue": "Possibly"
+      },
+      {
+        "num": 32,
+        "clue": "Flanders of \"The Simpsons\""
+      },
+      {
+        "num": 33,
+        "clue": "Driver's licenses, e.g."
+      },
+      {
+        "num": 34,
+        "clue": "Toe count"
+      },
+      {
+        "num": 35,
+        "clue": "Path"
+      },
+      {
+        "num": 36,
+        "clue": "\"Lady and the ___\""
+      },
+      {
+        "num": 37,
+        "clue": "Hand drum"
+      },
+      {
+        "num": 38,
+        "clue": "Swiss peak"
+      },
+      {
+        "num": 39,
+        "clue": "Most toasty"
+      },
+      {
+        "num": 40,
+        "clue": "Prevented"
+      },
+      {
+        "num": 42,
+        "clue": "Neptune's three-pronged spear"
+      },
+      {
+        "num": 43,
+        "clue": "How old one is"
+      },
+      {
+        "num": 44,
+        "clue": "Hockey org."
+      },
+      {
+        "num": 46,
+        "clue": "Unkind person"
+      },
+      {
+        "num": 47,
+        "clue": "Saudi ___"
+      },
+      {
+        "num": 49,
+        "clue": "Tiny bits"
+      },
+      {
+        "num": 50,
+        "clue": "Shop"
+      },
+      {
+        "num": 52,
+        "clue": "Whaling captain in a Melville novel"
+      },
+      {
+        "num": 53,
+        "clue": "Liberty ___"
+      },
+      {
+        "num": 55,
+        "clue": "Rip"
+      },
+      {
+        "num": 56,
+        "clue": "Take to court"
+      },
+      {
+        "num": 59,
+        "clue": "Words said at the altar"
+      },
+      {
+        "num": 60,
+        "clue": "Recipe meas."
+      }
+    ]
+  },
+  "theme": "Classic toys",
+  "publishedAt": "2026-12-13T20:09:16.275Z"
+}

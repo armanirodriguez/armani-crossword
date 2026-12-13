@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-14-mini",
+  "date": "2026-12-14",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Wind-Up",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:ZyJF2sY4qvC3GfE/9PsGyDoQa6cbYChuNQ==",
+  "checksum": "45236adf",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Wide-eyed with excitement"
+      },
+      {
+        "num": 5,
+        "clue": "Chatty owl-like toy that was a 1998 holiday craze"
+      },
+      {
+        "num": 6,
+        "clue": "Expression like \"piece of cake\""
+      },
+      {
+        "num": 7,
+        "clue": "Actors memorize them"
+      },
+      {
+        "num": 8,
+        "clue": "Video game fan add-ons, for short"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Sound portion of a broadcast"
+      },
+      {
+        "num": 2,
+        "clue": "Crush coffee beans"
+      },
+      {
+        "num": 3,
+        "clue": "Double-reed instruments"
+      },
+      {
+        "num": 4,
+        "clue": "Places to work out"
+      },
+      {
+        "num": 5,
+        "clue": "Movie"
+      }
+    ]
+  },
+  "theme": "Classic toys",
+  "publishedAt": "2026-12-13T20:09:15.824Z"
+}

@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-14-midi",
+  "date": "2026-12-14",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Playtime",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    ".....#...",
+    "###...###",
+    "...#.....",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:00/HdqjCegoDyu2f3NwrptAavoPjxG8SPthxeKwn8TkW+Jl2h3viYjB+OTtJjZERAoN1nDN5DFQGO+r7PLuPxQe397NQ3qWV4js565m+UKAD",
+  "checksum": "46662c48",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Rules passed by Congress"
+      },
+      {
+        "num": 5,
+        "clue": "Cover with asphalt"
+      },
+      {
+        "num": 9,
+        "clue": "State whose capital is Salt Lake City"
+      },
+      {
+        "num": 10,
+        "clue": "Got an A+ on"
+      },
+      {
+        "num": 11,
+        "clue": "Toy for making glowing pictures with colored pegs"
+      },
+      {
+        "num": 13,
+        "clue": "Say"
+      },
+      {
+        "num": 14,
+        "clue": "Put on, as a coat"
+      },
+      {
+        "num": 15,
+        "clue": "Rapper with the album \"Illmatic\""
+      },
+      {
+        "num": 17,
+        "clue": "Passports, e.g."
+      },
+      {
+        "num": 20,
+        "clue": "Purse handle"
+      },
+      {
+        "num": 24,
+        "clue": "Brand of die-cast toy cars"
+      },
+      {
+        "num": 26,
+        "clue": "Garfield's canine pal"
+      },
+      {
+        "num": 27,
+        "clue": "Gentle taps"
+      },
+      {
+        "num": 28,
+        "clue": "Skin opening"
+      },
+      {
+        "num": 29,
+        "clue": "Vending machine coin spot"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Humdinger"
+      },
+      {
+        "num": 2,
+        "clue": "\"Hard ___\" (busy working)"
+      },
+      {
+        "num": 3,
+        "clue": "Light bulb unit"
+      },
+      {
+        "num": 4,
+        "clue": "Shine"
+      },
+      {
+        "num": 5,
+        "clue": "Golf score standard"
+      },
+      {
+        "num": 6,
+        "clue": "Lemon juice, chemically"
+      },
+      {
+        "num": 7,
+        "clue": "Presidential \"no\""
+      },
+      {
+        "num": 8,
+        "clue": "Adam and Eve's garden"
+      },
+      {
+        "num": 12,
+        "clue": "Bold and cocky"
+      },
+      {
+        "num": 16,
+        "clue": "Stairs"
+      },
+      {
+        "num": 17,
+        "clue": "Pancake chain"
+      },
+      {
+        "num": 18,
+        "clue": "Extinct flightless bird"
+      },
+      {
+        "num": 19,
+        "clue": "Mix with a spoon"
+      },
+      {
+        "num": 21,
+        "clue": "Genuine"
+      },
+      {
+        "num": 22,
+        "clue": "Choir voice below soprano"
+      },
+      {
+        "num": 23,
+        "clue": "\"Hey, over here!\""
+      },
+      {
+        "num": 25,
+        "clue": "Tiny"
+      }
+    ]
+  },
+  "theme": "Classic toys",
+  "publishedAt": "2026-12-13T20:09:16.087Z"
+}
