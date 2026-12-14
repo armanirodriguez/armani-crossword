@@ -1,0 +1,344 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-15",
+  "date": "2026-12-15",
+  "series": "claude",
+  "title": "Body Language",
+  "author": "Claude",
+  "note": "Handy hint: look at how the three longest answers begin.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....#.....#...",
+    ".....#.....#...",
+    "...........#...",
+    "...#......#....",
+    "....#....#.....",
+    ".....###.......",
+    "###...#....#...",
+    "#.............#",
+    "...#....#...###",
+    ".......###.....",
+    ".....#....#....",
+    "....#......#...",
+    "...#...........",
+    "...#.....#.....",
+    "...#.....#....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:zg3f6NpZ/WdhG3jN9wVnVnhuLJtZfAyxeiK63Py0m1zMIIqbIqhEAqAoXNrwZqm6pB54XktBAVSApydlxTKg1ZEICdj+5DEnoBr35jEmiuhIhMMTBE7AyA1c0OC0+Br3RByRUFdRR46VkbVP9Q2je/Lm6r2UqY8pwg8jLgYgCeiPUysBIOc2QWkaN3+hW3SoKuSJsx3N94nrfuYNY591AlXylbdgq20/VWwvoCdHnn4Sn21vJDvoAJcPOqR9h6Pis2xPSSIA2tFtT4ZWih81sUyzq2NHInctPvZ5UfbOaJwk",
+  "checksum": "aefaac9c",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Like a snake's skin"
+      },
+      {
+        "num": 6,
+        "clue": "Nearby, as a coffee shop"
+      },
+      {
+        "num": 11,
+        "clue": "Flanders of \"The Simpsons\""
+      },
+      {
+        "num": 14,
+        "clue": "Brief appearance by a star"
+      },
+      {
+        "num": 15,
+        "clue": "Climbed out of bed"
+      },
+      {
+        "num": 16,
+        "clue": "Manning with two Super Bowl rings"
+      },
+      {
+        "num": 17,
+        "clue": "Hard scrubbing effort"
+      },
+      {
+        "num": 19,
+        "clue": "Hairpiece"
+      },
+      {
+        "num": 20,
+        "clue": "Zero, in a soccer score"
+      },
+      {
+        "num": 21,
+        "clue": "End an online session"
+      },
+      {
+        "num": 22,
+        "clue": "East, in Spanish"
+      },
+      {
+        "num": 23,
+        "clue": "Frosts, as a cake"
+      },
+      {
+        "num": 25,
+        "clue": "Pop quiz, e.g."
+      },
+      {
+        "num": 26,
+        "clue": "Draped garments of South Asia"
+      },
+      {
+        "num": 27,
+        "clue": "Software writer"
+      },
+      {
+        "num": 29,
+        "clue": "Most in demand"
+      },
+      {
+        "num": 31,
+        "clue": "Jewel"
+      },
+      {
+        "num": 33,
+        "clue": "Rude sort"
+      },
+      {
+        "num": 34,
+        "clue": "UFO pilots, for short"
+      },
+      {
+        "num": 35,
+        "clue": "Completely smitten"
+      },
+      {
+        "num": 39,
+        "clue": "Jar top"
+      },
+      {
+        "num": 40,
+        "clue": "\"Darn it!\""
+      },
+      {
+        "num": 41,
+        "clue": "Labor Day's mo."
+      },
+      {
+        "num": 42,
+        "clue": "Funny"
+      },
+      {
+        "num": 44,
+        "clue": "Lure"
+      },
+      {
+        "num": 48,
+        "clue": "Unspoken, as an agreement"
+      },
+      {
+        "num": 49,
+        "clue": "Latvia's capital"
+      },
+      {
+        "num": 53,
+        "clue": "Ireland, to the Irish"
+      },
+      {
+        "num": 54,
+        "clue": "Flair"
+      },
+      {
+        "num": 55,
+        "clue": "Party hors d'oeuvre"
+      },
+      {
+        "num": 57,
+        "clue": "___ de los Muertos"
+      },
+      {
+        "num": 58,
+        "clue": "Lab critter"
+      },
+      {
+        "num": 59,
+        "clue": "Clothes from an older sibling"
+      },
+      {
+        "num": 61,
+        "clue": "Yes vote"
+      },
+      {
+        "num": 62,
+        "clue": "Loosen, as laces"
+      },
+      {
+        "num": 63,
+        "clue": "Fuming"
+      },
+      {
+        "num": 64,
+        "clue": "Young fellow"
+      },
+      {
+        "num": 65,
+        "clue": "Flat-topped hills of the Southwest"
+      },
+      {
+        "num": 66,
+        "clue": "Secret rendezvous"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Like a route with great views"
+      },
+      {
+        "num": 2,
+        "clue": "Patchy-coated cat"
+      },
+      {
+        "num": 3,
+        "clue": "Strolled"
+      },
+      {
+        "num": 4,
+        "clue": "Lion of the zodiac"
+      },
+      {
+        "num": 5,
+        "clue": "Loud wail"
+      },
+      {
+        "num": 6,
+        "clue": "Big"
+      },
+      {
+        "num": 7,
+        "clue": "Cookies often twisted apart"
+      },
+      {
+        "num": 8,
+        "clue": "Writing partner"
+      },
+      {
+        "num": 9,
+        "clue": "Office aide: Abbr."
+      },
+      {
+        "num": 10,
+        "clue": "Spike who directed \"Do the Right Thing\""
+      },
+      {
+        "num": 11,
+        "clue": "Short film shown before features in the 1940s"
+      },
+      {
+        "num": 12,
+        "clue": "Snobs"
+      },
+      {
+        "num": 13,
+        "clue": "Takes time to absorb, as information"
+      },
+      {
+        "num": 18,
+        "clue": "Understood"
+      },
+      {
+        "num": 22,
+        "clue": "Have dinner"
+      },
+      {
+        "num": 24,
+        "clue": "Sonic the Hedgehog's company"
+      },
+      {
+        "num": 26,
+        "clue": "Sesame ___"
+      },
+      {
+        "num": 28,
+        "clue": "Upvote-filled website"
+      },
+      {
+        "num": 30,
+        "clue": "Sounds at a fireworks show"
+      },
+      {
+        "num": 32,
+        "clue": "Daybreak, poetically"
+      },
+      {
+        "num": 33,
+        "clue": "Wager"
+      },
+      {
+        "num": 35,
+        "clue": "___ Mountains, home to Everest"
+      },
+      {
+        "num": 36,
+        "clue": "Well-schooled"
+      },
+      {
+        "num": 37,
+        "clue": "Drifters"
+      },
+      {
+        "num": 38,
+        "clue": "Fencing sword"
+      },
+      {
+        "num": 39,
+        "clue": "Sideways pass in football"
+      },
+      {
+        "num": 43,
+        "clue": "Las Vegas's \"___ City\" nickname"
+      },
+      {
+        "num": 45,
+        "clue": "Halfway"
+      },
+      {
+        "num": 46,
+        "clue": "Photos from the drugstore"
+      },
+      {
+        "num": 47,
+        "clue": "Pot, cups and saucers"
+      },
+      {
+        "num": 50,
+        "clue": "Taj Mahal's country"
+      },
+      {
+        "num": 51,
+        "clue": "Board ___"
+      },
+      {
+        "num": 52,
+        "clue": "Gorilla, e.g."
+      },
+      {
+        "num": 55,
+        "clue": "Candy ___"
+      },
+      {
+        "num": 56,
+        "clue": "Revise"
+      },
+      {
+        "num": 59,
+        "clue": "Sing without words"
+      },
+      {
+        "num": 60,
+        "clue": "Bobby of hockey fame"
+      }
+    ]
+  },
+  "theme": "Phrases that start with a body part",
+  "publishedAt": "2026-12-14T20:17:37.922Z"
+}

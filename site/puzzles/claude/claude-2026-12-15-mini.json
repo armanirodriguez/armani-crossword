@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-15-mini",
+  "date": "2026-12-15",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Limbering Up",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:JOeL4xYSdQMiAnFNTNaJHwYUBjwPjqAsZw==",
+  "checksum": "ed8736a4",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Spoke"
+      },
+      {
+        "num": 5,
+        "clue": "Early advantage"
+      },
+      {
+        "num": 7,
+        "clue": "Bits of land in the sea"
+      },
+      {
+        "num": 8,
+        "clue": "Places to swim"
+      },
+      {
+        "num": 9,
+        "clue": "Share on social media"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Lose one's footing"
+      },
+      {
+        "num": 2,
+        "clue": "Teller of fables"
+      },
+      {
+        "num": 3,
+        "clue": "Ice house"
+      },
+      {
+        "num": 4,
+        "clue": "One-on-one contests"
+      },
+      {
+        "num": 6,
+        "clue": "\"Hey, over here!\""
+      }
+    ]
+  },
+  "theme": "Phrases that start with a body part",
+  "publishedAt": "2026-12-14T20:17:37.650Z"
+}

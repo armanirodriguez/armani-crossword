@@ -2592,6 +2592,42 @@
       "height": 15,
       "number": 72,
       "theme": "Classic toys"
+    },
+    {
+      "id": "claude-2026-12-15-mini",
+      "date": "2026-12-15",
+      "kind": "mini",
+      "series": "claude",
+      "title": "Limbering Up",
+      "author": "Claude",
+      "width": 5,
+      "height": 5,
+      "number": 73,
+      "theme": "Phrases that start with a body part"
+    },
+    {
+      "id": "claude-2026-12-15-midi",
+      "date": "2026-12-15",
+      "kind": "midi",
+      "series": "claude",
+      "title": "Head Start",
+      "author": "Claude",
+      "width": 9,
+      "height": 9,
+      "number": 73,
+      "theme": "Phrases that start with a body part"
+    },
+    {
+      "id": "claude-2026-12-15",
+      "date": "2026-12-15",
+      "kind": "daily",
+      "series": "claude",
+      "title": "Body Language",
+      "author": "Claude",
+      "width": 15,
+      "height": 15,
+      "number": 73,
+      "theme": "Phrases that start with a body part"
     }
   ]
 }

@@ -1,0 +1,155 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-15-midi",
+  "date": "2026-12-15",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Head Start",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    ".....#...",
+    ".....#...",
+    ".....#...",
+    "###......",
+    ".........",
+    "......###",
+    "...#.....",
+    "...#.....",
+    "...#....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:rMyKwG8IukzrBmc+1xBDDZlYbRkqyKcOXCu/ov03xZyxSO5EaHkicYGWqE4/TH+Rgdgd1nN5ER53bB0LQMPjDzea6gtpkVwdXpBb9XJwGw8j",
+  "checksum": "6ebf049c",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Humpback, e.g."
+      },
+      {
+        "num": 6,
+        "clue": "Corporate bigwig, for short"
+      },
+      {
+        "num": 9,
+        "clue": "Cozy and comfortable"
+      },
+      {
+        "num": 10,
+        "clue": "Solo of \"Star Wars\""
+      },
+      {
+        "num": 11,
+        "clue": "Share one's view"
+      },
+      {
+        "num": 12,
+        "clue": "\"___ a deal!\""
+      },
+      {
+        "num": 13,
+        "clue": "Player in the crease"
+      },
+      {
+        "num": 15,
+        "clue": "Mark left in the sand"
+      },
+      {
+        "num": 18,
+        "clue": "Song before the first pitch"
+      },
+      {
+        "num": 19,
+        "clue": "Take-home pay"
+      },
+      {
+        "num": 20,
+        "clue": "Rafael of tennis"
+      },
+      {
+        "num": 24,
+        "clue": "Day after Mon."
+      },
+      {
+        "num": 25,
+        "clue": "Royal decree"
+      },
+      {
+        "num": 26,
+        "clue": "Tax Day mo."
+      },
+      {
+        "num": 27,
+        "clue": "Stormed"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "\"___ goes there?\""
+      },
+      {
+        "num": 2,
+        "clue": "Bunny's move"
+      },
+      {
+        "num": 3,
+        "clue": "Friend, in French"
+      },
+      {
+        "num": 4,
+        "clue": "Measure of a ruler"
+      },
+      {
+        "num": 5,
+        "clue": "Surprising revelation"
+      },
+      {
+        "num": 6,
+        "clue": "Bowl of red at a cook-off"
+      },
+      {
+        "num": 7,
+        "clue": "Skip the restaurant"
+      },
+      {
+        "num": 8,
+        "clue": "Beginning"
+      },
+      {
+        "num": 14,
+        "clue": "Fleet of warships"
+      },
+      {
+        "num": 15,
+        "clue": "Orange soda brand"
+      },
+      {
+        "num": 16,
+        "clue": "Outdo"
+      },
+      {
+        "num": 17,
+        "clue": "Playful river swimmer"
+      },
+      {
+        "num": 21,
+        "clue": "Excavate"
+      },
+      {
+        "num": 22,
+        "clue": "Serve that can't be returned"
+      },
+      {
+        "num": 23,
+        "clue": "Co. suffix in the U.K."
+      }
+    ]
+  },
+  "theme": "Phrases that start with a body part",
+  "publishedAt": "2026-12-14T20:17:37.789Z"
+}
