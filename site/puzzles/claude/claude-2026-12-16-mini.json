@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-16-mini",
+  "date": "2026-12-16",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Low-Key",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:YozN1RupyHklNBYj1Iicjd/hZdtM9gcTsw==",
+  "checksum": "c6db222e",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Holes in a fence"
+      },
+      {
+        "num": 5,
+        "clue": "Share one's view"
+      },
+      {
+        "num": 7,
+        "clue": "Hiking path"
+      },
+      {
+        "num": 8,
+        "clue": "Clues for a stumped solver"
+      },
+      {
+        "num": 9,
+        "clue": "Misplace"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Fan of black clothes and dark eyeliner"
+      },
+      {
+        "num": 2,
+        "clue": "Month of showers"
+      },
+      {
+        "num": 3,
+        "clue": "Steinway instrument"
+      },
+      {
+        "num": 4,
+        "clue": "Huffy moods"
+      },
+      {
+        "num": 6,
+        "clue": "\"Anything ___?\""
+      }
+    ]
+  },
+  "theme": "Things that have keys",
+  "publishedAt": "2026-12-15T20:06:59.151Z"
+}

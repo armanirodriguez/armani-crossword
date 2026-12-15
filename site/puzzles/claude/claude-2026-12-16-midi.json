@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-16-midi",
+  "date": "2026-12-16",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Keyed Up",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    "...#.....",
+    "###...###",
+    ".....#...",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:ihR4FCiztaxJjiA0mCfWQflsw29K0PH033P+0v/w0aaKC5G/Zhkh1Nv72E17fX0FXMvwIvbmsvFtv69KsTX8AmtgG8hfwIAqQOCu+OL4/bcJ",
+  "checksum": "670cc90e",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "President who later became chief justice"
+      },
+      {
+        "num": 5,
+        "clue": "Barbecue order"
+      },
+      {
+        "num": 9,
+        "clue": "\"Sadly...\""
+      },
+      {
+        "num": 10,
+        "clue": "Cookie often dunked in milk"
+      },
+      {
+        "num": 11,
+        "clue": "Pro you call when you're locked out"
+      },
+      {
+        "num": 13,
+        "clue": "Rent out"
+      },
+      {
+        "num": 14,
+        "clue": "Rodeo rope"
+      },
+      {
+        "num": 15,
+        "clue": "Good time"
+      },
+      {
+        "num": 16,
+        "clue": "Clock radio feature"
+      },
+      {
+        "num": 19,
+        "clue": "Get-up-and-go"
+      },
+      {
+        "num": 22,
+        "clue": "Brass woodwind heard in a lot of jazz"
+      },
+      {
+        "num": 24,
+        "clue": "Pottery oven"
+      },
+      {
+        "num": 25,
+        "clue": "Seep slowly"
+      },
+      {
+        "num": 26,
+        "clue": "Editor's \"leave it in\""
+      },
+      {
+        "num": 27,
+        "clue": "Unappetizing cafeteria serving"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Starbucks size"
+      },
+      {
+        "num": 2,
+        "clue": "Sunburn soother"
+      },
+      {
+        "num": 3,
+        "clue": "It's not fiction"
+      },
+      {
+        "num": 4,
+        "clue": "Sound of disapproval"
+      },
+      {
+        "num": 5,
+        "clue": "___ numeral"
+      },
+      {
+        "num": 6,
+        "clue": "Part of the eye with color"
+      },
+      {
+        "num": 7,
+        "clue": "Wagers"
+      },
+      {
+        "num": 8,
+        "clue": "Trendy Manhattan neighborhood"
+      },
+      {
+        "num": 12,
+        "clue": "Batting drought"
+      },
+      {
+        "num": 15,
+        "clue": "Cold ___ (weather map line)"
+      },
+      {
+        "num": 16,
+        "clue": "Poses, as a question"
+      },
+      {
+        "num": 17,
+        "clue": "Cafe au ___"
+      },
+      {
+        "num": 18,
+        "clue": "Wheel connector"
+      },
+      {
+        "num": 19,
+        "clue": "Game with cue sticks"
+      },
+      {
+        "num": 20,
+        "clue": "Ferrari founder"
+      },
+      {
+        "num": 21,
+        "clue": "Marshmallow chick candy"
+      },
+      {
+        "num": 23,
+        "clue": "Refuse to share"
+      }
+    ]
+  },
+  "theme": "Things that have keys",
+  "publishedAt": "2026-12-15T20:06:59.272Z"
+}

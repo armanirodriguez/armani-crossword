@@ -1,0 +1,344 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-16",
+  "date": "2026-12-16",
+  "series": "claude",
+  "title": "Key Holders",
+  "author": "Claude",
+  "note": "Handy hint: every long answer comes with keys, though not all the same kind.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "....#....#.....",
+    "....#....#.....",
+    "....#....#.....",
+    "#............##",
+    "......##.......",
+    ".....#....#....",
+    "...#....#......",
+    "###.........###",
+    "......#....#...",
+    "....#....#.....",
+    ".......##......",
+    "##............#",
+    ".....#....#....",
+    ".....#....#....",
+    ".....#....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:+Hul8krGl+LQyinfMJ6QZyrihoh7FyGRfpbMRnZStYogJd1pJL4tvjEnQUsik3U2pkliZZZk9RS88JN3wcfwFVE8uGEEZIhnIu+fcUB1C84YQFdXTpld5oFV9fl1ZKe1m0has27lKl5B1oBFVNwMG0sLI+5EMwGg8zXoedXOKpO/hVOH1M1a6lzVNDbzM/QFMsjDp0ogT49mKivRIzm0/zZ6m5xVrH6PFOnq1XefoWMwOzjp6gn7tKiwZZ42V4Fk6LoMvzdSnQvezUsBf49kUqSQB9iR750urYYFXD8Eqzjh",
+  "checksum": "01c9535a",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Nitpick"
+      },
+      {
+        "num": 5,
+        "clue": "Competitive advantage"
+      },
+      {
+        "num": 9,
+        "clue": "Like a cactus"
+      },
+      {
+        "num": 14,
+        "clue": "Account holder, online"
+      },
+      {
+        "num": 15,
+        "clue": "Kernel source"
+      },
+      {
+        "num": 16,
+        "clue": "Wound up"
+      },
+      {
+        "num": 17,
+        "clue": "Venetian leader of old"
+      },
+      {
+        "num": 18,
+        "clue": "Love, in Lisbon"
+      },
+      {
+        "num": 19,
+        "clue": "Turn at the plate"
+      },
+      {
+        "num": 20,
+        "clue": "Checkout machine that rings up a sale"
+      },
+      {
+        "num": 23,
+        "clue": "Askew"
+      },
+      {
+        "num": 24,
+        "clue": "Pastors and priests"
+      },
+      {
+        "num": 27,
+        "clue": "Bravery in battle"
+      },
+      {
+        "num": 28,
+        "clue": "Honolulu's home"
+      },
+      {
+        "num": 30,
+        "clue": "Busiest time of the season"
+      },
+      {
+        "num": 31,
+        "clue": "Like a fox"
+      },
+      {
+        "num": 32,
+        "clue": "Think over"
+      },
+      {
+        "num": 34,
+        "clue": "In need of weatherstripping, say"
+      },
+      {
+        "num": 36,
+        "clue": "Cathedral instrument played with hands and feet"
+      },
+      {
+        "num": 38,
+        "clue": "Bus stations"
+      },
+      {
+        "num": 41,
+        "clue": "No, in Moscow"
+      },
+      {
+        "num": 42,
+        "clue": "Feathery scarf"
+      },
+      {
+        "num": 45,
+        "clue": "Actor Alda of \"M*A*S*H\""
+      },
+      {
+        "num": 46,
+        "clue": "Massive"
+      },
+      {
+        "num": 48,
+        "clue": "Basil and thyme"
+      },
+      {
+        "num": 50,
+        "clue": "Cozy little cafes"
+      },
+      {
+        "num": 52,
+        "clue": "Point directly overhead"
+      },
+      {
+        "num": 53,
+        "clue": "Miami's region, which trails off into a chain of islands"
+      },
+      {
+        "num": 56,
+        "clue": "Didn't sit"
+      },
+      {
+        "num": 58,
+        "clue": "Flair"
+      },
+      {
+        "num": 59,
+        "clue": "Smooth-talking, maybe too much so"
+      },
+      {
+        "num": 61,
+        "clue": "Place to find a new best friend?"
+      },
+      {
+        "num": 62,
+        "clue": "City of seven hills"
+      },
+      {
+        "num": 63,
+        "clue": "It's full of options?"
+      },
+      {
+        "num": 64,
+        "clue": "Fidgety"
+      },
+      {
+        "num": 65,
+        "clue": "Went too fast"
+      },
+      {
+        "num": 66,
+        "clue": "Office helper: Abbr."
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Something a cow chews"
+      },
+      {
+        "num": 2,
+        "clue": "Avoiding company"
+      },
+      {
+        "num": 3,
+        "clue": "Like a king"
+      },
+      {
+        "num": 4,
+        "clue": "Magician's word"
+      },
+      {
+        "num": 5,
+        "clue": "Digital birthday greeting"
+      },
+      {
+        "num": 6,
+        "clue": "Rounded roof"
+      },
+      {
+        "num": 7,
+        "clue": "Drink for a pirate"
+      },
+      {
+        "num": 8,
+        "clue": "Fortify, as cereal"
+      },
+      {
+        "num": 9,
+        "clue": "Ohio or Iowa"
+      },
+      {
+        "num": 10,
+        "clue": "Boy who wouldn't grow up"
+      },
+      {
+        "num": 11,
+        "clue": "To make a long story short"
+      },
+      {
+        "num": 12,
+        "clue": "Codebreaking org."
+      },
+      {
+        "num": 13,
+        "clue": "So far"
+      },
+      {
+        "num": 21,
+        "clue": "Loner in a cabin, maybe"
+      },
+      {
+        "num": 22,
+        "clue": "Gunk"
+      },
+      {
+        "num": 23,
+        "clue": "Flat-screens, for short"
+      },
+      {
+        "num": 25,
+        "clue": "Purring pet"
+      },
+      {
+        "num": 26,
+        "clue": "Blue expanse"
+      },
+      {
+        "num": 28,
+        "clue": "Cry in a bullring"
+      },
+      {
+        "num": 29,
+        "clue": "Go ___ with (agree to)"
+      },
+      {
+        "num": 33,
+        "clue": "Bottom line"
+      },
+      {
+        "num": 35,
+        "clue": "\"I'd ___ not\""
+      },
+      {
+        "num": 36,
+        "clue": "Floats for a party boat"
+      },
+      {
+        "num": 37,
+        "clue": "Deli bread"
+      },
+      {
+        "num": 38,
+        "clue": "Celebratory dance move with a bent arm"
+      },
+      {
+        "num": 39,
+        "clue": "Manning who won two Super Bowls"
+      },
+      {
+        "num": 40,
+        "clue": "Distribute, as flyers"
+      },
+      {
+        "num": 42,
+        "clue": "Horse headgear"
+      },
+      {
+        "num": 43,
+        "clue": "Gets"
+      },
+      {
+        "num": 44,
+        "clue": "Fireplace residue"
+      },
+      {
+        "num": 47,
+        "clue": "Theater guides"
+      },
+      {
+        "num": 49,
+        "clue": "Puzzle"
+      },
+      {
+        "num": 51,
+        "clue": "Rosy-cheeked"
+      },
+      {
+        "num": 52,
+        "clue": "Spaced, with \"out\""
+      },
+      {
+        "num": 54,
+        "clue": "Total dud"
+      },
+      {
+        "num": 55,
+        "clue": "Weak, as an excuse"
+      },
+      {
+        "num": 56,
+        "clue": "Mud-mask spot"
+      },
+      {
+        "num": 57,
+        "clue": "Lots and lots"
+      },
+      {
+        "num": 60,
+        "clue": "However"
+      }
+    ]
+  },
+  "theme": "Things that have keys",
+  "publishedAt": "2026-12-15T20:07:02.074Z"
+}
