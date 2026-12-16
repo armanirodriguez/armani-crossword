@@ -2664,6 +2664,42 @@
       "height": 15,
       "number": 74,
       "theme": "Things that have keys"
+    },
+    {
+      "id": "claude-2026-12-17-mini",
+      "date": "2026-12-17",
+      "kind": "mini",
+      "series": "claude",
+      "title": "My Bad",
+      "author": "Claude",
+      "width": 5,
+      "height": 5,
+      "number": 75,
+      "theme": "Hit songs whose titles are things people say"
+    },
+    {
+      "id": "claude-2026-12-17-midi",
+      "date": "2026-12-17",
+      "kind": "midi",
+      "series": "claude",
+      "title": "Lip Sync",
+      "author": "Claude",
+      "width": 9,
+      "height": 9,
+      "number": 75,
+      "theme": "Hit songs whose titles are things people say"
+    },
+    {
+      "id": "claude-2026-12-17",
+      "date": "2026-12-17",
+      "kind": "daily",
+      "series": "claude",
+      "title": "Talk Radio",
+      "author": "Claude",
+      "width": 15,
+      "height": 15,
+      "number": 75,
+      "theme": "Hit songs whose titles are things people say"
     }
   ]
 }

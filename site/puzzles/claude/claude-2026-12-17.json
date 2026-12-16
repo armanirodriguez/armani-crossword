@@ -1,0 +1,344 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-17",
+  "date": "2026-12-17",
+  "series": "claude",
+  "title": "Talk Radio",
+  "author": "Claude",
+  "note": "Every theme answer is a hit song you could also just say out loud.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "...#......#....",
+    "...#......#....",
+    "...#...........",
+    "........#......",
+    ".....###....###",
+    "....#......#...",
+    "###......#.....",
+    "...............",
+    ".....#......###",
+    "...#......#....",
+    "###....###.....",
+    "......#........",
+    "...........#...",
+    "....#......#...",
+    "....#......#..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:rBQY0iHnen0PktAYaHg/XQ44bRrF2OKtkAh8iKYcyc6UAfRUyyYofVZQhWjHG0awZ3heOnH0aIsR3v8n6PfORRJNqom3Wouve0vYBrGkAQuiTT8WA4kgKFX265d4uK7k5PMKnr7JKL7DLW79a9f42akAGgfh8foR7lfp4RtltFb/anEV2035N2IfMTahGNqaYWcBjp9+L+Jma5SSXUHRE1l3dxQZHU8xpun8km1Vu4tynUlqjU0lrqFe5zDuluwGP4+W9m1Vv8kdN7Gv0nia/Xtdyu30o4c58lLjSpZ44XRb",
+  "checksum": "b6e40e5f",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Private notes on Instagram, briefly"
+      },
+      {
+        "num": 4,
+        "clue": "___ acid (what gives an ant bite its sting)"
+      },
+      {
+        "num": 10,
+        "clue": "Fret"
+      },
+      {
+        "num": 14,
+        "clue": "Squeal on someone"
+      },
+      {
+        "num": 15,
+        "clue": "Shape-shifting single-celled organism"
+      },
+      {
+        "num": 16,
+        "clue": "Neighbor of Kan."
+      },
+      {
+        "num": 17,
+        "clue": "Pie ___ mode"
+      },
+      {
+        "num": 18,
+        "clue": "Carly Rae Jepsen's 2012 plea to a brand-new crush"
+      },
+      {
+        "num": 20,
+        "clue": "Beefed up, literally?"
+      },
+      {
+        "num": 22,
+        "clue": "Dances that go well with chips?"
+      },
+      {
+        "num": 23,
+        "clue": "Plot development nobody saw coming"
+      },
+      {
+        "num": 24,
+        "clue": "Truth's partner in a party game"
+      },
+      {
+        "num": 25,
+        "clue": "Awesome, in skater slang"
+      },
+      {
+        "num": 26,
+        "clue": "It may be candid or hidden"
+      },
+      {
+        "num": 29,
+        "clue": "Ticked off"
+      },
+      {
+        "num": 32,
+        "clue": "Treasure caches"
+      },
+      {
+        "num": 34,
+        "clue": "Suspension bridge component"
+      },
+      {
+        "num": 36,
+        "clue": "Britney Spears's 2000 confession of a repeat blunder"
+      },
+      {
+        "num": 40,
+        "clue": "Triangles on a pool table"
+      },
+      {
+        "num": 41,
+        "clue": "Neglect, as of an abandoned rail line"
+      },
+      {
+        "num": 42,
+        "clue": "K-pop septet with a devoted ARMY of fans"
+      },
+      {
+        "num": 43,
+        "clue": "In recent days"
+      },
+      {
+        "num": 45,
+        "clue": "Roman poet of \"Metamorphoses\""
+      },
+      {
+        "num": 49,
+        "clue": "Hotel booking, e.g."
+      },
+      {
+        "num": 50,
+        "clue": "Dolly the sheep, notably"
+      },
+      {
+        "num": 51,
+        "clue": "Gauguin painted there"
+      },
+      {
+        "num": 54,
+        "clue": "Bestowing, as a prize"
+      },
+      {
+        "num": 57,
+        "clue": "Daft Punk dance anthem that doubles as an encore request"
+      },
+      {
+        "num": 59,
+        "clue": "Sedan or coupe"
+      },
+      {
+        "num": 60,
+        "clue": "Emperor who supposedly fiddled"
+      },
+      {
+        "num": 61,
+        "clue": "Skips the big wedding, maybe"
+      },
+      {
+        "num": 62,
+        "clue": "Season on the Seine"
+      },
+      {
+        "num": 63,
+        "clue": "Ugly duckling, eventually"
+      },
+      {
+        "num": 64,
+        "clue": "Most ready to pick"
+      },
+      {
+        "num": 65,
+        "clue": "Understand"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Early versions of essays"
+      },
+      {
+        "num": 2,
+        "clue": "Landlocked African nation on a lake of the same name"
+      },
+      {
+        "num": 3,
+        "clue": "Radio fuzz"
+      },
+      {
+        "num": 4,
+        "clue": "Aspect"
+      },
+      {
+        "num": 5,
+        "clue": "Sultanate on the Arabian Sea"
+      },
+      {
+        "num": 6,
+        "clue": "Part to play"
+      },
+      {
+        "num": 7,
+        "clue": "Blend together"
+      },
+      {
+        "num": 8,
+        "clue": "Big Blue"
+      },
+      {
+        "num": 9,
+        "clue": "Salad named for a Tijuana restaurateur"
+      },
+      {
+        "num": 10,
+        "clue": "Climb, as a wall"
+      },
+      {
+        "num": 11,
+        "clue": "Things found in stockings, often"
+      },
+      {
+        "num": 12,
+        "clue": "Napoleon's island of exile"
+      },
+      {
+        "num": 13,
+        "clue": "Troubles"
+      },
+      {
+        "num": 19,
+        "clue": "Pair of shakers in a Latin band"
+      },
+      {
+        "num": 21,
+        "clue": "Sound of disapproval"
+      },
+      {
+        "num": 24,
+        "clue": "Cease-and-___ letter"
+      },
+      {
+        "num": 26,
+        "clue": "Atlantic whitefish"
+      },
+      {
+        "num": 27,
+        "clue": "With great eagerness"
+      },
+      {
+        "num": 28,
+        "clue": "The press"
+      },
+      {
+        "num": 29,
+        "clue": "Wharton deg."
+      },
+      {
+        "num": 30,
+        "clue": "Boxer who could \"float like a butterfly\""
+      },
+      {
+        "num": 31,
+        "clue": "Lion's home"
+      },
+      {
+        "num": 33,
+        "clue": "Creamy Italian rice dish"
+      },
+      {
+        "num": 35,
+        "clue": "Ancient"
+      },
+      {
+        "num": 36,
+        "clue": "Sphere"
+      },
+      {
+        "num": 37,
+        "clue": "Granola grain"
+      },
+      {
+        "num": 38,
+        "clue": "Desktops, for short"
+      },
+      {
+        "num": 39,
+        "clue": "Day after Mon."
+      },
+      {
+        "num": 44,
+        "clue": "More just"
+      },
+      {
+        "num": 46,
+        "clue": "Expresses, as an opinion"
+      },
+      {
+        "num": 47,
+        "clue": "Inborn"
+      },
+      {
+        "num": 48,
+        "clue": "Thermometer unit"
+      },
+      {
+        "num": 49,
+        "clue": "\"___ says\""
+      },
+      {
+        "num": 50,
+        "clue": "Top of a wave"
+      },
+      {
+        "num": 51,
+        "clue": "Loads"
+      },
+      {
+        "num": 52,
+        "clue": "From scratch"
+      },
+      {
+        "num": 53,
+        "clue": "Zeus's wife"
+      },
+      {
+        "num": 54,
+        "clue": "Perched on"
+      },
+      {
+        "num": 55,
+        "clue": "Clean with a cloth"
+      },
+      {
+        "num": 56,
+        "clue": "Iowa State's city"
+      },
+      {
+        "num": 58,
+        "clue": "Manning with two Super Bowl rings"
+      }
+    ]
+  },
+  "theme": "Hit songs whose titles are things people say",
+  "publishedAt": "2026-12-16T20:18:09.655Z"
+}

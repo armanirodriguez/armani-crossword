@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-17-mini",
+  "date": "2026-12-17",
+  "kind": "mini",
+  "series": "claude",
+  "title": "My Bad",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:c0GP6bO+2U68tg5UCTRBFO1fxM0STfRhhA==",
+  "checksum": "1625df2e",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "A cat lands on all four of them"
+      },
+      {
+        "num": 5,
+        "clue": "Ski run"
+      },
+      {
+        "num": 7,
+        "clue": "Justin Bieber's 2015 apology hit"
+      },
+      {
+        "num": 8,
+        "clue": "Number of strikes in an out"
+      },
+      {
+        "num": 9,
+        "clue": "Votes in favor"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "\"Hey, over here!\""
+      },
+      {
+        "num": 2,
+        "clue": "Hello or goodbye in Honolulu"
+      },
+      {
+        "num": 3,
+        "clue": "Lose sleep (over)"
+      },
+      {
+        "num": 4,
+        "clue": "Shopping binge"
+      },
+      {
+        "num": 6,
+        "clue": "Peepers"
+      }
+    ]
+  },
+  "theme": "Hit songs whose titles are things people say",
+  "publishedAt": "2026-12-16T20:18:09.453Z"
+}

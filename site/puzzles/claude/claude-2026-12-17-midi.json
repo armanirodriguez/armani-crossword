@@ -1,0 +1,155 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-17-midi",
+  "date": "2026-12-17",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Lip Sync",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "...#.....",
+    "...#.....",
+    "...#.....",
+    "......###",
+    ".........",
+    "###......",
+    ".....#...",
+    ".....#...",
+    ".....#..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:KWbB2v07aywndnBRelh75+C94GAFnPbBjPUZ1rfIX0Vf3QNWf8VQ2arAcTDVh0HUi9DxROAmguPAkeXE1itQIM4+jNt/EfR9S5zY1cERWHh5",
+  "checksum": "ada7a1a0",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Droop"
+      },
+      {
+        "num": 4,
+        "clue": "Prepare for impact"
+      },
+      {
+        "num": 9,
+        "clue": "Jurassic, e.g."
+      },
+      {
+        "num": 10,
+        "clue": "Signs that a lecture is dragging"
+      },
+      {
+        "num": 11,
+        "clue": "Crowd around, as fans might a star"
+      },
+      {
+        "num": 12,
+        "clue": "Something to put on a calendar"
+      },
+      {
+        "num": 13,
+        "clue": "Drink in"
+      },
+      {
+        "num": 15,
+        "clue": "Destiny's Child demand from 1999"
+      },
+      {
+        "num": 19,
+        "clue": "Bug"
+      },
+      {
+        "num": 20,
+        "clue": "Nerd, in '80s slang"
+      },
+      {
+        "num": 23,
+        "clue": "Commotion"
+      },
+      {
+        "num": 24,
+        "clue": "Like a disappointing apple"
+      },
+      {
+        "num": 25,
+        "clue": "Free (of)"
+      },
+      {
+        "num": 26,
+        "clue": "Bible passage unit"
+      },
+      {
+        "num": 27,
+        "clue": "Rink surface"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Big rigs"
+      },
+      {
+        "num": 2,
+        "clue": "Coffee shop draw"
+      },
+      {
+        "num": 3,
+        "clue": "Talkative"
+      },
+      {
+        "num": 4,
+        "clue": "NSYNC's 2000 kiss-off, said thrice"
+      },
+      {
+        "num": 5,
+        "clue": "Baltimore's NFL team"
+      },
+      {
+        "num": 6,
+        "clue": "Wonder"
+      },
+      {
+        "num": 7,
+        "clue": "Network founded by Ted Turner"
+      },
+      {
+        "num": 8,
+        "clue": "Winter hrs. in New York"
+      },
+      {
+        "num": 14,
+        "clue": "Drives forward"
+      },
+      {
+        "num": 16,
+        "clue": "Pong maker"
+      },
+      {
+        "num": 17,
+        "clue": "Battlefield helper"
+      },
+      {
+        "num": 18,
+        "clue": "Wear away"
+      },
+      {
+        "num": 20,
+        "clue": "Place to renew a license, briefly"
+      },
+      {
+        "num": 21,
+        "clue": "Tiny"
+      },
+      {
+        "num": 22,
+        "clue": "Something to lend"
+      }
+    ]
+  },
+  "theme": "Hit songs whose titles are things people say",
+  "publishedAt": "2026-12-16T20:18:09.555Z"
+}
