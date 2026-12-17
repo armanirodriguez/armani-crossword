@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-18-mini",
+  "date": "2026-12-18",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Short Game",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:Ni2m11zGqbmR9iVc7dO/NA7N06xpzVilIQ==",
+  "checksum": "90e37708",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Zeus's queen"
+      },
+      {
+        "num": 5,
+        "clue": "In the midst of"
+      },
+      {
+        "num": 7,
+        "clue": "Iceberg salad with blue cheese, or a heel style"
+      },
+      {
+        "num": 8,
+        "clue": "Struck a proposal pose"
+      },
+      {
+        "num": 9,
+        "clue": "Some woodland mothers"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Peddle loudly"
+      },
+      {
+        "num": 2,
+        "clue": "Fix, as a text"
+      },
+      {
+        "num": 3,
+        "clue": "Bronco-busting event"
+      },
+      {
+        "num": 4,
+        "clue": "Spin on a story"
+      },
+      {
+        "num": 6,
+        "clue": "Understands"
+      }
+    ]
+  },
+  "theme": "Golf clubs used in other senses",
+  "publishedAt": "2026-12-17T20:08:47.269Z"
+}

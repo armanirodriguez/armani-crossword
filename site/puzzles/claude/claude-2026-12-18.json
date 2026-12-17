@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-18",
+  "date": "2026-12-18",
+  "series": "claude",
+  "title": "In the Bag",
+  "author": "Claude",
+  "note": "Handy hint: look at how the three longest answers end.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....#.....#...",
+    ".....#.....#...",
+    "...........#...",
+    "###....##......",
+    "....#.....#....",
+    "...##....#....#",
+    "......#.....###",
+    "#.............#",
+    "###.....#......",
+    "#....#....##...",
+    "....#.....#....",
+    "......##....###",
+    "...#...........",
+    "...#.....#.....",
+    "...#.....#....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:wtYKCSFEHDyY4LDsjapiuS1qDNf8rm9avKOGKHieZo23xoCvGSYH3cvhK0xISbPcllV5PuL93xh8V2xYoAC62HrJvjXKjEQek+wHsAHfVbb1gkRF289hNlji1uBSYHW++FllNuejgGDdYad4RqplDklfDZxrBiCKelAexg7mvp6ehavcyduorxQD9hk3Hupsy34ZV5yufAG0fjAAf491ELzb7P5kDoIoKuGbFn+eHKOOzyS3OQvvDwMuEhnf4IS9QAk9SmD87XMmK7cuC3twRMWyjR9WFmfoNWmTWoqrp7D7",
+  "checksum": "839f11bb",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "They're often consolidated"
+      },
+      {
+        "num": 6,
+        "clue": "Kind of canning jar"
+      },
+      {
+        "num": 11,
+        "clue": "Golden ratio symbol"
+      },
+      {
+        "num": 14,
+        "clue": "Inbox arrival"
+      },
+      {
+        "num": 15,
+        "clue": "Account that puts you elsewhere"
+      },
+      {
+        "num": 16,
+        "clue": "Sass"
+      },
+      {
+        "num": 17,
+        "clue": "Tool for adding a little bounce"
+      },
+      {
+        "num": 19,
+        "clue": "Alias intro"
+      },
+      {
+        "num": 20,
+        "clue": "First address, in Genesis"
+      },
+      {
+        "num": 21,
+        "clue": "Brought home"
+      },
+      {
+        "num": 23,
+        "clue": "Basics"
+      },
+      {
+        "num": 26,
+        "clue": "Silences, on a group call"
+      },
+      {
+        "num": 29,
+        "clue": "Towel label, maybe"
+      },
+      {
+        "num": 30,
+        "clue": "Gossip, in Gen Z-speak"
+      },
+      {
+        "num": 31,
+        "clue": "Release"
+      },
+      {
+        "num": 32,
+        "clue": "Act under the mistletoe"
+      },
+      {
+        "num": 33,
+        "clue": "Against"
+      },
+      {
+        "num": 36,
+        "clue": "Tax, as one's energy"
+      },
+      {
+        "num": 38,
+        "clue": "Arizona national park's stony attraction"
+      },
+      {
+        "num": 42,
+        "clue": "Come next"
+      },
+      {
+        "num": 43,
+        "clue": "___ board (goal-setter's collage)"
+      },
+      {
+        "num": 45,
+        "clue": "App you might trust blindly"
+      },
+      {
+        "num": 47,
+        "clue": "East, in Spain"
+      },
+      {
+        "num": 49,
+        "clue": "Vetoes"
+      },
+      {
+        "num": 50,
+        "clue": "Not in stereo"
+      },
+      {
+        "num": 51,
+        "clue": "Take in, say"
+      },
+      {
+        "num": 52,
+        "clue": "Gumbo pod"
+      },
+      {
+        "num": 53,
+        "clue": "Concert venues for megastars"
+      },
+      {
+        "num": 55,
+        "clue": "Pronto, on a memo"
+      },
+      {
+        "num": 57,
+        "clue": "Aries animal"
+      },
+      {
+        "num": 58,
+        "clue": "Gouda slice on a charcuterie spread"
+      },
+      {
+        "num": 64,
+        "clue": "Manning with two Super Bowl rings"
+      },
+      {
+        "num": 65,
+        "clue": "Like a curt text"
+      },
+      {
+        "num": 66,
+        "clue": "Blow one's top"
+      },
+      {
+        "num": 67,
+        "clue": "Moment, briefly"
+      },
+      {
+        "num": 68,
+        "clue": "Applauds like a beatnik"
+      },
+      {
+        "num": 69,
+        "clue": "Long, sprawling tales"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Mo. of the winter solstice"
+      },
+      {
+        "num": 2,
+        "clue": "Outback runner"
+      },
+      {
+        "num": 3,
+        "clue": "Exam for a would-be lawyer"
+      },
+      {
+        "num": 4,
+        "clue": "Scrabble pieces"
+      },
+      {
+        "num": 5,
+        "clue": "Stole second, perhaps"
+      },
+      {
+        "num": 6,
+        "clue": "Big bottle of bubbly"
+      },
+      {
+        "num": 7,
+        "clue": "Champ who could float like a butterfly"
+      },
+      {
+        "num": 8,
+        "clue": "Title for Elton John"
+      },
+      {
+        "num": 9,
+        "clue": "Double-reed instruments"
+      },
+      {
+        "num": 10,
+        "clue": "Columbus ship"
+      },
+      {
+        "num": 11,
+        "clue": "Carpenters' smoothers"
+      },
+      {
+        "num": 12,
+        "clue": "Trail users"
+      },
+      {
+        "num": 13,
+        "clue": "Tablets you can't swallow?"
+      },
+      {
+        "num": 18,
+        "clue": "Arch-rival"
+      },
+      {
+        "num": 22,
+        "clue": "Horned savanna grazers"
+      },
+      {
+        "num": 23,
+        "clue": "Four-wheeler, for short"
+      },
+      {
+        "num": 24,
+        "clue": "Microwave's \"done\" sound"
+      },
+      {
+        "num": 25,
+        "clue": "___ package"
+      },
+      {
+        "num": 27,
+        "clue": "Most shipshape"
+      },
+      {
+        "num": 28,
+        "clue": "To be, in Paris"
+      },
+      {
+        "num": 32,
+        "clue": "Fuzzy fruit"
+      },
+      {
+        "num": 34,
+        "clue": "Tread upon"
+      },
+      {
+        "num": 35,
+        "clue": "Coffee servers at a big event"
+      },
+      {
+        "num": 37,
+        "clue": "Unfavorable"
+      },
+      {
+        "num": 39,
+        "clue": "Gas, e.g."
+      },
+      {
+        "num": 40,
+        "clue": "Barnyard grunt"
+      },
+      {
+        "num": 41,
+        "clue": "Advent calendar opening"
+      },
+      {
+        "num": 44,
+        "clue": "Code-breaking govt. org."
+      },
+      {
+        "num": 45,
+        "clue": "Team spirit"
+      },
+      {
+        "num": 46,
+        "clue": "Lackluster, as sales"
+      },
+      {
+        "num": 48,
+        "clue": "Ribs"
+      },
+      {
+        "num": 50,
+        "clue": "Some stable mothers"
+      },
+      {
+        "num": 51,
+        "clue": "Pale as a ghost"
+      },
+      {
+        "num": 52,
+        "clue": "\"Carmen,\" for one"
+      },
+      {
+        "num": 54,
+        "clue": "Plays parts"
+      },
+      {
+        "num": 56,
+        "clue": "Wows"
+      },
+      {
+        "num": 59,
+        "clue": "Taylor Swift tour unit"
+      },
+      {
+        "num": 60,
+        "clue": "Sixth sense, briefly"
+      },
+      {
+        "num": 61,
+        "clue": "Really liked, in old slang"
+      },
+      {
+        "num": 62,
+        "clue": "Dean's list fig."
+      },
+      {
+        "num": 63,
+        "clue": "Saucer passengers, for short"
+      }
+    ]
+  },
+  "theme": "Golf clubs used in other senses",
+  "publishedAt": "2026-12-17T20:08:47.519Z"
+}

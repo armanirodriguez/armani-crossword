@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-18-midi",
+  "date": "2026-12-18",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Teed Up",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    "...#.....",
+    "###...###",
+    ".....#...",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:UDBvrVVRVUyWpJfeMzBXYHFkGaI3PbNNYbGdoKY/0EwC40odpPH9pm7+yl+Qr+AFc4POxcouajq3R5AnMPV+GRYiFQgP+WS71vkrJ+PHi2b1",
+  "checksum": "29db1f9d",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "What a rolling stone gathers none of"
+      },
+      {
+        "num": 5,
+        "clue": "Pillow cover that's just for show"
+      },
+      {
+        "num": 9,
+        "clue": "Chips in before the deal"
+      },
+      {
+        "num": 10,
+        "clue": "Pocket you can eat"
+      },
+      {
+        "num": 11,
+        "clue": "Hissing appliance on a laundry day"
+      },
+      {
+        "num": 13,
+        "clue": "Little one"
+      },
+      {
+        "num": 14,
+        "clue": "Foe"
+      },
+      {
+        "num": 15,
+        "clue": "Horse of a reddish-brown color"
+      },
+      {
+        "num": 16,
+        "clue": "Fitted bed layer"
+      },
+      {
+        "num": 19,
+        "clue": "Company, in a saying"
+      },
+      {
+        "num": 22,
+        "clue": "Where stars are made?"
+      },
+      {
+        "num": 24,
+        "clue": "Give the boot"
+      },
+      {
+        "num": 25,
+        "clue": "Swamp dweller in a DreamWorks franchise"
+      },
+      {
+        "num": 26,
+        "clue": "Mine finds"
+      },
+      {
+        "num": 27,
+        "clue": "Fat stacks of cash"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "It holds up a sail"
+      },
+      {
+        "num": 2,
+        "clue": "Wise to"
+      },
+      {
+        "num": 3,
+        "clue": "Editor's \"never mind\""
+      },
+      {
+        "num": 4,
+        "clue": "Bounding main"
+      },
+      {
+        "num": 5,
+        "clue": "Like a cactus or a porcupine"
+      },
+      {
+        "num": 6,
+        "clue": "Bring on board"
+      },
+      {
+        "num": 7,
+        "clue": "Tiny bit of matter"
+      },
+      {
+        "num": 8,
+        "clue": "Lots"
+      },
+      {
+        "num": 12,
+        "clue": "Substantial, as a role"
+      },
+      {
+        "num": 15,
+        "clue": "Sings with gusto"
+      },
+      {
+        "num": 16,
+        "clue": "\"Get lost!\""
+      },
+      {
+        "num": 17,
+        "clue": "Happy time?"
+      },
+      {
+        "num": 18,
+        "clue": "\"Or ___!\""
+      },
+      {
+        "num": 19,
+        "clue": "Frat-party wrap"
+      },
+      {
+        "num": 20,
+        "clue": "\"Totally agree,\" in slang"
+      },
+      {
+        "num": 21,
+        "clue": "Keats works"
+      },
+      {
+        "num": 23,
+        "clue": "\"Whoa!\""
+      }
+    ]
+  },
+  "theme": "Golf clubs used in other senses",
+  "publishedAt": "2026-12-17T20:08:47.388Z"
+}
