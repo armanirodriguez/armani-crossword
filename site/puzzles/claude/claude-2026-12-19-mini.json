@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-19-mini",
+  "date": "2026-12-19",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Final Crumbs",
+  "author": "Claude",
+  "note": "Save room: the theme comes at the very end.",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:YBwX8p4Gm4s2lR7o9aJbFK+BGTcjmfEZVw==",
+  "checksum": "da4acd7d",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Reply to an invite"
+      },
+      {
+        "num": 5,
+        "clue": "Spot for grilling"
+      },
+      {
+        "num": 6,
+        "clue": "Kickoff"
+      },
+      {
+        "num": 7,
+        "clue": "Belts out"
+      },
+      {
+        "num": 8,
+        "clue": "___ list"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "3:1, say"
+      },
+      {
+        "num": 2,
+        "clue": "Lemonade seller's setup"
+      },
+      {
+        "num": 3,
+        "clue": "Sign after Leo"
+      },
+      {
+        "num": 4,
+        "clue": "Pans' partners"
+      },
+      {
+        "num": 5,
+        "clue": "\"Hey, over here!\""
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a baked treat",
+  "publishedAt": "2026-12-18T20:17:39.556Z"
+}

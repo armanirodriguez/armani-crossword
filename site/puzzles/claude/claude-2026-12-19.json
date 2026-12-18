@@ -1,0 +1,344 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-19",
+  "date": "2026-12-19",
+  "series": "claude",
+  "title": "Just Desserts",
+  "author": "Claude",
+  "note": "Every theme answer saves dessert for last.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....#.....#...",
+    ".....#.....#...",
+    "...........#...",
+    "...#......#....",
+    "....#....##....",
+    ".......#.......",
+    "#....##....#...",
+    "###.........###",
+    "...#....##....#",
+    ".......#.......",
+    "....##....#....",
+    "....#......#...",
+    "...#...........",
+    "...#.....#.....",
+    "...#.....#....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:S7g6BnYR7ZtAGqahPxy+GFThv8uEl9Ob33Zlj9nXqV5gSKOXD5bzqcVZbvpUbGQFRc0nPrzQR3jv+NJt/llAZ3YVfqj/kKZfd7Al2vGfeFbkClrF1QEl/fsmV5KCexCqCCHChZJ6/dyr6pcOqhGG8eO3MptYzLMtniqmZEjbPCVSlfkn3+//ucQe9MQri4tpZ8jAQdhhQZAYwHd2BKVl62/w0iy+hllaiBeQXJyNIcfFiu+ZrGRbhV0IW0vnbtMVOpTRCrQzbo+oQXUogMIjPEMUZO7m4hvhbcKI62m4mDlQ",
+  "checksum": "8b7db7a1",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Leans to port, say"
+      },
+      {
+        "num": 6,
+        "clue": "Times feature"
+      },
+      {
+        "num": 11,
+        "clue": "Uber, for one"
+      },
+      {
+        "num": 14,
+        "clue": "Generous"
+      },
+      {
+        "num": 15,
+        "clue": "Love, in Livorno"
+      },
+      {
+        "num": 16,
+        "clue": "Monarch, in Marseille"
+      },
+      {
+        "num": 17,
+        "clue": "\"That was nothing!\""
+      },
+      {
+        "num": 19,
+        "clue": "Hamm of soccer fame"
+      },
+      {
+        "num": 20,
+        "clue": "And the rest: Abbr."
+      },
+      {
+        "num": 21,
+        "clue": "Goes way over the limit"
+      },
+      {
+        "num": 22,
+        "clue": "Volunteer State: Abbr."
+      },
+      {
+        "num": 23,
+        "clue": "Set down"
+      },
+      {
+        "num": 25,
+        "clue": "Pub orders"
+      },
+      {
+        "num": 26,
+        "clue": "One who's against"
+      },
+      {
+        "num": 27,
+        "clue": "In a buttoned-up way"
+      },
+      {
+        "num": 29,
+        "clue": "Keys you can tickle"
+      },
+      {
+        "num": 32,
+        "clue": "Or ___ (threat ender)"
+      },
+      {
+        "num": 33,
+        "clue": "One-eyed Norse god"
+      },
+      {
+        "num": 34,
+        "clue": "Gallery fill"
+      },
+      {
+        "num": 35,
+        "clue": "Serving for someone forced to admit they were wrong"
+      },
+      {
+        "num": 39,
+        "clue": "Worker in a colony"
+      },
+      {
+        "num": 42,
+        "clue": "Abs and obliques, collectively"
+      },
+      {
+        "num": 43,
+        "clue": "Hippocratic ___"
+      },
+      {
+        "num": 46,
+        "clue": "Sink, as a plan"
+      },
+      {
+        "num": 48,
+        "clue": "Made to sit out"
+      },
+      {
+        "num": 51,
+        "clue": "Friend of Francois"
+      },
+      {
+        "num": 52,
+        "clue": "Thunder's report"
+      },
+      {
+        "num": 54,
+        "clue": "Aesop's napping loser"
+      },
+      {
+        "num": 55,
+        "clue": "Irish brogue quality"
+      },
+      {
+        "num": 56,
+        "clue": "Grad student's burden"
+      },
+      {
+        "num": 58,
+        "clue": "Chewing sound, online"
+      },
+      {
+        "num": 59,
+        "clue": "Yoko who wrote \"Grapefruit\""
+      },
+      {
+        "num": 60,
+        "clue": "One who won't crumble under pressure?"
+      },
+      {
+        "num": 62,
+        "clue": "Give way in the middle"
+      },
+      {
+        "num": 63,
+        "clue": "Power spike"
+      },
+      {
+        "num": 64,
+        "clue": "Tuscan city famous for its Palio"
+      },
+      {
+        "num": 65,
+        "clue": "Like a fox"
+      },
+      {
+        "num": 66,
+        "clue": "Feeds (on)"
+      },
+      {
+        "num": 67,
+        "clue": "Bygone"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Places for boutonnieres"
+      },
+      {
+        "num": 2,
+        "clue": "Ape"
+      },
+      {
+        "num": 3,
+        "clue": "Today's ___ (chalkboard listing)"
+      },
+      {
+        "num": 4,
+        "clue": "Care, for short"
+      },
+      {
+        "num": 5,
+        "clue": "Dates steadily"
+      },
+      {
+        "num": 6,
+        "clue": "Without a scratch"
+      },
+      {
+        "num": 7,
+        "clue": "Roast host"
+      },
+      {
+        "num": 8,
+        "clue": "Kind of assistance for a flat"
+      },
+      {
+        "num": 9,
+        "clue": "Gets under one's skin"
+      },
+      {
+        "num": 10,
+        "clue": "Cover charge, e.g."
+      },
+      {
+        "num": 11,
+        "clue": "Yerevan is its capital"
+      },
+      {
+        "num": 12,
+        "clue": "Helpful tip"
+      },
+      {
+        "num": 13,
+        "clue": "One who may play by ear"
+      },
+      {
+        "num": 18,
+        "clue": "October birthstone"
+      },
+      {
+        "num": 22,
+        "clue": "Old salt"
+      },
+      {
+        "num": 24,
+        "clue": "Spill the tea"
+      },
+      {
+        "num": 28,
+        "clue": "40-40, on the court"
+      },
+      {
+        "num": 30,
+        "clue": "Velvet-rope bypasser, for short"
+      },
+      {
+        "num": 31,
+        "clue": "It has many layers"
+      },
+      {
+        "num": 33,
+        "clue": "Bullring cheer"
+      },
+      {
+        "num": 36,
+        "clue": "Twiggy-era style"
+      },
+      {
+        "num": 37,
+        "clue": "Travel agency handout"
+      },
+      {
+        "num": 38,
+        "clue": "Per"
+      },
+      {
+        "num": 39,
+        "clue": "Stumped"
+      },
+      {
+        "num": 40,
+        "clue": "In name only"
+      },
+      {
+        "num": 41,
+        "clue": "\"Back to the Future\" set, e.g."
+      },
+      {
+        "num": 44,
+        "clue": "Sent a note of gratitude to"
+      },
+      {
+        "num": 45,
+        "clue": "Katniss Everdeen, for one"
+      },
+      {
+        "num": 47,
+        "clue": "Stroke"
+      },
+      {
+        "num": 48,
+        "clue": "Big parties"
+      },
+      {
+        "num": 49,
+        "clue": "Totally awesome, in slang"
+      },
+      {
+        "num": 50,
+        "clue": "Cheapen"
+      },
+      {
+        "num": 53,
+        "clue": "Like a newborn foal"
+      },
+      {
+        "num": 56,
+        "clue": "Band's road trip"
+      },
+      {
+        "num": 57,
+        "clue": "Meh"
+      },
+      {
+        "num": 60,
+        "clue": "Recipe amt."
+      },
+      {
+        "num": 61,
+        "clue": "Slick stuff"
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a baked treat",
+  "publishedAt": "2026-12-18T20:17:39.794Z"
+}

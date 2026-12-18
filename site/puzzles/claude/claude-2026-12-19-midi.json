@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-19-midi",
+  "date": "2026-12-19",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Sweet Endings",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    "...#.....",
+    "###...###",
+    ".....#...",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:Sh9aT7sMSRYm0AbD8yZTJGoGZWI4MIzlcs/eZOvkeZYPp52LgChE/2F18oDmFQOQNdxU8JCYuAHBLVqehHQPzzX7j3G90NfO2KJR6FZA2K3N",
+  "checksum": "8b2da580",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Phone downloads"
+      },
+      {
+        "num": 5,
+        "clue": "Apple tablet"
+      },
+      {
+        "num": 9,
+        "clue": "Trim, as a photo"
+      },
+      {
+        "num": 10,
+        "clue": "Brussels-based alliance"
+      },
+      {
+        "num": 11,
+        "clue": "Simple as can be"
+      },
+      {
+        "num": 13,
+        "clue": "Color, as hair"
+      },
+      {
+        "num": 14,
+        "clue": "Deli counter offerings"
+      },
+      {
+        "num": 15,
+        "clue": "In good shape"
+      },
+      {
+        "num": 16,
+        "clue": "Guinness, for one"
+      },
+      {
+        "num": 19,
+        "clue": "Fantastic, briefly"
+      },
+      {
+        "num": 22,
+        "clue": "Clapping game for toddlers"
+      },
+      {
+        "num": 24,
+        "clue": "Busy with, as mischief"
+      },
+      {
+        "num": 25,
+        "clue": "Diva's showstopper"
+      },
+      {
+        "num": 26,
+        "clue": "Vegas sign gas"
+      },
+      {
+        "num": 27,
+        "clue": "Natural inclination"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Nailed, as a test"
+      },
+      {
+        "num": 2,
+        "clue": "Hope fervently"
+      },
+      {
+        "num": 3,
+        "clue": "Strike a ___"
+      },
+      {
+        "num": 4,
+        "clue": "Mole"
+      },
+      {
+        "num": 5,
+        "clue": "Small map within a map"
+      },
+      {
+        "num": 6,
+        "clue": "P, to a radio operator"
+      },
+      {
+        "num": 7,
+        "clue": "Hard ___ (busily working)"
+      },
+      {
+        "num": 8,
+        "clue": "Fawns' mothers"
+      },
+      {
+        "num": 12,
+        "clue": "Friendly relations"
+      },
+      {
+        "num": 15,
+        "clue": "Dorm couch-bed"
+      },
+      {
+        "num": 16,
+        "clue": "Twisted, as a story"
+      },
+      {
+        "num": 17,
+        "clue": "Cassette, e.g."
+      },
+      {
+        "num": 18,
+        "clue": "Bismarck's first name"
+      },
+      {
+        "num": 19,
+        "clue": "Bus rider's payment"
+      },
+      {
+        "num": 20,
+        "clue": "Related"
+      },
+      {
+        "num": 21,
+        "clue": "Wiped out"
+      },
+      {
+        "num": 23,
+        "clue": "Yellow ride"
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a baked treat",
+  "publishedAt": "2026-12-18T20:17:39.676Z"
+}
