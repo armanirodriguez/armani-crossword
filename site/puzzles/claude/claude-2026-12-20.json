@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-20",
+  "date": "2026-12-20",
+  "series": "claude",
+  "title": "Letter Carriers",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....#.....#...",
+    ".....#.....#...",
+    "...........#...",
+    ".......#.....##",
+    "...#....##.....",
+    "....##....#....",
+    "###...#........",
+    "...............",
+    "........#...###",
+    "....#....##....",
+    ".....##....#...",
+    "##.....#.......",
+    "...#...........",
+    "...#.....#.....",
+    "...#.....#....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:F2x1sb8cU5cb5YMvU8Lk6zeU6MmMii+r8vX4IlkOu/QWsgqHpkphQOirHsCJfRn+iIGAVGuxqxTgQmlNtD6adklfUv+XV32b/OQmK9ckEWH2E7UuZ9sp8WCUrY3GKGwj3RUL1Axs8YU5SHoP/ZMVDuAPd5SU9ojy5YIm1Gu5RAH8X826PXbsEZQPvdVhKuFshDqxeBYVIcheb3tkFlB3vjvEM85vFwCZ4VfszJ/neL7SKy1qRbIVlEnU773f8jCFBItb0S7AoIG8zLKihu8tcc//31g27sQHDhm3v/kqwESL",
+  "checksum": "3febe72d",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Corny"
+      },
+      {
+        "num": 6,
+        "clue": "Take a huge bite"
+      },
+      {
+        "num": 11,
+        "clue": "Valentine's mo."
+      },
+      {
+        "num": 14,
+        "clue": "Naproxen brand"
+      },
+      {
+        "num": 15,
+        "clue": "Podcast content"
+      },
+      {
+        "num": 16,
+        "clue": "\"Float like a butterfly\" boxer"
+      },
+      {
+        "num": 17,
+        "clue": "Saffron-robed Himalayan"
+      },
+      {
+        "num": 19,
+        "clue": "Captain's record"
+      },
+      {
+        "num": 20,
+        "clue": "Artful dodge"
+      },
+      {
+        "num": 21,
+        "clue": "Snorkelers' destinations"
+      },
+      {
+        "num": 23,
+        "clue": "Kid, in a way"
+      },
+      {
+        "num": 24,
+        "clue": "Whole bunch"
+      },
+      {
+        "num": 26,
+        "clue": "What MLK had, in a 1963 speech"
+      },
+      {
+        "num": 29,
+        "clue": "Backtalk"
+      },
+      {
+        "num": 31,
+        "clue": "Horse's footwear"
+      },
+      {
+        "num": 34,
+        "clue": "\"The Simpsons\" bus operator"
+      },
+      {
+        "num": 35,
+        "clue": "It goes for a spin?"
+      },
+      {
+        "num": 38,
+        "clue": "\"Shark Tank\" shark, e.g."
+      },
+      {
+        "num": 40,
+        "clue": "\"That makes zero sense to me\" ... or a hint to 17-, 66- and this answer"
+      },
+      {
+        "num": 44,
+        "clue": "Secret exit in a stage"
+      },
+      {
+        "num": 45,
+        "clue": "Born, on a wedding announcement"
+      },
+      {
+        "num": 46,
+        "clue": "\"I'm down\""
+      },
+      {
+        "num": 47,
+        "clue": "Ode or haiku"
+      },
+      {
+        "num": 49,
+        "clue": "Nimble-fingered"
+      },
+      {
+        "num": 53,
+        "clue": "Bouncing off the walls"
+      },
+      {
+        "num": 55,
+        "clue": "Threads"
+      },
+      {
+        "num": 58,
+        "clue": "\"A deer, a female deer\""
+      },
+      {
+        "num": 59,
+        "clue": "Sun-dried brick"
+      },
+      {
+        "num": 62,
+        "clue": "Moral ___ (gentle pressure)"
+      },
+      {
+        "num": 64,
+        "clue": "Flightless bird of the outback"
+      },
+      {
+        "num": 66,
+        "clue": "Lay out the silverware"
+      },
+      {
+        "num": 68,
+        "clue": "Text reply to a funny meme"
+      },
+      {
+        "num": 69,
+        "clue": "Spine-tingling"
+      },
+      {
+        "num": 70,
+        "clue": "Narrow bay"
+      },
+      {
+        "num": 71,
+        "clue": "NYSE debut"
+      },
+      {
+        "num": 72,
+        "clue": "In one's ___ (instead)"
+      },
+      {
+        "num": 73,
+        "clue": "Requires"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Online trolls, slangily"
+      },
+      {
+        "num": 2,
+        "clue": "Rodrigo who sang \"drivers license\""
+      },
+      {
+        "num": 3,
+        "clue": "Grilled skewers"
+      },
+      {
+        "num": 4,
+        "clue": "Nights before holidays"
+      },
+      {
+        "num": 5,
+        "clue": "Abominable snowmen"
+      },
+      {
+        "num": 6,
+        "clue": "Riviera film festival site"
+      },
+      {
+        "num": 7,
+        "clue": "Carry a tune, lyric-free?"
+      },
+      {
+        "num": 8,
+        "clue": "Scent"
+      },
+      {
+        "num": 9,
+        "clue": "Toddler's favorite word, perhaps"
+      },
+      {
+        "num": 10,
+        "clue": "Nudged on Facebook, once"
+      },
+      {
+        "num": 11,
+        "clue": "Bee Gees' signature register"
+      },
+      {
+        "num": 12,
+        "clue": "\"Mr. Blue Sky\" band"
+      },
+      {
+        "num": 13,
+        "clue": "1988 Tom Hanks comedy with a giant piano"
+      },
+      {
+        "num": 18,
+        "clue": "\"You've got mail\" company"
+      },
+      {
+        "num": 22,
+        "clue": "Like a cupcake, often"
+      },
+      {
+        "num": 25,
+        "clue": "Made a blender's noise"
+      },
+      {
+        "num": 27,
+        "clue": "Small matter?"
+      },
+      {
+        "num": 28,
+        "clue": "\"Encore!\""
+      },
+      {
+        "num": 30,
+        "clue": "Bound, as a report"
+      },
+      {
+        "num": 32,
+        "clue": "Lowest die roll"
+      },
+      {
+        "num": 33,
+        "clue": "Like 2, 4 or 6"
+      },
+      {
+        "num": 36,
+        "clue": "Over the hill"
+      },
+      {
+        "num": 37,
+        "clue": "Splash sound"
+      },
+      {
+        "num": 39,
+        "clue": "Squeeze (out)"
+      },
+      {
+        "num": 40,
+        "clue": "Hankering"
+      },
+      {
+        "num": 41,
+        "clue": "Helen's home, famously"
+      },
+      {
+        "num": 42,
+        "clue": "Brazil's biggest city"
+      },
+      {
+        "num": 43,
+        "clue": "Slime"
+      },
+      {
+        "num": 48,
+        "clue": "Drove a dogsled"
+      },
+      {
+        "num": 50,
+        "clue": "Fit to eat"
+      },
+      {
+        "num": 51,
+        "clue": "Pulled one over on"
+      },
+      {
+        "num": 52,
+        "clue": "Core beliefs"
+      },
+      {
+        "num": 54,
+        "clue": "Bouquet staple"
+      },
+      {
+        "num": 56,
+        "clue": "Owed"
+      },
+      {
+        "num": 57,
+        "clue": "Smooth fabric"
+      },
+      {
+        "num": 60,
+        "clue": "Borscht base"
+      },
+      {
+        "num": 61,
+        "clue": "To be, in Paris"
+      },
+      {
+        "num": 63,
+        "clue": "Clearheaded"
+      },
+      {
+        "num": 64,
+        "clue": "Manning with two Super Bowl rings"
+      },
+      {
+        "num": 65,
+        "clue": "Floor cleaner"
+      },
+      {
+        "num": 67,
+        "clue": "Aunt, in Acapulco"
+      }
+    ]
+  },
+  "theme": "Greek letters hidden in words and phrases",
+  "publishedAt": "2026-12-19T20:11:08.823Z"
+}

@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-20-mini",
+  "date": "2026-12-20",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Fine Print",
+  "author": "Claude",
+  "note": "Something Greek is hiding in 7-Across.",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:XCg/ahFabFFAp3uaNpQso8llotsfkVfG/g==",
+  "checksum": "21896dee",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Holder of a dozen roses"
+      },
+      {
+        "num": 5,
+        "clue": "Brainstorm output"
+      },
+      {
+        "num": 7,
+        "clue": "Coke rival"
+      },
+      {
+        "num": 8,
+        "clue": "Sales pitch"
+      },
+      {
+        "num": 9,
+        "clue": "Chat"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Red carpet guests, briefly"
+      },
+      {
+        "num": 2,
+        "clue": "Highly skilled"
+      },
+      {
+        "num": 3,
+        "clue": "Old-photo tint"
+      },
+      {
+        "num": 4,
+        "clue": "Painter's stand"
+      },
+      {
+        "num": 6,
+        "clue": "Fabric spun from cocoons"
+      }
+    ]
+  },
+  "theme": "Greek letters hidden in words and phrases",
+  "publishedAt": "2026-12-19T20:11:08.595Z"
+}

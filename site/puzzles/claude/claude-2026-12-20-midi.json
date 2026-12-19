@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-20-midi",
+  "date": "2026-12-20",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Rush Week",
+  "author": "Claude",
+  "note": "Look closely: the two long answers are carrying something Greek.",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "...##....",
+    "....#....",
+    ".........",
+    "#....#...",
+    "###...###",
+    "...#....#",
+    ".........",
+    "....#....",
+    "....##..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:sNldQ6m0+DptI4hykuxh/AC4WBlgiGiAygpvwf81dmMZ99I/HtY7fNLGcsfB4KkpLzJhF+wk24MMghrm3LDE/Gtf/xFTn+X07gnuLYq9YUaM",
+  "checksum": "e4f943f0",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "\"Oh, ___!\""
+      },
+      {
+        "num": 4,
+        "clue": "Departed"
+      },
+      {
+        "num": 8,
+        "clue": "Paper promises"
+      },
+      {
+        "num": 10,
+        "clue": "Regenerist skin care brand"
+      },
+      {
+        "num": 11,
+        "clue": "Thursday post with an old photo"
+      },
+      {
+        "num": 13,
+        "clue": "Tree topper, often"
+      },
+      {
+        "num": 14,
+        "clue": "Born, in wedding announcements"
+      },
+      {
+        "num": 15,
+        "clue": "Comic-book punch sound"
+      },
+      {
+        "num": 17,
+        "clue": "Place to get wrapped in seaweed"
+      },
+      {
+        "num": 20,
+        "clue": "Close by"
+      },
+      {
+        "num": 23,
+        "clue": "Contests with the crowd on your side"
+      },
+      {
+        "num": 26,
+        "clue": "Tons"
+      },
+      {
+        "num": 27,
+        "clue": "Network junction"
+      },
+      {
+        "num": 28,
+        "clue": "Stir-fry pans"
+      },
+      {
+        "num": 29,
+        "clue": "Sushi bar orange dots"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Comedian's routine"
+      },
+      {
+        "num": 2,
+        "clue": "Fireworks reactions"
+      },
+      {
+        "num": 3,
+        "clue": "Round tent on the steppe"
+      },
+      {
+        "num": 4,
+        "clue": "High tennis shot"
+      },
+      {
+        "num": 5,
+        "clue": "Flair"
+      },
+      {
+        "num": 6,
+        "clue": "Watch part that's always being handled?"
+      },
+      {
+        "num": 7,
+        "clue": "Little one"
+      },
+      {
+        "num": 9,
+        "clue": "Daytime drama"
+      },
+      {
+        "num": 12,
+        "clue": "Off the mark"
+      },
+      {
+        "num": 16,
+        "clue": "Gradually take off the bottle"
+      },
+      {
+        "num": 17,
+        "clue": "\"Pygmalion\" playwright"
+      },
+      {
+        "num": 18,
+        "clue": "Shirt with a collar and buttons at the neck"
+      },
+      {
+        "num": 19,
+        "clue": "Wildly, after \"run\""
+      },
+      {
+        "num": 21,
+        "clue": "Love, in Latin"
+      },
+      {
+        "num": 22,
+        "clue": "Second try"
+      },
+      {
+        "num": 24,
+        "clue": "Saucer pilots, for short"
+      },
+      {
+        "num": 25,
+        "clue": "\"Told you so!\""
+      }
+    ]
+  },
+  "theme": "Greek letters hidden in words and phrases",
+  "publishedAt": "2026-12-19T20:11:08.708Z"
+}
