@@ -1,0 +1,344 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-21",
+  "date": "2026-12-21",
+  "series": "claude",
+  "title": "Holiday Movie Marathon",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "....#...##.....",
+    "....#....#.....",
+    "....#....#.....",
+    "##............#",
+    ".......##......",
+    "......#...#....",
+    ".....#.....#...",
+    "###.........###",
+    "...#.....#.....",
+    "....#...#......",
+    "......##.......",
+    "#............##",
+    ".....#....#....",
+    ".....#....#....",
+    ".....##...#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:yVNPkGLfLxn+Cai1YJpYbycFwNZBqzfKTuWB5t9pnXEqVBRP0SXNt5cAb3yuzLM6uD7ZiriJmSMKIIasL+HnWMGJTTo3NTsJ/UMlnx54UTtIpz/uv5shNUOv/9OT4tdXMBVZGrGs9hWXe0chIlzZZkMe9DiaCH0hJn64BDAb9g/Aq8ThHHhLXyO69NwsNiWWPi4zSNZVa+9hWgFFDhbc9lz1w2moeCyUaMDnHTt7gfWbG/E/V+SrNK9d+lAF4vRkRfg4ggu4n2UcyhzbyoR18ScKNQ3X2MgGIk457P8BsecX",
+  "checksum": "cc4fe731",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Zilch"
+      },
+      {
+        "num": 5,
+        "clue": "\"No clue,\" in a text"
+      },
+      {
+        "num": 8,
+        "clue": "Frightening"
+      },
+      {
+        "num": 13,
+        "clue": "Broadcasts on TV"
+      },
+      {
+        "num": 14,
+        "clue": "Letters and packages"
+      },
+      {
+        "num": 16,
+        "clue": "Paddled boat"
+      },
+      {
+        "num": 17,
+        "clue": "Spoiled kid"
+      },
+      {
+        "num": 18,
+        "clue": "Pocket bread"
+      },
+      {
+        "num": 19,
+        "clue": "Opera solos"
+      },
+      {
+        "num": 20,
+        "clue": "Animated Tom Hanks film about a train ride to the North Pole, with \"The\""
+      },
+      {
+        "num": 23,
+        "clue": "Beautiful view on a road trip"
+      },
+      {
+        "num": 25,
+        "clue": "Things of value"
+      },
+      {
+        "num": 27,
+        "clue": "Stickler for tradition"
+      },
+      {
+        "num": 28,
+        "clue": "Decay"
+      },
+      {
+        "num": 30,
+        "clue": "Look for"
+      },
+      {
+        "num": 31,
+        "clue": "Bottomless pit"
+      },
+      {
+        "num": 32,
+        "clue": "\"Wow!\""
+      },
+      {
+        "num": 34,
+        "clue": "Not wet"
+      },
+      {
+        "num": 35,
+        "clue": "1990 comedy in which 8-year-old Kevin foils two burglars"
+      },
+      {
+        "num": 38,
+        "clue": "Driver's licenses, e.g., for short"
+      },
+      {
+        "num": 41,
+        "clue": "Brainy, bookish types"
+      },
+      {
+        "num": 42,
+        "clue": "Lake on the California-Nevada border"
+      },
+      {
+        "num": 46,
+        "clue": "Locate"
+      },
+      {
+        "num": 48,
+        "clue": "Refusals"
+      },
+      {
+        "num": 49,
+        "clue": "Songs sung door to door in December"
+      },
+      {
+        "num": 50,
+        "clue": "Loot"
+      },
+      {
+        "num": 52,
+        "clue": "One of three siblings born together"
+      },
+      {
+        "num": 53,
+        "clue": "2003 British rom-com with Hugh Grant as the prime minister"
+      },
+      {
+        "num": 56,
+        "clue": "Drop by for a quick visit"
+      },
+      {
+        "num": 57,
+        "clue": "Role in a play"
+      },
+      {
+        "num": 58,
+        "clue": "Postal org."
+      },
+      {
+        "num": 61,
+        "clue": "Revise, as a law"
+      },
+      {
+        "num": 62,
+        "clue": "Female friend, in French"
+      },
+      {
+        "num": 63,
+        "clue": "\"Sheesh!\""
+      },
+      {
+        "num": 64,
+        "clue": "Goods for sale"
+      },
+      {
+        "num": 65,
+        "clue": "Finish"
+      },
+      {
+        "num": 66,
+        "clue": "Sonic the Hedgehog's company"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Catch in the act"
+      },
+      {
+        "num": 2,
+        "clue": "What we breathe"
+      },
+      {
+        "num": 3,
+        "clue": "Curtains"
+      },
+      {
+        "num": 4,
+        "clue": "Amaze"
+      },
+      {
+        "num": 5,
+        "clue": "Pass along, as wisdom"
+      },
+      {
+        "num": 6,
+        "clue": "Milk, cheese and yogurt"
+      },
+      {
+        "num": 7,
+        "clue": "Toy flown on a windy day"
+      },
+      {
+        "num": 8,
+        "clue": "Marks left by healed cuts"
+      },
+      {
+        "num": 9,
+        "clue": "Stroke gently"
+      },
+      {
+        "num": 10,
+        "clue": "Licorice-flavored spice"
+      },
+      {
+        "num": 11,
+        "clue": "Pan for a Sunday chicken"
+      },
+      {
+        "num": 12,
+        "clue": "Opposite of no"
+      },
+      {
+        "num": 15,
+        "clue": "Not strict"
+      },
+      {
+        "num": 21,
+        "clue": "Class at school"
+      },
+      {
+        "num": 22,
+        "clue": "Paved backyard area"
+      },
+      {
+        "num": 23,
+        "clue": "Place for a massage and facial"
+      },
+      {
+        "num": 24,
+        "clue": "Baby bear"
+      },
+      {
+        "num": 26,
+        "clue": "Blue yonder"
+      },
+      {
+        "num": 28,
+        "clue": "Highways"
+      },
+      {
+        "num": 29,
+        "clue": "Hooting night birds"
+      },
+      {
+        "num": 32,
+        "clue": "Number of calories in water"
+      },
+      {
+        "num": 33,
+        "clue": "Involve"
+      },
+      {
+        "num": 36,
+        "clue": "High-IQ society"
+      },
+      {
+        "num": 37,
+        "clue": "Foam pieces worn to block out snoring"
+      },
+      {
+        "num": 38,
+        "clue": "\"No ___, ands or buts\""
+      },
+      {
+        "num": 39,
+        "clue": "Graduation document"
+      },
+      {
+        "num": 40,
+        "clue": "Nosy person"
+      },
+      {
+        "num": 43,
+        "clue": "The Vatican, officially"
+      },
+      {
+        "num": 44,
+        "clue": "Bullfight cheer"
+      },
+      {
+        "num": 45,
+        "clue": "New York's winter time zone: Abbr."
+      },
+      {
+        "num": 47,
+        "clue": "Heavenly"
+      },
+      {
+        "num": 49,
+        "clue": "Packed in a wooden box"
+      },
+      {
+        "num": 51,
+        "clue": "Loans"
+      },
+      {
+        "num": 52,
+        "clue": "Italian city on the Po River"
+      },
+      {
+        "num": 54,
+        "clue": "Tax pro, for short"
+      },
+      {
+        "num": 55,
+        "clue": "Not wild"
+      },
+      {
+        "num": 56,
+        "clue": "Dog's foot"
+      },
+      {
+        "num": 59,
+        "clue": "Coat hook"
+      },
+      {
+        "num": 60,
+        "clue": "\"Kill Bill\" singer"
+      }
+    ]
+  },
+  "theme": "Classic Christmas movies",
+  "publishedAt": "2026-12-20T20:06:31.539Z"
+}

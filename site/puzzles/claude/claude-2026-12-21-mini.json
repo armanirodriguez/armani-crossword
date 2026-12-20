@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-21-mini",
+  "date": "2026-12-21",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Short Feature",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:ftOyqi7GBcuCU+IskIC8w1tcWWevMsLw9Q==",
+  "checksum": "ae6afe99",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Italian city with a famous leaning tower"
+      },
+      {
+        "num": 5,
+        "clue": "Desert water spots"
+      },
+      {
+        "num": 6,
+        "clue": "Oscar-nominated 2019 Netflix film about a postman and a toymaker"
+      },
+      {
+        "num": 7,
+        "clue": "Smallest amount"
+      },
+      {
+        "num": 8,
+        "clue": "Curved lines"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "More washed-out in color"
+      },
+      {
+        "num": 2,
+        "clue": "Scientist Newton"
+      },
+      {
+        "num": 3,
+        "clue": "Dr. ___ (\"The Cat in the Hat\" author)"
+      },
+      {
+        "num": 4,
+        "clue": "Helper: Abbr."
+      },
+      {
+        "num": 5,
+        "clue": "Tulsa's state: Abbr."
+      }
+    ]
+  },
+  "theme": "Classic Christmas movies",
+  "publishedAt": "2026-12-20T20:06:31.267Z"
+}

@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-21-midi",
+  "date": "2026-12-21",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Double Feature",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    "...#.....",
+    "###...###",
+    ".....#...",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:FMz3VxfyvmaZIxAGfjHuMMNDSu7UGCBkMOO924QRxz2rlQ0oEZMAa+sDhajBVl5PJ0AsJDP3j8dmn+MByGlOOLiDVY853LU0eKgoZqweA/AD",
+  "checksum": "3497b108",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Store"
+      },
+      {
+        "num": 5,
+        "clue": "Matter for a detective"
+      },
+      {
+        "num": 9,
+        "clue": "Glow around a saint"
+      },
+      {
+        "num": 10,
+        "clue": "___ mater (one's old school)"
+      },
+      {
+        "num": 11,
+        "clue": "2007 comedy starring Vince Vaughn as Santa's big brother"
+      },
+      {
+        "num": 13,
+        "clue": "Alien visitors, for short"
+      },
+      {
+        "num": 14,
+        "clue": "Door pivot"
+      },
+      {
+        "num": 15,
+        "clue": "Game official, for short"
+      },
+      {
+        "num": 16,
+        "clue": "Magazine edition"
+      },
+      {
+        "num": 19,
+        "clue": "Carpenter's cutting tool"
+      },
+      {
+        "num": 22,
+        "clue": "2018 animated film about a green grump who steals Christmas"
+      },
+      {
+        "num": 24,
+        "clue": "Swedish car brand of old"
+      },
+      {
+        "num": 25,
+        "clue": "Silent performer"
+      },
+      {
+        "num": 26,
+        "clue": "Off course"
+      },
+      {
+        "num": 27,
+        "clue": "Unlock"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Out of danger"
+      },
+      {
+        "num": 2,
+        "clue": "Injured"
+      },
+      {
+        "num": 3,
+        "clue": "Mine yields"
+      },
+      {
+        "num": 4,
+        "clue": "Writing tablet"
+      },
+      {
+        "num": 5,
+        "clue": "Golden State, abbr."
+      },
+      {
+        "num": 6,
+        "clue": "Actor Alda of \"M*A*S*H\""
+      },
+      {
+        "num": 7,
+        "clue": "Self-satisfied"
+      },
+      {
+        "num": 8,
+        "clue": "Comfort"
+      },
+      {
+        "num": 12,
+        "clue": "Root for the team"
+      },
+      {
+        "num": 15,
+        "clue": "Sport with scrums"
+      },
+      {
+        "num": 16,
+        "clue": "\"___ small world\""
+      },
+      {
+        "num": 17,
+        "clue": "\"Pygmalion\" playwright"
+      },
+      {
+        "num": 18,
+        "clue": "Brown quickly in a hot pan"
+      },
+      {
+        "num": 19,
+        "clue": "Cut with scissors"
+      },
+      {
+        "num": 20,
+        "clue": "Peak"
+      },
+      {
+        "num": 21,
+        "clue": "\"Say ___\" (pouring request)"
+      },
+      {
+        "num": 23,
+        "clue": "\"In my opinion,\" in texts"
+      }
+    ]
+  },
+  "theme": "Classic Christmas movies",
+  "publishedAt": "2026-12-20T20:06:31.402Z"
+}
