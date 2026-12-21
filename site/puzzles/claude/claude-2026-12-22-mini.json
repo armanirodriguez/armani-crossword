@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-22-mini",
+  "date": "2026-12-22",
+  "kind": "mini",
+  "series": "claude",
+  "title": "First Fruits",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:XMVHYJf34VOOGhDdt9nnPkGxz0uOvJ3S6w==",
+  "checksum": "01b0f0f5",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Bottom temperatures in a forecast"
+      },
+      {
+        "num": 5,
+        "clue": "Sore feelings after a workout"
+      },
+      {
+        "num": 7,
+        "clue": "Gem found inside an oyster"
+      },
+      {
+        "num": 8,
+        "clue": "Soothing ointment"
+      },
+      {
+        "num": 9,
+        "clue": "Require"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Trips around a track"
+      },
+      {
+        "num": 2,
+        "clue": "Atlantic or Pacific"
+      },
+      {
+        "num": 3,
+        "clue": "Huge sea mammal"
+      },
+      {
+        "num": 4,
+        "clue": "Start a point in tennis"
+      },
+      {
+        "num": 6,
+        "clue": "Snow day ride"
+      }
+    ]
+  },
+  "theme": "Words and phrases that begin with a fruit",
+  "publishedAt": "2026-12-21T20:13:16.360Z"
+}

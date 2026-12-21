@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-22-midi",
+  "date": "2026-12-22",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Pick of the Bunch",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    "...#.....",
+    "###...###",
+    ".....#...",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:Hu6vB8eFz/4AVtotiExvc2tIikz3tJCMqm0W/OFEFgInOMUTzneJwMnQmIChwKos6osiEn4U0g2IAhMs2AyK9SsK/csJZipzgqxZT2FXxgw6",
+  "checksum": "9893c858",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Chewy pearls in bubble tea"
+      },
+      {
+        "num": 5,
+        "clue": "Dutch cheese in red wax"
+      },
+      {
+        "num": 9,
+        "clue": "Pancake chain, familiarly"
+      },
+      {
+        "num": 10,
+        "clue": "Workbench clamp"
+      },
+      {
+        "num": 11,
+        "clue": "Center of attention"
+      },
+      {
+        "num": 13,
+        "clue": "High, soft tennis shot"
+      },
+      {
+        "num": 14,
+        "clue": "Desert springs"
+      },
+      {
+        "num": 15,
+        "clue": "Harry Potter's best friend"
+      },
+      {
+        "num": 16,
+        "clue": "Borders"
+      },
+      {
+        "num": 19,
+        "clue": "Gratuity"
+      },
+      {
+        "num": 22,
+        "clue": "Gossip channel"
+      },
+      {
+        "num": 24,
+        "clue": "Nerve"
+      },
+      {
+        "num": 25,
+        "clue": "___ of Green Gables"
+      },
+      {
+        "num": 26,
+        "clue": "Move side to side"
+      },
+      {
+        "num": 27,
+        "clue": "Chore"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Duck's beak"
+      },
+      {
+        "num": 2,
+        "clue": "Buckeye State"
+      },
+      {
+        "num": 3,
+        "clue": "Box-office flop"
+      },
+      {
+        "num": 4,
+        "clue": "Mimic"
+      },
+      {
+        "num": 5,
+        "clue": "Bottled water brand from France"
+      },
+      {
+        "num": 6,
+        "clue": "Living quarters, informally"
+      },
+      {
+        "num": 7,
+        "clue": "Arthur who won Wimbledon in 1975"
+      },
+      {
+        "num": 8,
+        "clue": "Queens ballclub"
+      },
+      {
+        "num": 12,
+        "clue": "Not tight"
+      },
+      {
+        "num": 15,
+        "clue": "Answer"
+      },
+      {
+        "num": 16,
+        "clue": "Omelet ingredients"
+      },
+      {
+        "num": 17,
+        "clue": "Sketch"
+      },
+      {
+        "num": 18,
+        "clue": "Fancy party"
+      },
+      {
+        "num": 19,
+        "clue": "Fey of \"30 Rock\""
+      },
+      {
+        "num": 20,
+        "clue": "Roadside lodgings"
+      },
+      {
+        "num": 21,
+        "clue": "Sneaky look"
+      },
+      {
+        "num": 23,
+        "clue": "Big tub"
+      }
+    ]
+  },
+  "theme": "Words and phrases that begin with a fruit",
+  "publishedAt": "2026-12-21T20:13:16.494Z"
+}

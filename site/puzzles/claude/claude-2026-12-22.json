@@ -1,0 +1,368 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-22",
+  "date": "2026-12-22",
+  "series": "claude",
+  "title": "Fruit Starters",
+  "author": "Claude",
+  "note": "Look at how the three longest answers begin.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "...#...#...#...",
+    "...#...#...#...",
+    "...#.......#...",
+    "##............#",
+    ".....#...#.....",
+    "......###......",
+    "....#......#...",
+    "###.........###",
+    "...#......#....",
+    "......###......",
+    ".....#...#.....",
+    "#............##",
+    "...#.......#...",
+    "...#...#...#...",
+    "...#...#...#..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:9YSg8JTyHUuWlzaeeCYZnMLt6rk3ObiNaszzLoZ4/GooRHIgLo2tYpkgDfEPNMoFljB3UmBX+rN1k+2EO8UmiXC8sFWr/Ad8GoQu+KCJYwcb4fvnMu03GEpGr0B+IKvdbkvkxAYP0qO2ur3Pr0lJjDXnnCFYDwjtpZ4xJ6uidW1HUuRes0DUMnoD3LXYl6mWafOWc9I0HqD0GN4VUeqcdJ/pKZT1jV73gj6FZtKepE0dUfvaSCTDh47Vtm9o8sQsK4LMatgqxCoYcJXjrDfkTLtKCQquOT9CJ8Q3Z/5GXd+x",
+  "checksum": "35ff1ad6",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Angsty rock genre"
+      },
+      {
+        "num": 4,
+        "clue": "Refusals"
+      },
+      {
+        "num": 7,
+        "clue": "Santa's workshop helper"
+      },
+      {
+        "num": 10,
+        "clue": "Tax-collecting org."
+      },
+      {
+        "num": 13,
+        "clue": "Junior, often"
+      },
+      {
+        "num": 14,
+        "clue": "Clean-air org."
+      },
+      {
+        "num": 15,
+        "clue": "First state to ratify the Constitution: Abbr."
+      },
+      {
+        "num": 16,
+        "clue": "\"Whatever\" with a shrug"
+      },
+      {
+        "num": 17,
+        "clue": "Soda, in the Midwest"
+      },
+      {
+        "num": 18,
+        "clue": "Hitchcock thriller starring Jimmy Stewart"
+      },
+      {
+        "num": 20,
+        "clue": "Like sidewalks after a freeze"
+      },
+      {
+        "num": 21,
+        "clue": "Southern California area home to Disneyland"
+      },
+      {
+        "num": 24,
+        "clue": "Group of three"
+      },
+      {
+        "num": 26,
+        "clue": "Have dinner"
+      },
+      {
+        "num": 27,
+        "clue": "Respond"
+      },
+      {
+        "num": 29,
+        "clue": "Hawaii's ___ Pipeline, famed surf spot"
+      },
+      {
+        "num": 31,
+        "clue": "Small"
+      },
+      {
+        "num": 32,
+        "clue": "Poker pot starter"
+      },
+      {
+        "num": 33,
+        "clue": "Hateful"
+      },
+      {
+        "num": 37,
+        "clue": "Slippery swimmer"
+      },
+      {
+        "num": 38,
+        "clue": "Evening out for a couple"
+      },
+      {
+        "num": 41,
+        "clue": "Smartphone download"
+      },
+      {
+        "num": 44,
+        "clue": "Wick holder"
+      },
+      {
+        "num": 45,
+        "clue": "Ages and ages"
+      },
+      {
+        "num": 49,
+        "clue": "Words to a song"
+      },
+      {
+        "num": 51,
+        "clue": "Hi-fi system"
+      },
+      {
+        "num": 53,
+        "clue": "TV teaser, for short"
+      },
+      {
+        "num": 54,
+        "clue": "Fuel for a car"
+      },
+      {
+        "num": 57,
+        "clue": "Back-of-the-book list"
+      },
+      {
+        "num": 58,
+        "clue": "Someone you cherish above all"
+      },
+      {
+        "num": 61,
+        "clue": "Guitarist's speaker, for short"
+      },
+      {
+        "num": 62,
+        "clue": "Non-pro"
+      },
+      {
+        "num": 63,
+        "clue": "Fishing pole"
+      },
+      {
+        "num": 66,
+        "clue": "Fib"
+      },
+      {
+        "num": 67,
+        "clue": "Carried out"
+      },
+      {
+        "num": 68,
+        "clue": "Pub pint"
+      },
+      {
+        "num": 69,
+        "clue": "Period of history"
+      },
+      {
+        "num": 70,
+        "clue": "Toss in"
+      },
+      {
+        "num": 71,
+        "clue": "Space visitors, for short"
+      },
+      {
+        "num": 72,
+        "clue": "Stop sign color"
+      },
+      {
+        "num": 73,
+        "clue": "Not wet"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Sixth sense, briefly"
+      },
+      {
+        "num": 2,
+        "clue": "Barnyard sound"
+      },
+      {
+        "num": 3,
+        "clue": "Exactly right, in slang"
+      },
+      {
+        "num": 4,
+        "clue": "Where Reno and Las Vegas are"
+      },
+      {
+        "num": 5,
+        "clue": "Not closed"
+      },
+      {
+        "num": 6,
+        "clue": "Drill instructor, informally"
+      },
+      {
+        "num": 7,
+        "clue": "Official decree"
+      },
+      {
+        "num": 8,
+        "clue": "Snap-together toy brick"
+      },
+      {
+        "num": 9,
+        "clue": "Thrive"
+      },
+      {
+        "num": 10,
+        "clue": "Copy"
+      },
+      {
+        "num": 11,
+        "clue": "Put in the blue bin, say"
+      },
+      {
+        "num": 12,
+        "clue": "Bashful"
+      },
+      {
+        "num": 19,
+        "clue": "Earl Grey, for one"
+      },
+      {
+        "num": 22,
+        "clue": "Torn down"
+      },
+      {
+        "num": 23,
+        "clue": "Tennis court divider"
+      },
+      {
+        "num": 24,
+        "clue": "Schedule abbr. for a time not yet set"
+      },
+      {
+        "num": 25,
+        "clue": "Jogged"
+      },
+      {
+        "num": 28,
+        "clue": "Business card abbr."
+      },
+      {
+        "num": 30,
+        "clue": "Tiny bits"
+      },
+      {
+        "num": 31,
+        "clue": "Winter Olympic sleds"
+      },
+      {
+        "num": 34,
+        "clue": "Lion's lair"
+      },
+      {
+        "num": 35,
+        "clue": "Independent: Abbr."
+      },
+      {
+        "num": 36,
+        "clue": "Painter's medium"
+      },
+      {
+        "num": 39,
+        "clue": "Award or honor"
+      },
+      {
+        "num": 40,
+        "clue": "Itsy-bitsy"
+      },
+      {
+        "num": 41,
+        "clue": "Swiss peak"
+      },
+      {
+        "num": 42,
+        "clue": "Giza structure"
+      },
+      {
+        "num": 43,
+        "clue": "Supported, with \"up\""
+      },
+      {
+        "num": 46,
+        "clue": "Requested at a restaurant"
+      },
+      {
+        "num": 47,
+        "clue": "Born with the name"
+      },
+      {
+        "num": 48,
+        "clue": "Boston baseball team"
+      },
+      {
+        "num": 50,
+        "clue": "Mischievous sprite"
+      },
+      {
+        "num": 52,
+        "clue": "Like a wedding cake"
+      },
+      {
+        "num": 54,
+        "clue": "Prods"
+      },
+      {
+        "num": 55,
+        "clue": "Toward the stern"
+      },
+      {
+        "num": 56,
+        "clue": "Smudge"
+      },
+      {
+        "num": 59,
+        "clue": "Give off"
+      },
+      {
+        "num": 60,
+        "clue": "Christmastime"
+      },
+      {
+        "num": 61,
+        "clue": "Pie ___ mode"
+      },
+      {
+        "num": 64,
+        "clue": "Bobby of hockey fame"
+      },
+      {
+        "num": 65,
+        "clue": "24 hours"
+      }
+    ]
+  },
+  "theme": "Words and phrases that begin with a fruit",
+  "publishedAt": "2026-12-21T20:13:16.619Z"
+}
