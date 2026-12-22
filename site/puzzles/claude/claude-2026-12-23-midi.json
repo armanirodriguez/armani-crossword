@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-23-midi",
+  "date": "2026-12-23",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Snow Day",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    ".....#...",
+    "###...###",
+    "...#.....",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:KOOpdcw58no+mfImXRm2Ty1iPQPQli1YcSjx51EKvrPQo/QY5EKGXsaDqPBPPnNKMxkjWSSfz1LmJUTP+1/XInEVwJ2p2HAPfCOAY0Q7Mghp",
+  "checksum": "0e484a5c",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Wile E. Coyote's go-to supplier"
+      },
+      {
+        "num": 5,
+        "clue": "Canyon comeback?"
+      },
+      {
+        "num": 9,
+        "clue": "Bring to 212 degrees"
+      },
+      {
+        "num": 10,
+        "clue": "Toot one's own horn"
+      },
+      {
+        "num": 11,
+        "clue": "Unexpected twist, or a pitch that breaks"
+      },
+      {
+        "num": 13,
+        "clue": "Velocity"
+      },
+      {
+        "num": 14,
+        "clue": "Spelling contest"
+      },
+      {
+        "num": 15,
+        "clue": "Command for Fido"
+      },
+      {
+        "num": 17,
+        "clue": "Doctoral degree, briefly"
+      },
+      {
+        "num": 20,
+        "clue": "Rich candy, or \"Oh, darn!\""
+      },
+      {
+        "num": 24,
+        "clue": "One who gets the worm, per the saying"
+      },
+      {
+        "num": 26,
+        "clue": "Snatch"
+      },
+      {
+        "num": 27,
+        "clue": "Berry in a smoothie bowl"
+      },
+      {
+        "num": 28,
+        "clue": "Stitches"
+      },
+      {
+        "num": 29,
+        "clue": "Mailed"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Basics"
+      },
+      {
+        "num": 2,
+        "clue": "Masterstroke"
+      },
+      {
+        "num": 3,
+        "clue": "Muddy bog"
+      },
+      {
+        "num": 4,
+        "clue": "Workshop crew at the North Pole"
+      },
+      {
+        "num": 5,
+        "clue": "Recede"
+      },
+      {
+        "num": 6,
+        "clue": "Grouch"
+      },
+      {
+        "num": 7,
+        "clue": "Hearty"
+      },
+      {
+        "num": 8,
+        "clue": "Stare at"
+      },
+      {
+        "num": 12,
+        "clue": "Enlighten"
+      },
+      {
+        "num": 16,
+        "clue": "Big brass instruments"
+      },
+      {
+        "num": 17,
+        "clue": "Golf tees, e.g."
+      },
+      {
+        "num": 18,
+        "clue": "Tortoise's rival"
+      },
+      {
+        "num": 19,
+        "clue": "Sketch"
+      },
+      {
+        "num": 21,
+        "clue": "Cut into cubes"
+      },
+      {
+        "num": 22,
+        "clue": "Nana, to a Brit"
+      },
+      {
+        "num": 23,
+        "clue": "Revise"
+      },
+      {
+        "num": 25,
+        "clue": "Weight units: Abbr."
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a word that can follow SNOW",
+  "publishedAt": "2026-12-22T20:10:42.066Z"
+}

@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-23-mini",
+  "date": "2026-12-23",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Fresh Powder",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:1+ijTAoWO6d3B5pZcX3PKQpzb3QR0aLghg==",
+  "checksum": "514a5aa8",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Paper holder"
+      },
+      {
+        "num": 5,
+        "clue": "Greek island"
+      },
+      {
+        "num": 6,
+        "clue": "Muscle-bound '80s cartoon hero whose last three letters can follow SNOW"
+      },
+      {
+        "num": 7,
+        "clue": "Pop stars fans adore"
+      },
+      {
+        "num": 8,
+        "clue": "Small horse"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Guiding belief"
+      },
+      {
+        "num": 2,
+        "clue": "Sour citrus fruit"
+      },
+      {
+        "num": 3,
+        "clue": "Rome's country"
+      },
+      {
+        "num": 4,
+        "clue": "Ballpoints"
+      },
+      {
+        "num": 5,
+        "clue": "Potato ___"
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a word that can follow SNOW",
+  "publishedAt": "2026-12-22T20:10:41.942Z"
+}

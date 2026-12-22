@@ -1,0 +1,336 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-23",
+  "date": "2026-12-23",
+  "series": "claude",
+  "title": "Let It Snow",
+  "author": "Claude",
+  "note": "Hint: put the title's last word in front of the last word of each long answer.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....#....#....",
+    ".....#....#....",
+    ".....#....#....",
+    "...........#...",
+    "...#...##......",
+    "....#....#.....",
+    "###...#.......#",
+    "#.............#",
+    "#.......#...###",
+    ".....#....#....",
+    "......##...#...",
+    "...#...........",
+    "....#....#.....",
+    "....#....#.....",
+    "....#....#....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:v4cCkZ+wS890DDJDVEfwE9iq/P1r73ptBwZQkupQW7/Mf1GL07/pVanWm2jjqg6PjbMhdUB46mdrT/+3g1HTJeez/A25H0FcyFUjElvp3Ev7aJRZz+DtMJXs5QHBgyQJzN+6WJVdvYw+bpH0h+Avs2kVVtfg7lkccHAAvEVH3HNq1KSZmJAxp+/jsaVdZjdcLq6mIGKpu/iuFCMrnfojCDjjfoa+malnxqh+tv7Kh+xB86XdUFH+hVF2J2px2/v9rqgdckBuOgoVV7DipFaHWfpVW9Ab4UtedoLPViD8ecIN",
+  "checksum": "e272e1d9",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Sun-baked brick"
+      },
+      {
+        "num": 6,
+        "clue": "Spinning toys"
+      },
+      {
+        "num": 10,
+        "clue": "Openings in a fence"
+      },
+      {
+        "num": 14,
+        "clue": "Tasmanian ___ (Looney Tunes' Taz)"
+      },
+      {
+        "num": 15,
+        "clue": "Declare openly"
+      },
+      {
+        "num": 16,
+        "clue": "Sandler of \"Happy Gilmore\""
+      },
+      {
+        "num": 17,
+        "clue": "Revise, as a bill"
+      },
+      {
+        "num": 18,
+        "clue": "Simba's friend in \"The Lion King\""
+      },
+      {
+        "num": 19,
+        "clue": "Draped garment worn in India"
+      },
+      {
+        "num": 20,
+        "clue": "Hollywood award with a worldly-looking statuette"
+      },
+      {
+        "num": 23,
+        "clue": "Buddy"
+      },
+      {
+        "num": 24,
+        "clue": "Summer, in Paris"
+      },
+      {
+        "num": 25,
+        "clue": "Key near Backspace: Abbr."
+      },
+      {
+        "num": 26,
+        "clue": "Not obvious"
+      },
+      {
+        "num": 28,
+        "clue": "Tennis match units"
+      },
+      {
+        "num": 30,
+        "clue": "No. 2 in the White House, informally"
+      },
+      {
+        "num": 33,
+        "clue": "Craftspeople's association"
+      },
+      {
+        "num": 34,
+        "clue": "Org. that monitors emissions"
+      },
+      {
+        "num": 36,
+        "clue": "Book ahead, as a table"
+      },
+      {
+        "num": 38,
+        "clue": "Heavenly protector watching over you"
+      },
+      {
+        "num": 41,
+        "clue": "Unstressed counts before the strong ones, in music"
+      },
+      {
+        "num": 42,
+        "clue": "Cover charge, e.g."
+      },
+      {
+        "num": 43,
+        "clue": "Can't stand"
+      },
+      {
+        "num": 44,
+        "clue": "Sonic the Hedgehog's company"
+      },
+      {
+        "num": 46,
+        "clue": "Bighorn males"
+      },
+      {
+        "num": 50,
+        "clue": "Wore away, as a cliff"
+      },
+      {
+        "num": 52,
+        "clue": "April 15 org."
+      },
+      {
+        "num": 54,
+        "clue": "Faucet"
+      },
+      {
+        "num": 55,
+        "clue": "Pop"
+      },
+      {
+        "num": 56,
+        "clue": "Orange marker at a road-work site"
+      },
+      {
+        "num": 60,
+        "clue": "Pest that's a real buzzkill?"
+      },
+      {
+        "num": 62,
+        "clue": "\"___ just me?\""
+      },
+      {
+        "num": 63,
+        "clue": "Home on the ___"
+      },
+      {
+        "num": 64,
+        "clue": "Singer James of \"At Last\""
+      },
+      {
+        "num": 65,
+        "clue": "Queue"
+      },
+      {
+        "num": 66,
+        "clue": "Curved, like a rainbow"
+      },
+      {
+        "num": 67,
+        "clue": "Colored, as hair"
+      },
+      {
+        "num": 68,
+        "clue": "Touch down"
+      },
+      {
+        "num": 69,
+        "clue": "Equals"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Old sayings"
+      },
+      {
+        "num": 2,
+        "clue": "Reduce in rank"
+      },
+      {
+        "num": 3,
+        "clue": "Denver diner order"
+      },
+      {
+        "num": 4,
+        "clue": "007, for one"
+      },
+      {
+        "num": 5,
+        "clue": "Wrapped up"
+      },
+      {
+        "num": 6,
+        "clue": "Knot"
+      },
+      {
+        "num": 7,
+        "clue": "Racetrack shape"
+      },
+      {
+        "num": 8,
+        "clue": "Marco ___ (pool game)"
+      },
+      {
+        "num": 9,
+        "clue": "Cotton-tipped sticks"
+      },
+      {
+        "num": 10,
+        "clue": "Fill-up purchase"
+      },
+      {
+        "num": 11,
+        "clue": "Able to adjust"
+      },
+      {
+        "num": 12,
+        "clue": "Side by side and never meeting"
+      },
+      {
+        "num": 13,
+        "clue": "Said \"cheese\"?"
+      },
+      {
+        "num": 21,
+        "clue": "The Silver State"
+      },
+      {
+        "num": 22,
+        "clue": "Oregon city where the Ducks play"
+      },
+      {
+        "num": 27,
+        "clue": "Patty in a bun"
+      },
+      {
+        "num": 29,
+        "clue": "Ocean floor"
+      },
+      {
+        "num": 31,
+        "clue": "Delete"
+      },
+      {
+        "num": 32,
+        "clue": "Ballpoint, e.g."
+      },
+      {
+        "num": 35,
+        "clue": "Car radio button setting"
+      },
+      {
+        "num": 37,
+        "clue": "Apple's web browser"
+      },
+      {
+        "num": 38,
+        "clue": "Formal assurance of payment"
+      },
+      {
+        "num": 39,
+        "clue": "Current"
+      },
+      {
+        "num": 40,
+        "clue": "\"___ a Wonderful Life\""
+      },
+      {
+        "num": 43,
+        "clue": "Avoided committing, as a bet"
+      },
+      {
+        "num": 45,
+        "clue": "Talented"
+      },
+      {
+        "num": 47,
+        "clue": "Immediately"
+      },
+      {
+        "num": 48,
+        "clue": "Nativity scene feature"
+      },
+      {
+        "num": 49,
+        "clue": "Gears on a bike"
+      },
+      {
+        "num": 51,
+        "clue": "Fire ___ (school practice)"
+      },
+      {
+        "num": 53,
+        "clue": "Leftover bit"
+      },
+      {
+        "num": 57,
+        "clue": "Largest continent"
+      },
+      {
+        "num": 58,
+        "clue": "Huckleberry of fiction"
+      },
+      {
+        "num": 59,
+        "clue": "Concern"
+      },
+      {
+        "num": 61,
+        "clue": "Smidge"
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a word that can follow SNOW",
+  "publishedAt": "2026-12-22T20:10:42.221Z"
+}
