@@ -1,0 +1,155 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-24-midi",
+  "date": "2026-12-24",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Under Wraps",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....##...",
+    ".....#...",
+    ".....#...",
+    ".........",
+    "###...###",
+    ".........",
+    "...#.....",
+    "...#.....",
+    "...##...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:930Z0yUJXs5MwTvaXXgEOYS9ahPn2d1xFhS79iRZLSkIbmXXTW7MmA+u6YtkpufzGljjCoWkkV0IE5RPl2ShFM4KHCOdds866PYcrzCDlTIr",
+  "checksum": "989ec7ff",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Forever, so to speak"
+      },
+      {
+        "num": 5,
+        "clue": "Christmas dinner centerpiece, perhaps"
+      },
+      {
+        "num": 8,
+        "clue": "\"Catch you ___!\""
+      },
+      {
+        "num": 10,
+        "clue": "Fuss"
+      },
+      {
+        "num": 11,
+        "clue": "Chop very finely"
+      },
+      {
+        "num": 12,
+        "clue": "Bar checks?"
+      },
+      {
+        "num": 13,
+        "clue": "Fruity chews once sold as Opal Fruits in the UK"
+      },
+      {
+        "num": 15,
+        "clue": "Geologic stretch"
+      },
+      {
+        "num": 16,
+        "clue": "Day-after-the-feast lunch, often"
+      },
+      {
+        "num": 22,
+        "clue": "Wrath"
+      },
+      {
+        "num": 23,
+        "clue": "Cone-shaped tent"
+      },
+      {
+        "num": 24,
+        "clue": "Go head-to-head"
+      },
+      {
+        "num": 25,
+        "clue": "Tuscan city famous for its Palio horse race"
+      },
+      {
+        "num": 26,
+        "clue": "Finale"
+      },
+      {
+        "num": 27,
+        "clue": "Allows"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Charitable gifts"
+      },
+      {
+        "num": 2,
+        "clue": "Trot or canter"
+      },
+      {
+        "num": 3,
+        "clue": "Sicilian volcano"
+      },
+      {
+        "num": 4,
+        "clue": "Hush-hush"
+      },
+      {
+        "num": 5,
+        "clue": "It may be curled or crimped"
+      },
+      {
+        "num": 6,
+        "clue": "Throws in"
+      },
+      {
+        "num": 7,
+        "clue": "The lion's share"
+      },
+      {
+        "num": 9,
+        "clue": "Revivals of old franchises"
+      },
+      {
+        "num": 14,
+        "clue": "Show for the first time"
+      },
+      {
+        "num": 16,
+        "clue": "Not taped"
+      },
+      {
+        "num": 17,
+        "clue": "Ireland, poetically"
+      },
+      {
+        "num": 18,
+        "clue": "What a social media user scrolls"
+      },
+      {
+        "num": 19,
+        "clue": "Fencing blade"
+      },
+      {
+        "num": 20,
+        "clue": "Musical set in New York's East Village"
+      },
+      {
+        "num": 21,
+        "clue": "The Seven ___"
+      }
+    ]
+  },
+  "theme": "Things that get wrapped",
+  "publishedAt": "2026-12-23T20:09:58.703Z"
+}

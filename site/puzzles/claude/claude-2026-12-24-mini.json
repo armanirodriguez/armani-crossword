@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-24-mini",
+  "date": "2026-12-24",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Wrapped Up",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:gAZiU6MmctROfD8VZsbj108T3HiiIjXRSA==",
+  "checksum": "16a0a9d3",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Hockey puck, essentially"
+      },
+      {
+        "num": 5,
+        "clue": "Spiky desert plant"
+      },
+      {
+        "num": 6,
+        "clue": "W.W. II sub"
+      },
+      {
+        "num": 7,
+        "clue": "Stocking stuffer, often"
+      },
+      {
+        "num": 8,
+        "clue": "Peck under the mistletoe"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Home of the Burj Khalifa"
+      },
+      {
+        "num": 2,
+        "clue": "Desktop symbols"
+      },
+      {
+        "num": 3,
+        "clue": "Oodles"
+      },
+      {
+        "num": 4,
+        "clue": "Perry who sang \"Firework\""
+      },
+      {
+        "num": 5,
+        "clue": "\"Gross!\""
+      }
+    ]
+  },
+  "theme": "Things that get wrapped",
+  "publishedAt": "2026-12-23T20:09:58.598Z"
+}

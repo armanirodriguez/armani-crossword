@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-24",
+  "date": "2026-12-24",
+  "series": "claude",
+  "title": "It's a Wrap!",
+  "author": "Claude",
+  "note": "Hint: the three longest answers usually come wrapped.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "...#.....#.....",
+    "...#.....#.....",
+    "...#...........",
+    "....#...#......",
+    ".......#....###",
+    "......#...##...",
+    "###......#.....",
+    "...............",
+    ".....#......###",
+    "...##...#......",
+    "###....#.......",
+    "......#...#....",
+    "...........#...",
+    ".....#.....#...",
+    ".....#.....#..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:vEOePtc11xc/X983Enym8pN0Hs9sgQeJlrQYa99oAqK8oQLRLJpoSRn0Ws5hQPyuazrG3XVbYU4fv8usU4dykwycl6Yt1cC+AsM3vICkAZsAsn9QfGCyhlLs3/Zz4zXybAc8ZuB5K/5EBobL2/NQye7aJgjNgFOoyhSZVO/XHKtPKFA3QWUStg8WPWVkhnAq+UXVw9HJB5ybQiuZ9/WiBcxC93GES1qxj7NqwJr9yFmASX57x13BfyWptfwS5yaUphGfSZG7Dc3Nn4dGlMICROtQC/GFzuqkptYNe5edaVqg",
+  "checksum": "d6e871bb",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Not yet set, on a schedule"
+      },
+      {
+        "num": 4,
+        "clue": "Reception spots?"
+      },
+      {
+        "num": 9,
+        "clue": "Pesto base"
+      },
+      {
+        "num": 14,
+        "clue": "\"You ___ here\""
+      },
+      {
+        "num": 15,
+        "clue": "___ acid (protein building block)"
+      },
+      {
+        "num": 16,
+        "clue": "Rust, to a chemist"
+      },
+      {
+        "num": 17,
+        "clue": "Black Friday's month: Abbr."
+      },
+      {
+        "num": 18,
+        "clue": "Dim sum orders rolled in thin dough"
+      },
+      {
+        "num": 20,
+        "clue": "Behaving, as Santa sees it"
+      },
+      {
+        "num": 22,
+        "clue": "Serve that's replayed"
+      },
+      {
+        "num": 23,
+        "clue": "Gets on the nerves of"
+      },
+      {
+        "num": 24,
+        "clue": "Stop sign's shape"
+      },
+      {
+        "num": 26,
+        "clue": "Stays put on the couch, say"
+      },
+      {
+        "num": 27,
+        "clue": "Fortified wine from Spain"
+      },
+      {
+        "num": 28,
+        "clue": "Langley org."
+      },
+      {
+        "num": 29,
+        "clue": "Like a dram"
+      },
+      {
+        "num": 32,
+        "clue": "Downright pitiful"
+      },
+      {
+        "num": 34,
+        "clue": "Flags down, as a taxi"
+      },
+      {
+        "num": 36,
+        "clue": "Paper for year one, silver for year 25"
+      },
+      {
+        "num": 40,
+        "clue": "River past the Louvre"
+      },
+      {
+        "num": 41,
+        "clue": "Agree, reluctantly"
+      },
+      {
+        "num": 42,
+        "clue": "Bunny's move"
+      },
+      {
+        "num": 43,
+        "clue": "Uncle, in Madrid"
+      },
+      {
+        "num": 44,
+        "clue": "Sort by urgency"
+      },
+      {
+        "num": 48,
+        "clue": "Shopping spree's take"
+      },
+      {
+        "num": 50,
+        "clue": "Ring stopper?"
+      },
+      {
+        "num": 51,
+        "clue": "Foil"
+      },
+      {
+        "num": 54,
+        "clue": "Something to raise, for higher standards"
+      },
+      {
+        "num": 55,
+        "clue": "Dorothy's little dog"
+      },
+      {
+        "num": 56,
+        "clue": "Tex-Mex item bundled in a tortilla"
+      },
+      {
+        "num": 59,
+        "clue": "Silent yes"
+      },
+      {
+        "num": 60,
+        "clue": "Like a beach towel at day's end"
+      },
+      {
+        "num": 61,
+        "clue": "Was on TV"
+      },
+      {
+        "num": 62,
+        "clue": "Pool stick"
+      },
+      {
+        "num": 63,
+        "clue": "Reporters, collectively"
+      },
+      {
+        "num": 64,
+        "clue": "Rock with crystals inside"
+      },
+      {
+        "num": 65,
+        "clue": "Saucer crew, for short"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Ballroom numbers"
+      },
+      {
+        "num": 2,
+        "clue": "Pin on a lapel"
+      },
+      {
+        "num": 3,
+        "clue": "Give over (to)"
+      },
+      {
+        "num": 4,
+        "clue": "German article"
+      },
+      {
+        "num": 5,
+        "clue": "One on the payroll"
+      },
+      {
+        "num": 6,
+        "clue": "Wail on the road"
+      },
+      {
+        "num": 7,
+        "clue": "Purl's partner"
+      },
+      {
+        "num": 8,
+        "clue": "Junior, often"
+      },
+      {
+        "num": 9,
+        "clue": "Carried"
+      },
+      {
+        "num": 10,
+        "clue": "Nerve fibers"
+      },
+      {
+        "num": 11,
+        "clue": "Grain tower"
+      },
+      {
+        "num": 12,
+        "clue": "Without purpose"
+      },
+      {
+        "num": 13,
+        "clue": "Opposite of more"
+      },
+      {
+        "num": 19,
+        "clue": "Mother Earth, in myth"
+      },
+      {
+        "num": 21,
+        "clue": "\"On the Origin of Species\" author"
+      },
+      {
+        "num": 25,
+        "clue": "Stand of orange trees, say"
+      },
+      {
+        "num": 26,
+        "clue": "Pale purple"
+      },
+      {
+        "num": 28,
+        "clue": "Peruvian gateway to Machu Picchu"
+      },
+      {
+        "num": 29,
+        "clue": "Nintendo console with a motion remote"
+      },
+      {
+        "num": 30,
+        "clue": "Toy maker in a pointy hat"
+      },
+      {
+        "num": 31,
+        "clue": "Founded: Abbr."
+      },
+      {
+        "num": 33,
+        "clue": "Delicate"
+      },
+      {
+        "num": 34,
+        "clue": "Many-headed monster"
+      },
+      {
+        "num": 35,
+        "clue": "Biased against seniors"
+      },
+      {
+        "num": 36,
+        "clue": "Fireplace residue"
+      },
+      {
+        "num": 37,
+        "clue": "\"The Matrix\" hero"
+      },
+      {
+        "num": 38,
+        "clue": "Chill in the air"
+      },
+      {
+        "num": 39,
+        "clue": "Shot back"
+      },
+      {
+        "num": 43,
+        "clue": "Ballerina's skirt"
+      },
+      {
+        "num": 45,
+        "clue": "Right this second"
+      },
+      {
+        "num": 46,
+        "clue": "Jordan Peele's first horror hit"
+      },
+      {
+        "num": 47,
+        "clue": "Wears away"
+      },
+      {
+        "num": 48,
+        "clue": "Deck workers?"
+      },
+      {
+        "num": 49,
+        "clue": "Fast-food chain with a cowboy hat logo"
+      },
+      {
+        "num": 50,
+        "clue": "City on the Nile"
+      },
+      {
+        "num": 51,
+        "clue": "Recipe amt."
+      },
+      {
+        "num": 52,
+        "clue": "Catch"
+      },
+      {
+        "num": 53,
+        "clue": "Shrink, as the moon"
+      },
+      {
+        "num": 54,
+        "clue": "Soft French cheese"
+      },
+      {
+        "num": 57,
+        "clue": "Dust cloth"
+      },
+      {
+        "num": 58,
+        "clue": "Poem of praise"
+      }
+    ]
+  },
+  "theme": "Things that get wrapped",
+  "publishedAt": "2026-12-23T20:09:58.808Z"
+}
