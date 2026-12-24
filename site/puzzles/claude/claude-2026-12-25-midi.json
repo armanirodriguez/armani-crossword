@@ -1,0 +1,155 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-25-midi",
+  "date": "2026-12-25",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Love All",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "...##....",
+    "...#.....",
+    "...#.....",
+    ".........",
+    "###...###",
+    ".........",
+    ".....#...",
+    ".....#...",
+    "....##..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:R2vCgELg2zwXlmxigtYjnMjqD4dHjtjL0P+mVgm0ETDWu9jzRx03axJmInIYYqbeIiW/NOGtcnBCcfi72pykqe/aG5MNV9fmuGItO+cqOpSl",
+  "checksum": "d4bc79a2",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Big Blue"
+      },
+      {
+        "num": 4,
+        "clue": "Pancake maneuver"
+      },
+      {
+        "num": 8,
+        "clue": "Miss Piggy's \"Who, me?\""
+      },
+      {
+        "num": 9,
+        "clue": "Kahlo with a famous unibrow"
+      },
+      {
+        "num": 10,
+        "clue": "Peas' place"
+      },
+      {
+        "num": 11,
+        "clue": "Had in one's sights"
+      },
+      {
+        "num": 12,
+        "clue": "Ride that goes nowhere at the gym"
+      },
+      {
+        "num": 14,
+        "clue": "Slippery swimmer"
+      },
+      {
+        "num": 15,
+        "clue": "Trapeze artist's backup"
+      },
+      {
+        "num": 21,
+        "clue": "Give the slip"
+      },
+      {
+        "num": 22,
+        "clue": "Fifth, e.g., in NYC: Abbr."
+      },
+      {
+        "num": 23,
+        "clue": "Edged (out)"
+      },
+      {
+        "num": 24,
+        "clue": "\"Chandelier\" singer"
+      },
+      {
+        "num": 25,
+        "clue": "Pit, perhaps"
+      },
+      {
+        "num": 26,
+        "clue": "Love ___ (0-0, on the scoreboard)"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Little devils"
+      },
+      {
+        "num": 2,
+        "clue": "Betty of cartoons"
+      },
+      {
+        "num": 3,
+        "clue": "Skirt length, or this puzzle's size"
+      },
+      {
+        "num": 4,
+        "clue": "Like some lace cuffs"
+      },
+      {
+        "num": 5,
+        "clue": "Peru's capital"
+      },
+      {
+        "num": 6,
+        "clue": "Caesar's unlucky day"
+      },
+      {
+        "num": 7,
+        "clue": "Cushions"
+      },
+      {
+        "num": 9,
+        "clue": "Cut like a gem"
+      },
+      {
+        "num": 13,
+        "clue": "Required"
+      },
+      {
+        "num": 15,
+        "clue": "Capitol Hill figs."
+      },
+      {
+        "num": 16,
+        "clue": "Sunburn soother"
+      },
+      {
+        "num": 17,
+        "clue": "It may be blown"
+      },
+      {
+        "num": 18,
+        "clue": "Artemis program org."
+      },
+      {
+        "num": 19,
+        "clue": "Dr. ___ (Mike Myers role)"
+      },
+      {
+        "num": 20,
+        "clue": "Duck that lends its name to a color"
+      }
+    ]
+  },
+  "theme": "Tennis terms used in other senses",
+  "publishedAt": "2026-12-24T20:09:17.062Z"
+}

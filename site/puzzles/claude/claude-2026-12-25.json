@@ -1,0 +1,360 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-25",
+  "date": "2026-12-25",
+  "series": "claude",
+  "title": "New Balls, Please",
+  "author": "Claude",
+  "note": "Merry Christmas! Each theme answer borrows a word from the tennis court.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "......#...#....",
+    "......#...#....",
+    "......#........",
+    "###.....#......",
+    "...#.......#...",
+    ".....#...#...##",
+    "......#...#....",
+    "....#.....#....",
+    "....#...#......",
+    "##...#...#.....",
+    "...#.......#...",
+    "......#.....###",
+    "........#......",
+    "....#...#......",
+    "....#...#......"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:6d7l10sxvP1cow4vdq9ndO59+lPi2hBl443jqItFgC7iK9eGey5q0p4slGXgA/nkow01i7kCQewuA2DQAV/poZ6CXsvBNeczWtWk0mij1lGpvlBya7lljNnLfIq+QoVxLVFar3k+O7318NAQ0LTBrUfgqDtBDRcxHaEWKjbXrmXNFbNpbboMkHVYZCN7mrDogrsJ7teIcM/BZOGG0QyaQmQKyxzWihpTriHEW5Vu1GCQujuqfM6JKe0GNeLmguhXlYlWkT3sTxeGTs++FdYCLnr4DP5tExU2Rs5Z/DPDQr9N",
+  "checksum": "8029c072",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Romeo follower, in radio talk"
+      },
+      {
+        "num": 7,
+        "clue": "Rook's remark"
+      },
+      {
+        "num": 10,
+        "clue": "Fountain choice"
+      },
+      {
+        "num": 14,
+        "clue": "___-than-thou"
+      },
+      {
+        "num": 15,
+        "clue": "Roswell sighting, for short"
+      },
+      {
+        "num": 16,
+        "clue": "Like a villain's laugh"
+      },
+      {
+        "num": 17,
+        "clue": "Scrooge's dismissive word"
+      },
+      {
+        "num": 18,
+        "clue": "Grating, as a voice"
+      },
+      {
+        "num": 20,
+        "clue": "Rooter on a pig"
+      },
+      {
+        "num": 22,
+        "clue": "Two-channel setup"
+      },
+      {
+        "num": 23,
+        "clue": "Colonel's chain, initially"
+      },
+      {
+        "num": 26,
+        "clue": "Arch supports, often"
+      },
+      {
+        "num": 28,
+        "clue": "Business day units: Abbr."
+      },
+      {
+        "num": 29,
+        "clue": "Up in the rigging"
+      },
+      {
+        "num": 31,
+        "clue": "Genre for teens in black eyeliner"
+      },
+      {
+        "num": 32,
+        "clue": "It's \"just a number,\" they say"
+      },
+      {
+        "num": 34,
+        "clue": "Came down in buckets"
+      },
+      {
+        "num": 36,
+        "clue": "Jurassic or Victorian, e.g."
+      },
+      {
+        "num": 38,
+        "clue": "Swimmer's assignment"
+      },
+      {
+        "num": 41,
+        "clue": "Like 24-karat gold"
+      },
+      {
+        "num": 42,
+        "clue": "\"Rigoletto\" composer"
+      },
+      {
+        "num": 44,
+        "clue": "Thor's father, in myth"
+      },
+      {
+        "num": 45,
+        "clue": "A bit pretentious, gallery-wise"
+      },
+      {
+        "num": 46,
+        "clue": "\"___ Boot\" (1981 sub film)"
+      },
+      {
+        "num": 47,
+        "clue": "Applied lightly, as concealer"
+      },
+      {
+        "num": 49,
+        "clue": "Resolution time: Abbr."
+      },
+      {
+        "num": 51,
+        "clue": "\"Hang on a ___!\""
+      },
+      {
+        "num": 53,
+        "clue": "Prep a plane on a frosty runway"
+      },
+      {
+        "num": 54,
+        "clue": "Flock mom"
+      },
+      {
+        "num": 56,
+        "clue": "Runner that never takes flight"
+      },
+      {
+        "num": 59,
+        "clue": "Flanders of Springfield"
+      },
+      {
+        "num": 60,
+        "clue": "Collie who famously fetched help"
+      },
+      {
+        "num": 62,
+        "clue": "One parking your car"
+      },
+      {
+        "num": 64,
+        "clue": "Bookish elite"
+      },
+      {
+        "num": 66,
+        "clue": "Lincoln at Gettysburg, e.g."
+      },
+      {
+        "num": 70,
+        "clue": "Like a coin flip's odds"
+      },
+      {
+        "num": 71,
+        "clue": "Laptop with a bitten logo"
+      },
+      {
+        "num": 72,
+        "clue": "Setting for Shakespeare's doomed lovers"
+      },
+      {
+        "num": 73,
+        "clue": "Self-described one may own many dice"
+      },
+      {
+        "num": 74,
+        "clue": "File a claim against"
+      },
+      {
+        "num": 75,
+        "clue": "Regard highly"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Librarian's plea"
+      },
+      {
+        "num": 2,
+        "clue": "Marker that's not for drawing"
+      },
+      {
+        "num": 3,
+        "clue": "Street in a horror franchise"
+      },
+      {
+        "num": 4,
+        "clue": "Teases good-naturedly"
+      },
+      {
+        "num": 5,
+        "clue": "Get the band back together"
+      },
+      {
+        "num": 6,
+        "clue": "Element in some light bulbs"
+      },
+      {
+        "num": 7,
+        "clue": "Department that might put you on hold"
+      },
+      {
+        "num": 8,
+        "clue": "Toward the stern"
+      },
+      {
+        "num": 9,
+        "clue": "\"For better or ___\""
+      },
+      {
+        "num": 10,
+        "clue": "Hand over, as territory"
+      },
+      {
+        "num": 11,
+        "clue": "Carry-on's spot above the aisle"
+      },
+      {
+        "num": 12,
+        "clue": "Ship for a crossing"
+      },
+      {
+        "num": 13,
+        "clue": "Choir section"
+      },
+      {
+        "num": 19,
+        "clue": "\"___ Wonderful Life\""
+      },
+      {
+        "num": 21,
+        "clue": "Purpose"
+      },
+      {
+        "num": 23,
+        "clue": "Phi Beta ___"
+      },
+      {
+        "num": 24,
+        "clue": "Dredging need"
+      },
+      {
+        "num": 25,
+        "clue": "Medieval funny man in motley"
+      },
+      {
+        "num": 27,
+        "clue": "Earl or duke"
+      },
+      {
+        "num": 30,
+        "clue": "Norse goddess of love"
+      },
+      {
+        "num": 33,
+        "clue": "Spinning schoolroom item"
+      },
+      {
+        "num": 35,
+        "clue": "Bonus-features holder"
+      },
+      {
+        "num": 37,
+        "clue": "Assist"
+      },
+      {
+        "num": 39,
+        "clue": "One of a family's next generation"
+      },
+      {
+        "num": 40,
+        "clue": "Wrapped"
+      },
+      {
+        "num": 43,
+        "clue": "Where the sun comes up"
+      },
+      {
+        "num": 48,
+        "clue": "Sticks fast"
+      },
+      {
+        "num": 50,
+        "clue": "Pinot ___"
+      },
+      {
+        "num": 52,
+        "clue": "Langley org."
+      },
+      {
+        "num": 54,
+        "clue": "Daytime host DeGeneres"
+      },
+      {
+        "num": 55,
+        "clue": "Give up, as a right"
+      },
+      {
+        "num": 57,
+        "clue": "They may be split at the side"
+      },
+      {
+        "num": 58,
+        "clue": "Garlic segment"
+      },
+      {
+        "num": 61,
+        "clue": "Hit the button on, as an email"
+      },
+      {
+        "num": 63,
+        "clue": "Sharp-tasting"
+      },
+      {
+        "num": 65,
+        "clue": "T-shaped Greek character"
+      },
+      {
+        "num": 67,
+        "clue": "Little piggy"
+      },
+      {
+        "num": 68,
+        "clue": "Loneliest digit, in a Three Dog Night hit"
+      },
+      {
+        "num": 69,
+        "clue": "Butt in?"
+      }
+    ]
+  },
+  "theme": "Tennis terms used in other senses",
+  "publishedAt": "2026-12-24T20:09:17.197Z"
+}

@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-25-mini",
+  "date": "2026-12-25",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Quick Serve",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:EyMZNzCeYx1sMqcEAouOrCZqtPoj4eoapw==",
+  "checksum": "1cba6d58",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Taj Mahal's city"
+      },
+      {
+        "num": 5,
+        "clue": "Eeyore's general mood"
+      },
+      {
+        "num": 6,
+        "clue": "Ease off"
+      },
+      {
+        "num": 7,
+        "clue": "Ways out"
+      },
+      {
+        "num": 8,
+        "clue": "Grub"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Voice that might answer \"What's the weather?\""
+      },
+      {
+        "num": 2,
+        "clue": "\"Understood!\""
+      },
+      {
+        "num": 3,
+        "clue": "Blowouts"
+      },
+      {
+        "num": 4,
+        "clue": "Rock concert stacks"
+      },
+      {
+        "num": 5,
+        "clue": "Fox series about the New Directions"
+      }
+    ]
+  },
+  "theme": "Tennis terms used in other senses",
+  "publishedAt": "2026-12-24T20:09:16.925Z"
+}
