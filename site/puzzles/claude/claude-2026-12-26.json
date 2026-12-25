@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-26",
+  "date": "2026-12-26",
+  "series": "claude",
+  "title": "Back End",
+  "author": "Claude",
+  "note": "Handy hint: look at how the three longest answers finish.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....##...#....",
+    "......#...#....",
+    "......#........",
+    "#............##",
+    "...#...##......",
+    "....#....#.....",
+    "......#....#...",
+    "###.........###",
+    "...#....#......",
+    ".....#....#....",
+    "......##...#...",
+    "##............#",
+    "........#......",
+    "....#...#......",
+    "....#...##....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:U63tXk8WdV4925e3xNcMVAhlcaOEtWTUVAu65qL3dmbKdZ/HwrkKP+rrCs618oxnbtQ5l+2idDvxmm1TjItLySXgEIc1LT/xehkpL+fQTSdOOBbWDXKmVfMtG8jdIDbmzdvyKa4sNixEazAW9iDHQkkn/5gyvIyuIfsSgNP2RhOVZXUeTdJ5sFdavPP+7u3UxDeL57DZHrQ/dkSQQfyyrz61yRV5LlogKqJIM/Ht+lYfDBrqRin+lG8o/v1qAgRbz7Zi7d7m6XzuI2lcxV+bFDmQ27mobfi6ADSMbgeoAnCi",
+  "checksum": "ee3681f3",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Resell at a premium"
+      },
+      {
+        "num": 6,
+        "clue": "Mud-bath site"
+      },
+      {
+        "num": 9,
+        "clue": "Read closely, or barely read at all"
+      },
+      {
+        "num": 13,
+        "clue": "Puts in sequence"
+      },
+      {
+        "num": 15,
+        "clue": "Something to play by"
+      },
+      {
+        "num": 16,
+        "clue": "Lobed engine components"
+      },
+      {
+        "num": 17,
+        "clue": "Cage bird, casually"
+      },
+      {
+        "num": 18,
+        "clue": "Extreme self-absorption"
+      },
+      {
+        "num": 20,
+        "clue": "Why you never forget how to ride a bike"
+      },
+      {
+        "num": 22,
+        "clue": "\"Grey's Anatomy\" network"
+      },
+      {
+        "num": 23,
+        "clue": "Moray, e.g."
+      },
+      {
+        "num": 24,
+        "clue": "Author who created Jo March"
+      },
+      {
+        "num": 27,
+        "clue": "Court entry"
+      },
+      {
+        "num": 29,
+        "clue": "Utah neighbor: Abbr."
+      },
+      {
+        "num": 32,
+        "clue": "Thick"
+      },
+      {
+        "num": 33,
+        "clue": "Upshot"
+      },
+      {
+        "num": 35,
+        "clue": "River through Florence"
+      },
+      {
+        "num": 37,
+        "clue": "Upbeat Jamaican genre"
+      },
+      {
+        "num": 38,
+        "clue": "Pantry-stocking campaign"
+      },
+      {
+        "num": 41,
+        "clue": "Snag"
+      },
+      {
+        "num": 44,
+        "clue": "Kind of exam that's all talk?"
+      },
+      {
+        "num": 45,
+        "clue": "Bicycle built for two"
+      },
+      {
+        "num": 49,
+        "clue": "Some jazz combos"
+      },
+      {
+        "num": 51,
+        "clue": "Puppy's cry"
+      },
+      {
+        "num": 53,
+        "clue": "Sample track"
+      },
+      {
+        "num": 54,
+        "clue": "Dojo master"
+      },
+      {
+        "num": 56,
+        "clue": "Auction offer"
+      },
+      {
+        "num": 58,
+        "clue": "Something to flip"
+      },
+      {
+        "num": 59,
+        "clue": "Where stars shine?"
+      },
+      {
+        "num": 63,
+        "clue": "One and all"
+      },
+      {
+        "num": 65,
+        "clue": "Litter member"
+      },
+      {
+        "num": 67,
+        "clue": "Car with a Cooper version"
+      },
+      {
+        "num": 68,
+        "clue": "Deli bread"
+      },
+      {
+        "num": 69,
+        "clue": "Venus's sister"
+      },
+      {
+        "num": 70,
+        "clue": "Graffiti signatures"
+      },
+      {
+        "num": 71,
+        "clue": "Shoot the breeze"
+      },
+      {
+        "num": 72,
+        "clue": "Pauses"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Bawl"
+      },
+      {
+        "num": 2,
+        "clue": "Fall to pieces"
+      },
+      {
+        "num": 3,
+        "clue": "Cites as evidence"
+      },
+      {
+        "num": 4,
+        "clue": "Staying power, figuratively"
+      },
+      {
+        "num": 5,
+        "clue": "What a haggler disputes"
+      },
+      {
+        "num": 6,
+        "clue": "Come across as"
+      },
+      {
+        "num": 7,
+        "clue": "Summon over the intercom"
+      },
+      {
+        "num": 8,
+        "clue": "Bouquet"
+      },
+      {
+        "num": 9,
+        "clue": "In short supply"
+      },
+      {
+        "num": 10,
+        "clue": "Gorges"
+      },
+      {
+        "num": 11,
+        "clue": "Friend, in France"
+      },
+      {
+        "num": 12,
+        "clue": "Fort Meade org."
+      },
+      {
+        "num": 14,
+        "clue": "One making picks"
+      },
+      {
+        "num": 19,
+        "clue": "Country between Romania and Ukraine"
+      },
+      {
+        "num": 21,
+        "clue": "\"Mr. Blue Sky\" band, briefly"
+      },
+      {
+        "num": 22,
+        "clue": "Credit card stat: Abbr."
+      },
+      {
+        "num": 25,
+        "clue": "Sound of disapproval"
+      },
+      {
+        "num": 26,
+        "clue": "Gossip, in slang"
+      },
+      {
+        "num": 28,
+        "clue": "___ Wiedersehen"
+      },
+      {
+        "num": 30,
+        "clue": "Soup server"
+      },
+      {
+        "num": 31,
+        "clue": "Hockey great Bobby"
+      },
+      {
+        "num": 34,
+        "clue": "With a lot of give"
+      },
+      {
+        "num": 36,
+        "clue": "Quibbles"
+      },
+      {
+        "num": 39,
+        "clue": "Boxing ___ (December 26 holiday)"
+      },
+      {
+        "num": 40,
+        "clue": "Tight ___ (football position)"
+      },
+      {
+        "num": 41,
+        "clue": "K-pop group with the hit \"Dynamite\""
+      },
+      {
+        "num": 42,
+        "clue": "\"You ___ what you eat\""
+      },
+      {
+        "num": 43,
+        "clue": "Root in some energy drinks"
+      },
+      {
+        "num": 46,
+        "clue": "Takes out, as text"
+      },
+      {
+        "num": 47,
+        "clue": "Of high standing"
+      },
+      {
+        "num": 48,
+        "clue": "Forum moderator, informally"
+      },
+      {
+        "num": 50,
+        "clue": "Egyptian god of the afterlife"
+      },
+      {
+        "num": 52,
+        "clue": "Weight units: Abbr."
+      },
+      {
+        "num": 55,
+        "clue": "Off-white shade"
+      },
+      {
+        "num": 57,
+        "clue": "More like a good martini"
+      },
+      {
+        "num": 60,
+        "clue": "\"Orinoco Flow\" singer"
+      },
+      {
+        "num": 61,
+        "clue": "Stink to the heavens"
+      },
+      {
+        "num": 62,
+        "clue": "Raison d'___"
+      },
+      {
+        "num": 63,
+        "clue": "Ambulance pro, for short"
+      },
+      {
+        "num": 64,
+        "clue": "By way of"
+      },
+      {
+        "num": 66,
+        "clue": "\"Illmatic\" rapper"
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a computer part",
+  "publishedAt": "2026-12-25T20:21:29.477Z"
+}

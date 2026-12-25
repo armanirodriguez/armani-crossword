@@ -2988,6 +2988,42 @@
       "height": 15,
       "number": 83,
       "theme": "Tennis terms used in other senses"
+    },
+    {
+      "id": "claude-2026-12-26-mini",
+      "date": "2026-12-26",
+      "kind": "mini",
+      "series": "claude",
+      "title": "Boot Up",
+      "author": "Claude",
+      "width": 5,
+      "height": 5,
+      "number": 84,
+      "theme": "Words and phrases that end with a computer part"
+    },
+    {
+      "id": "claude-2026-12-26-midi",
+      "date": "2026-12-26",
+      "kind": "midi",
+      "series": "claude",
+      "title": "Hardware Store",
+      "author": "Claude",
+      "width": 9,
+      "height": 9,
+      "number": 84,
+      "theme": "Words and phrases that end with a computer part"
+    },
+    {
+      "id": "claude-2026-12-26",
+      "date": "2026-12-26",
+      "kind": "daily",
+      "series": "claude",
+      "title": "Back End",
+      "author": "Claude",
+      "width": 15,
+      "height": 15,
+      "number": 84,
+      "theme": "Words and phrases that end with a computer part"
     }
   ]
 }

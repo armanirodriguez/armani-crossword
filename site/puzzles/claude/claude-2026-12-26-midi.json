@@ -1,0 +1,155 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-26-midi",
+  "date": "2026-12-26",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Hardware Store",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....##...",
+    ".....#...",
+    ".....#...",
+    ".........",
+    "###...###",
+    ".........",
+    "...#.....",
+    "...#.....",
+    "...##...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:ZOhAQs0E0Aw5sP0lu8If/Cg/u+s5PBoQoZyhpRSLJ6W/b3ZZBXK+1KRJc7JQh5iuzT5p28kAGQAcoJlKOULwKyLRMsZbt2P79yHsg9v3i5hU",
+  "checksum": "c726120f",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Rudiments"
+      },
+      {
+        "num": 5,
+        "clue": "Wedding words"
+      },
+      {
+        "num": 8,
+        "clue": "Mail carrier's beat"
+      },
+      {
+        "num": 10,
+        "clue": "Put on"
+      },
+      {
+        "num": 11,
+        "clue": "Hooded menace"
+      },
+      {
+        "num": 12,
+        "clue": "List shortener"
+      },
+      {
+        "num": 13,
+        "clue": "Flight path?"
+      },
+      {
+        "num": 15,
+        "clue": "Drug-approving org."
+      },
+      {
+        "num": 16,
+        "clue": "Stack item at a casino table"
+      },
+      {
+        "num": 22,
+        "clue": "Mimic"
+      },
+      {
+        "num": 23,
+        "clue": "\"Star Trek\" communications officer"
+      },
+      {
+        "num": 24,
+        "clue": "Come out on top"
+      },
+      {
+        "num": 25,
+        "clue": "Honeydew, e.g."
+      },
+      {
+        "num": 26,
+        "clue": "Earnings after deductions"
+      },
+      {
+        "num": 27,
+        "clue": "Ditty"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Story trajectories"
+      },
+      {
+        "num": 2,
+        "clue": "Wellington, e.g."
+      },
+      {
+        "num": 3,
+        "clue": "Havana's home"
+      },
+      {
+        "num": 4,
+        "clue": "Discord"
+      },
+      {
+        "num": 5,
+        "clue": "Brainchild"
+      },
+      {
+        "num": 6,
+        "clue": "Polka ___"
+      },
+      {
+        "num": 7,
+        "clue": "Formerly"
+      },
+      {
+        "num": 9,
+        "clue": "Tympanic membrane, familiarly"
+      },
+      {
+        "num": 14,
+        "clue": "Prestige"
+      },
+      {
+        "num": 16,
+        "clue": "Chess piece that can be promoted"
+      },
+      {
+        "num": 17,
+        "clue": "Mayberry boy"
+      },
+      {
+        "num": 18,
+        "clue": "Clark of the Daily Planet"
+      },
+      {
+        "num": 19,
+        "clue": "Streamer of \"Only Murders in the Building\""
+      },
+      {
+        "num": 20,
+        "clue": "Press, in a way"
+      },
+      {
+        "num": 21,
+        "clue": "Window square"
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a computer part",
+  "publishedAt": "2026-12-25T20:21:29.367Z"
+}

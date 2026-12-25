@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-26-mini",
+  "date": "2026-12-26",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Boot Up",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:emORI3/WWPTyFYyNpJPzDrpY5p8vmDazAg==",
+  "checksum": "cc2e997d",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Gateway in St. Louis"
+      },
+      {
+        "num": 5,
+        "clue": "Lone performances"
+      },
+      {
+        "num": 7,
+        "clue": "Athletic pursuit that ends with a place to plug in"
+      },
+      {
+        "num": 8,
+        "clue": "Rib"
+      },
+      {
+        "num": 9,
+        "clue": "Distort, as data"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Helper: Abbr."
+      },
+      {
+        "num": 2,
+        "clue": "What a newbie learns"
+      },
+      {
+        "num": 3,
+        "clue": "Dagger's partner"
+      },
+      {
+        "num": 4,
+        "clue": "Pommel ___"
+      },
+      {
+        "num": 6,
+        "clue": "Fret"
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a computer part",
+  "publishedAt": "2026-12-25T20:21:29.254Z"
+}
