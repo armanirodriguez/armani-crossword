@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-27-midi",
+  "date": "2026-12-27",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Nothing New",
+  "author": "Claude",
+  "note": "Something is missing from the front of each starred answer, and it's nothing old.",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    "...#.....",
+    "###...###",
+    ".....#...",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:w3r3p3ARkbJ71PkJN+5noGm4dlHtmHrtjweN9Pg4wRwVlh8J+eYKdVkw5yGsv2LBdUEt7xxTkjGlR7jZyZ7X+yjMRtGFEQWWdsuhMBQfilgc",
+  "checksum": "9a1d9ce9",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Alan of \"M*A*S*H\""
+      },
+      {
+        "num": 5,
+        "clue": "Reaction to a dull meeting"
+      },
+      {
+        "num": 9,
+        "clue": "Sign gas"
+      },
+      {
+        "num": 10,
+        "clue": "Fencing blade"
+      },
+      {
+        "num": 11,
+        "clue": "*Scripture that begins with Matthew"
+      },
+      {
+        "num": 13,
+        "clue": "'50s president, familiarly"
+      },
+      {
+        "num": 14,
+        "clue": "Three-piece suit pieces"
+      },
+      {
+        "num": 15,
+        "clue": "Perfect score, in gymnastics of old"
+      },
+      {
+        "num": 16,
+        "clue": "Give a fleece cut"
+      },
+      {
+        "num": 19,
+        "clue": "Young fellow"
+      },
+      {
+        "num": 22,
+        "clue": "*State whose motto is \"Live Free or Die\""
+      },
+      {
+        "num": 24,
+        "clue": "\"___ boy!\""
+      },
+      {
+        "num": 25,
+        "clue": "\"Count me in!\""
+      },
+      {
+        "num": 26,
+        "clue": "Teenager's bedroom, stereotypically"
+      },
+      {
+        "num": 27,
+        "clue": "Pea holders"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Against"
+      },
+      {
+        "num": 2,
+        "clue": "Soup green"
+      },
+      {
+        "num": 3,
+        "clue": "Amount of medicine"
+      },
+      {
+        "num": 4,
+        "clue": "Picnic crasher"
+      },
+      {
+        "num": 5,
+        "clue": "Nation on the Arabian Peninsula"
+      },
+      {
+        "num": 6,
+        "clue": "Copies"
+      },
+      {
+        "num": 7,
+        "clue": "Headed off"
+      },
+      {
+        "num": 8,
+        "clue": "Catches, as a fish"
+      },
+      {
+        "num": 12,
+        "clue": "States firmly"
+      },
+      {
+        "num": 15,
+        "clue": "Spanish small plates"
+      },
+      {
+        "num": 16,
+        "clue": "Fake"
+      },
+      {
+        "num": 17,
+        "clue": "Can't stand"
+      },
+      {
+        "num": 18,
+        "clue": "Ambulance crew, for short"
+      },
+      {
+        "num": 19,
+        "clue": "Prom ride, maybe"
+      },
+      {
+        "num": 20,
+        "clue": "Like the Sahara"
+      },
+      {
+        "num": 21,
+        "clue": "Cozy rooms"
+      },
+      {
+        "num": 23,
+        "clue": "Trendy"
+      }
+    ]
+  },
+  "theme": "Familiar names and phrases with NEW dropped from the front",
+  "publishedAt": "2026-12-26T20:07:56.890Z"
+}

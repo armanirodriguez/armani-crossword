@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-27",
+  "date": "2026-12-27",
+  "series": "claude",
+  "title": "Out With the New",
+  "author": "Claude",
+  "note": "Something is missing from the front of each starred answer, and it's nothing old.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....#....#....",
+    ".....#....#....",
+    ".....#....#....",
+    "......#....#...",
+    "#.............#",
+    "###....#....###",
+    "...##...##.....",
+    "...............",
+    ".....##...##...",
+    "###....#....###",
+    "#.............#",
+    "...#....#......",
+    "....#....#.....",
+    "....#....#.....",
+    "....#....#....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:h2P4x8hCoOaSP2mGfsnSDllT//HSAHw2siaIn11EwBOQNJicrM8X6GJF6wVH9othOEQCp4UZn+JBUOiv3EJSoBsnj1/em2Vn4bGC1J0Hjt/NS3s7CXudTqe9jLXLK/V/DZw8HRqjQq9crxYvNjYwUMjSULCY3TirY+KxxViW4f5STqNL5hoUz4d+3K5QBwpsvxJs14YCAY+6duGSPSifycyoQqKdel7GLiLDq1JzttvaSIDKlq3NmNSDLCBF1mbQJLtIwFxGOZpch8W7da8xDMRXDYbFHTU687hgSF9K3Ql6",
+  "checksum": "bcedd7f6",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Month that starts with a prank"
+      },
+      {
+        "num": 6,
+        "clue": "Actor Rickman who played Snape"
+      },
+      {
+        "num": 10,
+        "clue": "Something to draw"
+      },
+      {
+        "num": 14,
+        "clue": "Move like a skater"
+      },
+      {
+        "num": 15,
+        "clue": "Spreadsheet contents"
+      },
+      {
+        "num": 16,
+        "clue": "Soothing plant for a sunburn"
+      },
+      {
+        "num": 17,
+        "clue": "Enthusiastic reviews"
+      },
+      {
+        "num": 18,
+        "clue": "Canvas choices"
+      },
+      {
+        "num": 19,
+        "clue": "Inherited unit"
+      },
+      {
+        "num": 20,
+        "clue": "\"Relax, soldier!\""
+      },
+      {
+        "num": 22,
+        "clue": "Hasty"
+      },
+      {
+        "num": 24,
+        "clue": "Color of a stop sign"
+      },
+      {
+        "num": 25,
+        "clue": "*Super Bowl XLIV champs"
+      },
+      {
+        "num": 28,
+        "clue": "Sonic's company"
+      },
+      {
+        "num": 29,
+        "clue": "Hummable thing"
+      },
+      {
+        "num": 30,
+        "clue": "Machine that takes cards, for short"
+      },
+      {
+        "num": 33,
+        "clue": "Big bird of the outback"
+      },
+      {
+        "num": 35,
+        "clue": "Pub game with a bull's-eye"
+      },
+      {
+        "num": 39,
+        "clue": "*Jan. 1 vow that may not last till February"
+      },
+      {
+        "num": 44,
+        "clue": "American in Paris, perhaps"
+      },
+      {
+        "num": 45,
+        "clue": "Clean Air Act enforcer: Abbr."
+      },
+      {
+        "num": 46,
+        "clue": "Come together, as a team"
+      },
+      {
+        "num": 47,
+        "clue": "Notes to self?"
+      },
+      {
+        "num": 50,
+        "clue": "Desktop with an Apple logo"
+      },
+      {
+        "num": 53,
+        "clue": "*Recent arrival in the neighborhood"
+      },
+      {
+        "num": 58,
+        "clue": "Naughty"
+      },
+      {
+        "num": 59,
+        "clue": "Old Italian money"
+      },
+      {
+        "num": 60,
+        "clue": "Watch online, say"
+      },
+      {
+        "num": 62,
+        "clue": "Mystical glow"
+      },
+      {
+        "num": 64,
+        "clue": "Pinball warning"
+      },
+      {
+        "num": 66,
+        "clue": "Agassi of tennis"
+      },
+      {
+        "num": 67,
+        "clue": "Spoke"
+      },
+      {
+        "num": 68,
+        "clue": "Dutch cheese with a waxy coat"
+      },
+      {
+        "num": 69,
+        "clue": "Lots and lots"
+      },
+      {
+        "num": 70,
+        "clue": "Radiator or snake noise"
+      },
+      {
+        "num": 71,
+        "clue": "Place for a pastrami on rye"
+      },
+      {
+        "num": 72,
+        "clue": "Jessica Parker of \"Sex and the City\""
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Taj Mahal setting"
+      },
+      {
+        "num": 2,
+        "clue": "Student of Socrates"
+      },
+      {
+        "num": 3,
+        "clue": "It has a mouth but never eats"
+      },
+      {
+        "num": 4,
+        "clue": "Principles to live up to"
+      },
+      {
+        "num": 5,
+        "clue": "Renter"
+      },
+      {
+        "num": 6,
+        "clue": "Fuss"
+      },
+      {
+        "num": 7,
+        "clue": "Villains' hideouts"
+      },
+      {
+        "num": 8,
+        "clue": "\"Finally!\""
+      },
+      {
+        "num": 9,
+        "clue": "Bahamas capital"
+      },
+      {
+        "num": 10,
+        "clue": "Snag, as a deer or a deal"
+      },
+      {
+        "num": 11,
+        "clue": "Push notification, e.g."
+      },
+      {
+        "num": 12,
+        "clue": "Dial ___ (old phone sounds)"
+      },
+      {
+        "num": 13,
+        "clue": "Pay attention to"
+      },
+      {
+        "num": 21,
+        "clue": "Raring to go"
+      },
+      {
+        "num": 23,
+        "clue": "Diwali celebrant, often"
+      },
+      {
+        "num": 26,
+        "clue": "Something to drop or make"
+      },
+      {
+        "num": 27,
+        "clue": "Without ice"
+      },
+      {
+        "num": 30,
+        "clue": "Vote in favor"
+      },
+      {
+        "num": 31,
+        "clue": "Lone Star State native, informally"
+      },
+      {
+        "num": 32,
+        "clue": "Road trip aid"
+      },
+      {
+        "num": 34,
+        "clue": "Put to work"
+      },
+      {
+        "num": 36,
+        "clue": "Big truck"
+      },
+      {
+        "num": 37,
+        "clue": "Piggy, in a nursery rhyme"
+      },
+      {
+        "num": 38,
+        "clue": "Late-night show with a \"Weekend Update\""
+      },
+      {
+        "num": 40,
+        "clue": "Fridge visit at midnight?"
+      },
+      {
+        "num": 41,
+        "clue": "Seat at a bar"
+      },
+      {
+        "num": 42,
+        "clue": "Mayberry boy"
+      },
+      {
+        "num": 43,
+        "clue": "Spring babies on a farm"
+      },
+      {
+        "num": 48,
+        "clue": "Joined"
+      },
+      {
+        "num": 49,
+        "clue": "Long step"
+      },
+      {
+        "num": 51,
+        "clue": "Places to say \"I do\""
+      },
+      {
+        "num": 52,
+        "clue": "Eye part a contact lens sits on"
+      },
+      {
+        "num": 53,
+        "clue": "Hawaiian island nicknamed the Garden Isle"
+      },
+      {
+        "num": 54,
+        "clue": "Elba of \"Luther\""
+      },
+      {
+        "num": 55,
+        "clue": "Prepared according to Islamic law"
+      },
+      {
+        "num": 56,
+        "clue": "Wood for a hope chest"
+      },
+      {
+        "num": 57,
+        "clue": "Cosmic payback"
+      },
+      {
+        "num": 58,
+        "clue": "Big party"
+      },
+      {
+        "num": 61,
+        "clue": "Fit nicely"
+      },
+      {
+        "num": 63,
+        "clue": "Commercials"
+      },
+      {
+        "num": 65,
+        "clue": "\"I didn't need to know that!\""
+      }
+    ]
+  },
+  "theme": "Familiar names and phrases with NEW dropped from the front",
+  "publishedAt": "2026-12-26T20:07:57.050Z"
+}

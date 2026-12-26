@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-27-mini",
+  "date": "2026-12-27",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Old News",
+  "author": "Claude",
+  "note": "Something is missing from the front of each starred answer, and it's nothing old.",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:icu72NyeMeyLjoflSihDPNKZ+P0qnmLdjw==",
+  "checksum": "016f281d",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "German grocery chain with quarter-deposit carts"
+      },
+      {
+        "num": 5,
+        "clue": "What a crossword is full of?"
+      },
+      {
+        "num": 7,
+        "clue": "Bottled water from the French Alps"
+      },
+      {
+        "num": 8,
+        "clue": "*Capital of India"
+      },
+      {
+        "num": 9,
+        "clue": "Place for a coin or a time on the calendar"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Wowed"
+      },
+      {
+        "num": 2,
+        "clue": "Adores"
+      },
+      {
+        "num": 3,
+        "clue": "Fire ___ (school exercise)"
+      },
+      {
+        "num": 4,
+        "clue": "Potato State"
+      },
+      {
+        "num": 6,
+        "clue": "Huff"
+      }
+    ]
+  },
+  "theme": "Familiar names and phrases with NEW dropped from the front",
+  "publishedAt": "2026-12-26T20:07:56.725Z"
+}
