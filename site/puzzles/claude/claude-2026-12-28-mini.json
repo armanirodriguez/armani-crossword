@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-28-mini",
+  "date": "2026-12-28",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Cup of Soup",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:X1ASAlNgfOTKx4D0P81Iz1dWJw94qlihfA==",
+  "checksum": "f5c6a568",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Cookie with a creme filling"
+      },
+      {
+        "num": 5,
+        "clue": "Woolly animal of the Andes"
+      },
+      {
+        "num": 6,
+        "clue": "Let in"
+      },
+      {
+        "num": 7,
+        "clue": "Cuts back on calories"
+      },
+      {
+        "num": 8,
+        "clue": "Capitol Hill lawmakers: Abbr."
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Classic song from long ago"
+      },
+      {
+        "num": 2,
+        "clue": "Noodle soup sold in instant packs"
+      },
+      {
+        "num": 3,
+        "clue": "Gives off, as light"
+      },
+      {
+        "num": 4,
+        "clue": "Horse feed grain"
+      },
+      {
+        "num": 5,
+        "clue": "Young fellows"
+      }
+    ]
+  },
+  "theme": "Soups and stews to warm up with",
+  "publishedAt": "2026-12-27T20:07:16.478Z"
+}

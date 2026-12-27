@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-28-midi",
+  "date": "2026-12-28",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Bowl Game",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    "...#.....",
+    "###...###",
+    ".....#...",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:Z/YgUtt4/9piViG5n44+F5CezE4nFUgefWZ7rT0DvWKTnLaJHrDImeHv8cUaZY8zpQxHluiFwzXOEUjpax8cWtdrRdocPUGmlpIX3uR4hEz2",
+  "checksum": "c427fe9c",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Thick wheat noodles served in a hot broth"
+      },
+      {
+        "num": 5,
+        "clue": "Long adventure story"
+      },
+      {
+        "num": 9,
+        "clue": "Put money in the bank"
+      },
+      {
+        "num": 10,
+        "clue": "\"And others,\" in a footnote"
+      },
+      {
+        "num": 11,
+        "clue": "They go up and down in tall buildings"
+      },
+      {
+        "num": 13,
+        "clue": "Loud noise"
+      },
+      {
+        "num": 14,
+        "clue": "Louisiana stew thickened with okra"
+      },
+      {
+        "num": 15,
+        "clue": "Bottle top"
+      },
+      {
+        "num": 16,
+        "clue": "Bowl of red at a cook-off"
+      },
+      {
+        "num": 19,
+        "clue": "Sports enthusiast"
+      },
+      {
+        "num": 22,
+        "clue": "Make peace after a fight"
+      },
+      {
+        "num": 24,
+        "clue": "Greek god of war"
+      },
+      {
+        "num": 25,
+        "clue": "Slightly open, as a door"
+      },
+      {
+        "num": 26,
+        "clue": "Bottom part"
+      },
+      {
+        "num": 27,
+        "clue": "Tokyo soup made with soybean paste"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Secondhand"
+      },
+      {
+        "num": 2,
+        "clue": "Painter of melting clocks"
+      },
+      {
+        "num": 3,
+        "clue": "Kitchen appliance for baking"
+      },
+      {
+        "num": 4,
+        "clue": "Reno's state: Abbr."
+      },
+      {
+        "num": 5,
+        "clue": "Arrangement"
+      },
+      {
+        "num": 6,
+        "clue": "Tiny unit of matter"
+      },
+      {
+        "num": 7,
+        "clue": "Clothing"
+      },
+      {
+        "num": 8,
+        "clue": "Too"
+      },
+      {
+        "num": 12,
+        "clue": "One more time"
+      },
+      {
+        "num": 15,
+        "clue": "Shut"
+      },
+      {
+        "num": 16,
+        "clue": "Beach creature with claws"
+      },
+      {
+        "num": 17,
+        "clue": "Wife of Zeus"
+      },
+      {
+        "num": 18,
+        "clue": "Chills, as a sore knee"
+      },
+      {
+        "num": 19,
+        "clue": "South Pacific island nation"
+      },
+      {
+        "num": 20,
+        "clue": "\"Sadly...\""
+      },
+      {
+        "num": 21,
+        "clue": "Roman emperor after Claudius"
+      },
+      {
+        "num": 23,
+        "clue": "Web ___ (computer camera)"
+      }
+    ]
+  },
+  "theme": "Soups and stews to warm up with",
+  "publishedAt": "2026-12-27T20:07:16.596Z"
+}

@@ -1,0 +1,360 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-28",
+  "date": "2026-12-28",
+  "series": "claude",
+  "title": "Soup's On!",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "...#....##.....",
+    "...#....#......",
+    "...#...........",
+    ".......#....###",
+    ".....##...#....",
+    "....#......#...",
+    "###.....##.....",
+    "#.............#",
+    ".....##.....###",
+    "...#......#....",
+    "....#...##.....",
+    "###....#.......",
+    "...........#...",
+    "......#....#...",
+    ".....##....#..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:AFi1PphqqqXuRubUpUzJpLzE8P01Vh82+4D+Ze5hsxWGoLyllaTklAwJ5Q0yKTDXiwk+Z8t1Nl82F1L/Hmjc4c0LQxKopiQPhxYe8JAsAbgwcMc7r7EPjH2sUvC9ivksRJc467HSH8AHAgl37nh4f7jZ7wGjUR6sFMuaIEjjxk8AQJIHbAR6fY8D3CpMb+huDAvIQpUoIQRgY8dqdwQdOzQRhFzsupM87Fo1ypBjskjA/nz1G/npVcPkocvncKptbnskj5D6Egp3N5tlnziYh1zJnjkvCjt1141EXcyO+a+w",
+  "checksum": "74b7de65",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "___ Beta Kappa (honor society)"
+      },
+      {
+        "num": 4,
+        "clue": "Dutch export with a red wax coat"
+      },
+      {
+        "num": 8,
+        "clue": "Proofreader's insertion symbol"
+      },
+      {
+        "num": 13,
+        "clue": "Charged particle"
+      },
+      {
+        "num": 14,
+        "clue": "Key ___ pie"
+      },
+      {
+        "num": 15,
+        "clue": "California county next to Napa"
+      },
+      {
+        "num": 16,
+        "clue": "UFO pilots, for short"
+      },
+      {
+        "num": 17,
+        "clue": "Soup topped with toasted baguette and melted Gruyère"
+      },
+      {
+        "num": 19,
+        "clue": "Gives it another go"
+      },
+      {
+        "num": 21,
+        "clue": "Garden watering tube"
+      },
+      {
+        "num": 22,
+        "clue": "Freshly washed"
+      },
+      {
+        "num": 23,
+        "clue": "A long way off"
+      },
+      {
+        "num": 24,
+        "clue": "Image taken at the dentist's office"
+      },
+      {
+        "num": 28,
+        "clue": "\"SportsCenter\" channel"
+      },
+      {
+        "num": 29,
+        "clue": "Top-tier crowds"
+      },
+      {
+        "num": 32,
+        "clue": "Number after zero"
+      },
+      {
+        "num": 33,
+        "clue": "Tiny hairlike structures in the lungs"
+      },
+      {
+        "num": 35,
+        "clue": "Animal furs"
+      },
+      {
+        "num": 37,
+        "clue": "Classic comfort for someone with a cold"
+      },
+      {
+        "num": 41,
+        "clue": "Stone with crystals inside"
+      },
+      {
+        "num": 42,
+        "clue": "Prickly desert plants"
+      },
+      {
+        "num": 43,
+        "clue": "Peak in Switzerland"
+      },
+      {
+        "num": 44,
+        "clue": "Get rid of, as stock holdings"
+      },
+      {
+        "num": 47,
+        "clue": "Sour, like a lemon"
+      },
+      {
+        "num": 51,
+        "clue": "Cordon ___ (dish with ham and Swiss)"
+      },
+      {
+        "num": 53,
+        "clue": "Insult, in slang"
+      },
+      {
+        "num": 54,
+        "clue": "Hang in the air, like a hummingbird"
+      },
+      {
+        "num": 55,
+        "clue": "Indian flatbread"
+      },
+      {
+        "num": 57,
+        "clue": "Had way too much at the buffet"
+      },
+      {
+        "num": 59,
+        "clue": "Creamy New England favorite served in a sourdough bowl"
+      },
+      {
+        "num": 63,
+        "clue": "Metal in a can"
+      },
+      {
+        "num": 64,
+        "clue": "Short, open jacket"
+      },
+      {
+        "num": 65,
+        "clue": "Breeze"
+      },
+      {
+        "num": 66,
+        "clue": "Plus"
+      },
+      {
+        "num": 67,
+        "clue": "Chalkboard material"
+      },
+      {
+        "num": 68,
+        "clue": "Gets married"
+      },
+      {
+        "num": 69,
+        "clue": "Beam of sunlight"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Poke a hole in"
+      },
+      {
+        "num": 2,
+        "clue": "Places to stay on vacation"
+      },
+      {
+        "num": 3,
+        "clue": "Arch of the foot"
+      },
+      {
+        "num": 4,
+        "clue": "Small and pixie-like"
+      },
+      {
+        "num": 5,
+        "clue": "Very serious, as straits"
+      },
+      {
+        "num": 6,
+        "clue": "Iowa city home to the Cyclones"
+      },
+      {
+        "num": 7,
+        "clue": "Gentlemen"
+      },
+      {
+        "num": 8,
+        "clue": "Makes soft dove sounds"
+      },
+      {
+        "num": 9,
+        "clue": "Building addition"
+      },
+      {
+        "num": 10,
+        "clue": "King, in Paris"
+      },
+      {
+        "num": 11,
+        "clue": "Moody punk offshoot"
+      },
+      {
+        "num": 12,
+        "clue": "Sun-bronzed color"
+      },
+      {
+        "num": 15,
+        "clue": "Beach area"
+      },
+      {
+        "num": 18,
+        "clue": "Talk casually"
+      },
+      {
+        "num": 20,
+        "clue": "Spoiled, as old butter"
+      },
+      {
+        "num": 23,
+        "clue": "Grooms-to-be"
+      },
+      {
+        "num": 25,
+        "clue": "Basket item at a steakhouse"
+      },
+      {
+        "num": 26,
+        "clue": "Poker stake"
+      },
+      {
+        "num": 27,
+        "clue": "Opposite of no"
+      },
+      {
+        "num": 29,
+        "clue": "Large deer with antlers"
+      },
+      {
+        "num": 30,
+        "clue": "Fib"
+      },
+      {
+        "num": 31,
+        "clue": "Dalmatian marking"
+      },
+      {
+        "num": 34,
+        "clue": "Chilled, as tea"
+      },
+      {
+        "num": 36,
+        "clue": "Magazine boss"
+      },
+      {
+        "num": 37,
+        "clue": "Mobile phone"
+      },
+      {
+        "num": 38,
+        "clue": "Wish for"
+      },
+      {
+        "num": 39,
+        "clue": "\"Illmatic\" rapper"
+      },
+      {
+        "num": 40,
+        "clue": "Month after Sept."
+      },
+      {
+        "num": 41,
+        "clue": "Yak on and on"
+      },
+      {
+        "num": 45,
+        "clue": "Potato state"
+      },
+      {
+        "num": 46,
+        "clue": "Wine, in Italy"
+      },
+      {
+        "num": 48,
+        "clue": "James Cameron film with blue Na'vi"
+      },
+      {
+        "num": 49,
+        "clue": "Light-sensing layer of the eye"
+      },
+      {
+        "num": 50,
+        "clue": "In style"
+      },
+      {
+        "num": 52,
+        "clue": "Not satisfied, as needs"
+      },
+      {
+        "num": 54,
+        "clue": "Groups of cattle"
+      },
+      {
+        "num": 56,
+        "clue": "Land unit"
+      },
+      {
+        "num": 57,
+        "clue": "Garfield's canine pal"
+      },
+      {
+        "num": 58,
+        "clue": "Dispense from a machine"
+      },
+      {
+        "num": 59,
+        "clue": "\"60 Minutes\" network"
+      },
+      {
+        "num": 60,
+        "clue": "Texter's \"That's funny!\""
+      },
+      {
+        "num": 61,
+        "clue": "Pie ___ mode"
+      },
+      {
+        "num": 62,
+        "clue": "Web address start"
+      }
+    ]
+  },
+  "theme": "Soups and stews to warm up with",
+  "publishedAt": "2026-12-27T20:07:16.720Z"
+}
