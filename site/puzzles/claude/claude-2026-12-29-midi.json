@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-29-midi",
+  "date": "2026-12-29",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Court Order",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....##...",
+    "....#....",
+    ".........",
+    "...#....#",
+    "###...###",
+    "#....#...",
+    ".........",
+    "....#....",
+    "...##...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:7c8mIwvGRGfK6/zqq3b//tI7k+GcjamMCLUuViD58u4TyfNICkwzmW39wse2CnH9cNzryRMGy8JpJWLSlxUSHLSoReV1L3K7Ut6AXGz2NFoH",
+  "checksum": "6a9f8e88",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "100-meter race, e.g."
+      },
+      {
+        "num": 5,
+        "clue": "Corp. relative"
+      },
+      {
+        "num": 8,
+        "clue": "Fashion magazine since 1945"
+      },
+      {
+        "num": 9,
+        "clue": "Twist-apart cookie"
+      },
+      {
+        "num": 10,
+        "clue": "\"10, 9, 8 ...\" before midnight on New Year's Eve"
+      },
+      {
+        "num": 12,
+        "clue": "Barrel at a frat party"
+      },
+      {
+        "num": 13,
+        "clue": "Clue"
+      },
+      {
+        "num": 14,
+        "clue": "Female deer"
+      },
+      {
+        "num": 15,
+        "clue": "\"Believe\" singer with a one-word name"
+      },
+      {
+        "num": 17,
+        "clue": "Church bench"
+      },
+      {
+        "num": 20,
+        "clue": "Like a mattress bigger than a full"
+      },
+      {
+        "num": 22,
+        "clue": "Mouse catcher"
+      },
+      {
+        "num": 23,
+        "clue": "Father, in French"
+      },
+      {
+        "num": 24,
+        "clue": "Ready, ___, go!"
+      },
+      {
+        "num": 25,
+        "clue": "Right away, in a memo"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "52 cards"
+      },
+      {
+        "num": 2,
+        "clue": "Soothing plant gel"
+      },
+      {
+        "num": 3,
+        "clue": "Garden pest with no shell"
+      },
+      {
+        "num": 4,
+        "clue": "Egg layer"
+      },
+      {
+        "num": 5,
+        "clue": "Press, as a shirt"
+      },
+      {
+        "num": 6,
+        "clue": "Tiny salamander"
+      },
+      {
+        "num": 7,
+        "clue": "Pro's opposite"
+      },
+      {
+        "num": 9,
+        "clue": "Garfield's canine pal"
+      },
+      {
+        "num": 11,
+        "clue": "Rose's prickly part"
+      },
+      {
+        "num": 14,
+        "clue": "Like the ocean's trenches"
+      },
+      {
+        "num": 15,
+        "clue": "Remedy"
+      },
+      {
+        "num": 16,
+        "clue": "Miami NBA team"
+      },
+      {
+        "num": 17,
+        "clue": "Apple and pumpkin desserts"
+      },
+      {
+        "num": 18,
+        "clue": "Poet Pound"
+      },
+      {
+        "num": 19,
+        "clue": "Cry"
+      },
+      {
+        "num": 20,
+        "clue": "Pt. multiples"
+      },
+      {
+        "num": 21,
+        "clue": "Place for a massage"
+      }
+    ]
+  },
+  "theme": "Words and phrases that begin with a royal or noble title",
+  "publishedAt": "2026-12-28T20:10:49.532Z"
+}

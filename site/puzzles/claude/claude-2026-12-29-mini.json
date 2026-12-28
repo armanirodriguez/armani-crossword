@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-29-mini",
+  "date": "2026-12-29",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Peer Review",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:akhmZihRKQ7w/t1URmuRfPLWjte51B3AKA==",
+  "checksum": "f68f9ae5",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Gooey mess"
+      },
+      {
+        "num": 5,
+        "clue": "Flying camera, often"
+      },
+      {
+        "num": 6,
+        "clue": "Body's largest artery"
+      },
+      {
+        "num": 7,
+        "clue": "Extinct flightless birds"
+      },
+      {
+        "num": 8,
+        "clue": "Stair part"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "\"I am ___\" (tree's line in \"Guardians of the Galaxy\")"
+      },
+      {
+        "num": 2,
+        "clue": "\"Royals\" singer from New Zealand"
+      },
+      {
+        "num": 3,
+        "clue": "Winning, as in a contest"
+      },
+      {
+        "num": 4,
+        "clue": "Little green veggies in a pod"
+      },
+      {
+        "num": 5,
+        "clue": "Fathers"
+      }
+    ]
+  },
+  "theme": "Words and phrases that begin with a royal or noble title",
+  "publishedAt": "2026-12-28T20:10:49.435Z"
+}

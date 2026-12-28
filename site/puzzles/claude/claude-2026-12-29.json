@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-29",
+  "date": "2026-12-29",
+  "series": "claude",
+  "title": "Noble Beginnings",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "....#......#...",
+    "....#......#...",
+    "...........#...",
+    "...#......#....",
+    ".......##......",
+    "....##...#.....",
+    "###...#....#...",
+    "#.............#",
+    "...#....#...###",
+    ".....#...##....",
+    "......##.......",
+    "....#......#...",
+    "...#...........",
+    "...#......#....",
+    "...#......#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:AoXtSHv70Mo2+plCwwKTJbqKQW4QwizIlS5uCnJxRvIgqhzKa7Om5DSLwREyOhkmTE9c1NeUqe5yH28p55j74UXxmqzK7mo6O8Ylvgyv1K40xsBGUd6ZbH31JYI+DllIFwCWwkN04IIKkrkQhdBkRMRJtvT5YJJHjUcenUgQjzkSqZPiWBwzTP3k9WOHhsCKbRvLBnMVq+JaqDRuCYk4UTjJS/dGDwm/GlB/9ZVrNZVYD/xwuUrt38vumgj1JAFxFB/e/aMhKUf8j9ddx1zB5LvuUKUqJ2wVDFKF2lVl2ruW",
+  "checksum": "0534427a",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Annoying sort"
+      },
+      {
+        "num": 5,
+        "clue": "Walks heavily"
+      },
+      {
+        "num": 11,
+        "clue": "Lifesaving technique, for short"
+      },
+      {
+        "num": 14,
+        "clue": "Finished"
+      },
+      {
+        "num": 15,
+        "clue": "Succeed in the end"
+      },
+      {
+        "num": 16,
+        "clue": "Bullfight cheer"
+      },
+      {
+        "num": 17,
+        "clue": "Torch-holding icon in New York Harbor"
+      },
+      {
+        "num": 19,
+        "clue": "Stage of a relay race"
+      },
+      {
+        "num": 20,
+        "clue": "Altar words"
+      },
+      {
+        "num": 21,
+        "clue": "Ready to go"
+      },
+      {
+        "num": 22,
+        "clue": "Bubble tea pearls"
+      },
+      {
+        "num": 23,
+        "clue": "Defensible, as an argument"
+      },
+      {
+        "num": 25,
+        "clue": "Reddish-brown horse"
+      },
+      {
+        "num": 27,
+        "clue": "Dutch cheese with a red coating"
+      },
+      {
+        "num": 28,
+        "clue": "Abbr. on a schedule not yet finalized"
+      },
+      {
+        "num": 31,
+        "clue": "Physically delicate"
+      },
+      {
+        "num": 32,
+        "clue": "Approves"
+      },
+      {
+        "num": 35,
+        "clue": "Anna's sister in \"Frozen\""
+      },
+      {
+        "num": 37,
+        "clue": "Calendar box"
+      },
+      {
+        "num": 38,
+        "clue": "Jazz great who wrote \"Mood Indigo\""
+      },
+      {
+        "num": 42,
+        "clue": "Harry Potter's redheaded pal"
+      },
+      {
+        "num": 43,
+        "clue": "Gone from base without permission, briefly"
+      },
+      {
+        "num": 44,
+        "clue": "Director Spike"
+      },
+      {
+        "num": 45,
+        "clue": "Des Moines resident"
+      },
+      {
+        "num": 47,
+        "clue": "Black road goo"
+      },
+      {
+        "num": 49,
+        "clue": "Sour substance in lemon juice"
+      },
+      {
+        "num": 53,
+        "clue": "Cause to stumble"
+      },
+      {
+        "num": 55,
+        "clue": "Hug"
+      },
+      {
+        "num": 58,
+        "clue": "Cold War superpower, for short"
+      },
+      {
+        "num": 59,
+        "clue": "Little ___ (kids' baseball)"
+      },
+      {
+        "num": 62,
+        "clue": "Small untruth"
+      },
+      {
+        "num": 63,
+        "clue": "Had lunch"
+      },
+      {
+        "num": 64,
+        "clue": "Bergamot-flavored brew"
+      },
+      {
+        "num": 66,
+        "clue": "Text reply to a funny meme"
+      },
+      {
+        "num": 67,
+        "clue": "Run of wins"
+      },
+      {
+        "num": 68,
+        "clue": "Direction of the sunrise"
+      },
+      {
+        "num": 69,
+        "clue": "Secret agent"
+      },
+      {
+        "num": 70,
+        "clue": "Groups of deputies in old westerns"
+      },
+      {
+        "num": 71,
+        "clue": "Chips put in before a poker hand"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Courteous"
+      },
+      {
+        "num": 2,
+        "clue": "Dodged"
+      },
+      {
+        "num": 3,
+        "clue": "Arizona town known for red rocks"
+      },
+      {
+        "num": 4,
+        "clue": "Attempt"
+      },
+      {
+        "num": 5,
+        "clue": "Knock a drink onto the floor"
+      },
+      {
+        "num": 6,
+        "clue": "iPad, for one"
+      },
+      {
+        "num": 7,
+        "clue": "Dollar bills"
+      },
+      {
+        "num": 8,
+        "clue": "\"Please, sir, I want some ___\" (\"Oliver Twist\" line)"
+      },
+      {
+        "num": 9,
+        "clue": "Short golf strokes"
+      },
+      {
+        "num": 10,
+        "clue": "Pig's pen"
+      },
+      {
+        "num": 11,
+        "clue": "Denver's state"
+      },
+      {
+        "num": 12,
+        "clue": "Common, as tastes"
+      },
+      {
+        "num": 13,
+        "clue": "In a stately way"
+      },
+      {
+        "num": 18,
+        "clue": "Science class room"
+      },
+      {
+        "num": 22,
+        "clue": "\"It's freezing!\""
+      },
+      {
+        "num": 24,
+        "clue": "Run ___ (go wild)"
+      },
+      {
+        "num": 26,
+        "clue": "Legally an adult"
+      },
+      {
+        "num": 29,
+        "clue": "Twilight heroine Swan"
+      },
+      {
+        "num": 30,
+        "clue": "\"The Greatest\" of boxing"
+      },
+      {
+        "num": 33,
+        "clue": "\"John Wick\" star Reeves"
+      },
+      {
+        "num": 34,
+        "clue": "Stitch"
+      },
+      {
+        "num": 36,
+        "clue": "Long-running late-night sketch show, for short"
+      },
+      {
+        "num": 38,
+        "clue": "Wedge that keeps an entrance open"
+      },
+      {
+        "num": 39,
+        "clue": "Foolishly"
+      },
+      {
+        "num": 40,
+        "clue": "Parking area"
+      },
+      {
+        "num": 41,
+        "clue": "Rip"
+      },
+      {
+        "num": 42,
+        "clue": "Ceremonial routines"
+      },
+      {
+        "num": 46,
+        "clue": "Month after Mar."
+      },
+      {
+        "num": 48,
+        "clue": "Bob Marley's music"
+      },
+      {
+        "num": 50,
+        "clue": "Loose, flowing robe"
+      },
+      {
+        "num": 51,
+        "clue": "Most frosty"
+      },
+      {
+        "num": 52,
+        "clue": "Candidates' face-off"
+      },
+      {
+        "num": 54,
+        "clue": "Student of Socrates"
+      },
+      {
+        "num": 56,
+        "clue": "Gloomy darknesses"
+      },
+      {
+        "num": 57,
+        "clue": "Spelling contest"
+      },
+      {
+        "num": 60,
+        "clue": "Makes mistakes"
+      },
+      {
+        "num": 61,
+        "clue": "Pub pints"
+      },
+      {
+        "num": 64,
+        "clue": "Sixth sense, briefly"
+      },
+      {
+        "num": 65,
+        "clue": "Vote in favor"
+      }
+    ]
+  },
+  "theme": "Words and phrases that begin with a royal or noble title",
+  "publishedAt": "2026-12-28T20:10:49.630Z"
+}
