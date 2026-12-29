@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-30-midi",
+  "date": "2026-12-30",
+  "kind": "midi",
+  "series": "claude",
+  "title": "After-Party",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    "...#.....",
+    "###...###",
+    ".....#...",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:/YLicT1OQmoeLAdD7ncNjGmOfTvPDyC4w3x3I5TBpm3CjJFy7ZbeT+jrrThg9V+HYiYAF4/EoaNHT896JzVQkdHhwBMwNuUxJbNPVln5qZb9",
+  "checksum": "ca5b2101",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Capable"
+      },
+      {
+        "num": 5,
+        "clue": "Automated accounts on social media"
+      },
+      {
+        "num": 9,
+        "clue": "Shapeless mass"
+      },
+      {
+        "num": 10,
+        "clue": "Wiggly bit of fishing tackle"
+      },
+      {
+        "num": 11,
+        "clue": "Tapioca-pearl drink that ends with a genteel afternoon gathering"
+      },
+      {
+        "num": 13,
+        "clue": "\"Absolutely!\""
+      },
+      {
+        "num": 14,
+        "clue": "Valuable quality"
+      },
+      {
+        "num": 15,
+        "clue": "Desktops, briefly"
+      },
+      {
+        "num": 16,
+        "clue": "Lamp dweller who grants wishes"
+      },
+      {
+        "num": 19,
+        "clue": "Joke around"
+      },
+      {
+        "num": 22,
+        "clue": "Drought-ending ritual that finishes with a prom, perhaps?"
+      },
+      {
+        "num": 24,
+        "clue": "Bit of land in the sea"
+      },
+      {
+        "num": 25,
+        "clue": "Gas in glowing signs"
+      },
+      {
+        "num": 26,
+        "clue": "Colors, as hair"
+      },
+      {
+        "num": 27,
+        "clue": "Campsite shelter"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "\"Dear ___\" (advice column)"
+      },
+      {
+        "num": 2,
+        "clue": "Down in the dumps"
+      },
+      {
+        "num": 3,
+        "clue": "High, soft tennis shots"
+      },
+      {
+        "num": 4,
+        "clue": "Recede, as the tide"
+      },
+      {
+        "num": 5,
+        "clue": "Say grace over"
+      },
+      {
+        "num": 6,
+        "clue": "Three per half-inning"
+      },
+      {
+        "num": 7,
+        "clue": "Family ___"
+      },
+      {
+        "num": 8,
+        "clue": "Chair or stool"
+      },
+      {
+        "num": 12,
+        "clue": "Tied, as sneakers"
+      },
+      {
+        "num": 15,
+        "clue": "Evergreens with long needles"
+      },
+      {
+        "num": 16,
+        "clue": "Crossword framework"
+      },
+      {
+        "num": 17,
+        "clue": "Like a Monday puzzle, typically"
+      },
+      {
+        "num": 18,
+        "clue": "River through Cairo"
+      },
+      {
+        "num": 19,
+        "clue": "Joint above the shin"
+      },
+      {
+        "num": 20,
+        "clue": "App symbol on a phone screen"
+      },
+      {
+        "num": 21,
+        "clue": "Fender bender result"
+      },
+      {
+        "num": 23,
+        "clue": "Picnic crasher"
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a kind of party",
+  "publishedAt": "2026-12-29T20:24:39.651Z"
+}

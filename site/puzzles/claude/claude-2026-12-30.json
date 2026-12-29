@@ -1,0 +1,344 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-30",
+  "date": "2026-12-30",
+  "series": "claude",
+  "title": "The Party's Over",
+  "author": "Claude",
+  "note": "Hint: look at how the three longest answers end.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....#....#....",
+    ".....#....#....",
+    ".....#....#....",
+    "#............##",
+    "......##.......",
+    "....#....#.....",
+    "...#....#......",
+    "###.........###",
+    "......#....#...",
+    ".....#....#....",
+    ".......##......",
+    "##............#",
+    "....#....#.....",
+    "....#....#.....",
+    "....#....#....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:wsvcFkFC1XPy1Iam79a7eE/uUHkLHMMTbiQBhbJl2L8zsqKZTyNiGYjSOQ3BoYjSTr7PAKo2YzYcmyBJCvbLNJNKZUYeviJgrkI5K0DzuwLl9t4xA5rN19JXoFCsjfC/oOGoyhqjRLj1cYVoKzRoHLEvVyiVPdev0h5mK7xoBVdDCs/grroVcqBqzRmKXkdjffC8EjfDRSoEPEZs7QK2vNYaXXSeMrS3PQky382k2t0A6j8az3TZJphhz4lYkTgDaWB0nd2nsWuZYzpSLJEOX8D/ZCcpBavtOrv4j2VeU+44",
+  "checksum": "1b3c5020",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Palindromic title of respect"
+      },
+      {
+        "num": 6,
+        "clue": "Treble or bass symbol"
+      },
+      {
+        "num": 10,
+        "clue": "Captain obsessed with a white whale"
+      },
+      {
+        "num": 14,
+        "clue": "Excuse in a whodunit"
+      },
+      {
+        "num": 15,
+        "clue": "Flag down, as a cab"
+      },
+      {
+        "num": 16,
+        "clue": "Roman emperor said to have fiddled"
+      },
+      {
+        "num": 17,
+        "clue": "Albacore and bluefin"
+      },
+      {
+        "num": 18,
+        "clue": "Frozen waffle brand"
+      },
+      {
+        "num": 19,
+        "clue": "Indian conglomerate that owns Jaguar Land Rover"
+      },
+      {
+        "num": 20,
+        "clue": "Night-sky spectacle with a gift-giving party at the end"
+      },
+      {
+        "num": 23,
+        "clue": "Summer office newbie"
+      },
+      {
+        "num": 24,
+        "clue": "Picked up the check for"
+      },
+      {
+        "num": 27,
+        "clue": "\"Darn it!\""
+      },
+      {
+        "num": 28,
+        "clue": "Muscles under the shoulder blades, for short"
+      },
+      {
+        "num": 31,
+        "clue": "Mr. T's '80s TV squad, with \"The\""
+      },
+      {
+        "num": 32,
+        "clue": "Understand"
+      },
+      {
+        "num": 33,
+        "clue": "Stay out of sight"
+      },
+      {
+        "num": 34,
+        "clue": "Happenings"
+      },
+      {
+        "num": 35,
+        "clue": "Beater-wielding gadget that finishes with a get-acquainted social"
+      },
+      {
+        "num": 37,
+        "clue": "Wrap completely"
+      },
+      {
+        "num": 40,
+        "clue": "Dad"
+      },
+      {
+        "num": 41,
+        "clue": "Whistle blower on the field"
+      },
+      {
+        "num": 44,
+        "clue": "Sandy vacation spot"
+      },
+      {
+        "num": 45,
+        "clue": "U2 frontman"
+      },
+      {
+        "num": 46,
+        "clue": "Unit of heredity"
+      },
+      {
+        "num": 47,
+        "clue": "Take as true"
+      },
+      {
+        "num": 49,
+        "clue": "Comfort"
+      },
+      {
+        "num": 51,
+        "clue": "Heavy gym sphere capped off by a formal dance"
+      },
+      {
+        "num": 54,
+        "clue": "Big smile"
+      },
+      {
+        "num": 56,
+        "clue": "Alaskan city at the end of the Iditarod"
+      },
+      {
+        "num": 57,
+        "clue": "Goodbye, in Guadalajara"
+      },
+      {
+        "num": 59,
+        "clue": "Duck's home"
+      },
+      {
+        "num": 60,
+        "clue": "Give off"
+      },
+      {
+        "num": 61,
+        "clue": "Argentine soccer great Lionel"
+      },
+      {
+        "num": 62,
+        "clue": "Sonic the Hedgehog's company"
+      },
+      {
+        "num": 63,
+        "clue": "Capitol Hill members: Abbr."
+      },
+      {
+        "num": 64,
+        "clue": "Daisylike flower"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Yoga accessory"
+      },
+      {
+        "num": 2,
+        "clue": "Graduates of a women's college"
+      },
+      {
+        "num": 3,
+        "clue": "Small eating area"
+      },
+      {
+        "num": 4,
+        "clue": "Lets up"
+      },
+      {
+        "num": 5,
+        "clue": "Scrooge type"
+      },
+      {
+        "num": 6,
+        "clue": "One-named singer of \"Strong Enough\""
+      },
+      {
+        "num": 7,
+        "clue": "Falls behind"
+      },
+      {
+        "num": 8,
+        "clue": "Figure ___ (skating moves)"
+      },
+      {
+        "num": 9,
+        "clue": "Bowl over"
+      },
+      {
+        "num": 10,
+        "clue": "Animal with a long, sticky tongue"
+      },
+      {
+        "num": 11,
+        "clue": "Encourage"
+      },
+      {
+        "num": 12,
+        "clue": "Gallery display"
+      },
+      {
+        "num": 13,
+        "clue": "Feathery scarf"
+      },
+      {
+        "num": 21,
+        "clue": "Connected to the web"
+      },
+      {
+        "num": 22,
+        "clue": "Makes on a loom"
+      },
+      {
+        "num": 23,
+        "clue": "April 15 org."
+      },
+      {
+        "num": 25,
+        "clue": "Grab a bite"
+      },
+      {
+        "num": 26,
+        "clue": "Private Instagram messages, briefly"
+      },
+      {
+        "num": 29,
+        "clue": "Tack on"
+      },
+      {
+        "num": 30,
+        "clue": "Speed of a piece of music"
+      },
+      {
+        "num": 33,
+        "clue": "Worked (out), as details"
+      },
+      {
+        "num": 34,
+        "clue": "Uncover"
+      },
+      {
+        "num": 35,
+        "clue": "Spanish-style ranch house"
+      },
+      {
+        "num": 36,
+        "clue": "Charged particle"
+      },
+      {
+        "num": 37,
+        "clue": "Low point"
+      },
+      {
+        "num": 38,
+        "clue": "Born, on a wedding announcement"
+      },
+      {
+        "num": 39,
+        "clue": "Soothing"
+      },
+      {
+        "num": 41,
+        "clue": "Pragmatic sort"
+      },
+      {
+        "num": 42,
+        "clue": "Fence in"
+      },
+      {
+        "num": 43,
+        "clue": "Service charge"
+      },
+      {
+        "num": 45,
+        "clue": "Turn into"
+      },
+      {
+        "num": 46,
+        "clue": "Forest clearings"
+      },
+      {
+        "num": 48,
+        "clue": "Grapes grow on them"
+      },
+      {
+        "num": 50,
+        "clue": "44th U.S. president"
+      },
+      {
+        "num": 52,
+        "clue": "\"Sign me up!\""
+      },
+      {
+        "num": 53,
+        "clue": "Basketball hoop attachments"
+      },
+      {
+        "num": 54,
+        "clue": "Dashboard navigator, for short"
+      },
+      {
+        "num": 55,
+        "clue": "Fish eggs"
+      },
+      {
+        "num": 58,
+        "clue": "Honorific for a knight"
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a kind of party",
+  "publishedAt": "2026-12-29T20:24:39.779Z"
+}

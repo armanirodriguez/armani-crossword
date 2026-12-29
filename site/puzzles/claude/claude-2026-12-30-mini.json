@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-30-mini",
+  "date": "2026-12-30",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Party Favor",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:4OeSguqMvuvOJ7daRkcJA/f8VnfgcD9SpQ==",
+  "checksum": "a3e862a0",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Dogs and cats, e.g."
+      },
+      {
+        "num": 5,
+        "clue": "Mermaid who wants to be \"part of your world\""
+      },
+      {
+        "num": 7,
+        "clue": "Long for (and look what's at the end: an all-night party!)"
+      },
+      {
+        "num": 8,
+        "clue": "Peninsula home to Seoul"
+      },
+      {
+        "num": 9,
+        "clue": "South African currency"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Group of wolves"
+      },
+      {
+        "num": 2,
+        "clue": "Typo, e.g."
+      },
+      {
+        "num": 3,
+        "clue": "Pageant winner's crown"
+      },
+      {
+        "num": 4,
+        "clue": "Number of days in a week"
+      },
+      {
+        "num": 6,
+        "clue": "Be in first place"
+      }
+    ]
+  },
+  "theme": "Words and phrases that end with a kind of party",
+  "publishedAt": "2026-12-29T20:24:39.527Z"
+}
