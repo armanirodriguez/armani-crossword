@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-31-midi",
+  "date": "2026-12-31",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Snap, Crackle...",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "...##....",
+    "....#....",
+    ".........",
+    "#....#...",
+    "###...###",
+    "...#....#",
+    ".........",
+    "....#....",
+    "....##..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:1PEEb+nw9tLvlTSApiOhnG/whTH1TgcGQFPiSmcdPkl+o8Tp1V8tjKt19LWRwsyhhmtaMEArPtJLra9pNE58F+IwTb4rO1gyjoo6k8SM6XFi",
+  "checksum": "a0e68895",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Golf org."
+      },
+      {
+        "num": 4,
+        "clue": "Key, e.g."
+      },
+      {
+        "num": 8,
+        "clue": "Kit component"
+      },
+      {
+        "num": 10,
+        "clue": "Two-part"
+      },
+      {
+        "num": 11,
+        "clue": "They pop over the city at midnight"
+      },
+      {
+        "num": 13,
+        "clue": "Subject with proofs"
+      },
+      {
+        "num": 14,
+        "clue": "Cover charge, e.g."
+      },
+      {
+        "num": 15,
+        "clue": "Aegean or Caribbean"
+      },
+      {
+        "num": 17,
+        "clue": "\"The Greatest\" boxer"
+      },
+      {
+        "num": 20,
+        "clue": "Old flames"
+      },
+      {
+        "num": 23,
+        "clue": "Something to chew and pop"
+      },
+      {
+        "num": 26,
+        "clue": "Store with flat-pack furniture"
+      },
+      {
+        "num": 27,
+        "clue": "Barbie, for one"
+      },
+      {
+        "num": 28,
+        "clue": "Message by phone"
+      },
+      {
+        "num": 29,
+        "clue": "Hoagie"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Common attachment type"
+      },
+      {
+        "num": 2,
+        "clue": "Bleak"
+      },
+      {
+        "num": 3,
+        "clue": "Distinctive vibe"
+      },
+      {
+        "num": 4,
+        "clue": "Wedding words"
+      },
+      {
+        "num": 5,
+        "clue": "Ride the waves"
+      },
+      {
+        "num": 6,
+        "clue": "Tahoe or Erie"
+      },
+      {
+        "num": 7,
+        "clue": "Otherwise"
+      },
+      {
+        "num": 9,
+        "clue": "Queens team"
+      },
+      {
+        "num": 12,
+        "clue": "Ferris ___"
+      },
+      {
+        "num": 16,
+        "clue": "Let go"
+      },
+      {
+        "num": 17,
+        "clue": "Somewhat"
+      },
+      {
+        "num": 18,
+        "clue": "Skywalker of a galaxy far, far away"
+      },
+      {
+        "num": 19,
+        "clue": "Mountain goat"
+      },
+      {
+        "num": 21,
+        "clue": "Big heads?"
+      },
+      {
+        "num": 22,
+        "clue": "\"Star Trek\" helmsman"
+      },
+      {
+        "num": 24,
+        "clue": "Cave dweller"
+      },
+      {
+        "num": 25,
+        "clue": "Yankees' org."
+      }
+    ]
+  },
+  "theme": "Things that pop",
+  "publishedAt": "2026-12-30T20:11:19.407Z"
+}

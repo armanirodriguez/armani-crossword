@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-31",
+  "date": "2026-12-31",
+  "series": "claude",
+  "title": "Ready to Pop",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....#.....#...",
+    ".....#.....#...",
+    "...........#...",
+    "...#.....##....",
+    "###....#.......",
+    "....##......###",
+    "....#...#......",
+    "...............",
+    "......#...#....",
+    "###......##....",
+    ".......#....###",
+    "....##.....#...",
+    "...#...........",
+    "...#.....#.....",
+    "...#.....#....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:El5VfScsMmPaWR4QfDdG6p3YO0/LZE18/joZy5xxZAM9dui9pYojevIo1Wg8oAzaXIT7d0s6U1rk1YtT35aYnzHhDGR5bP49MkokNpO+ziXT/uEtexqhu8e7Ex1SGvQW9+Kk9uV7onpjfdnZGpiGPZVRLe5bjvUY1j56tjoOifc39jjSKAidMIcWjy+QcvHompdMiEcB+/0SpHyPqVEH8hkXJcsfy9l+XoZS68g51QbvyEqK3iqKYk9ffnmyfyeeV4HFMQZaZB+ue96gEfPVQ4ukxurj9vuZE9+ogvKGh94Y",
+  "checksum": "62ddff8f",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Lukewarm, as a reception"
+      },
+      {
+        "num": 6,
+        "clue": "Single-masted sailboat"
+      },
+      {
+        "num": 11,
+        "clue": "Uncle ___"
+      },
+      {
+        "num": 14,
+        "clue": "Big concert venue"
+      },
+      {
+        "num": 15,
+        "clue": "Subject under discussion"
+      },
+      {
+        "num": 16,
+        "clue": "\"If you ask me,\" in a text"
+      },
+      {
+        "num": 17,
+        "clue": "They pop when the heat is on"
+      },
+      {
+        "num": 19,
+        "clue": "Chill in the air"
+      },
+      {
+        "num": 20,
+        "clue": "Click of disapproval"
+      },
+      {
+        "num": 21,
+        "clue": "Line up"
+      },
+      {
+        "num": 22,
+        "clue": "Wise elder"
+      },
+      {
+        "num": 23,
+        "clue": "Stepped (on)"
+      },
+      {
+        "num": 24,
+        "clue": "Perfect societies that don't exist"
+      },
+      {
+        "num": 27,
+        "clue": "Like bucks and bulls"
+      },
+      {
+        "num": 30,
+        "clue": "Adulterated"
+      },
+      {
+        "num": 32,
+        "clue": "Where the Gobi is"
+      },
+      {
+        "num": 33,
+        "clue": "Genetic code carrier"
+      },
+      {
+        "num": 34,
+        "clue": "Win back, as losses"
+      },
+      {
+        "num": 38,
+        "clue": "One may be popped as the ball drops tonight"
+      },
+      {
+        "num": 41,
+        "clue": "Pulpit talk"
+      },
+      {
+        "num": 42,
+        "clue": "Yoko ___"
+      },
+      {
+        "num": 43,
+        "clue": "Sicily's smoking peak"
+      },
+      {
+        "num": 44,
+        "clue": "Where vows are exchanged"
+      },
+      {
+        "num": 46,
+        "clue": "Crowd noise after a touchdown"
+      },
+      {
+        "num": 47,
+        "clue": "Frontier pioneer"
+      },
+      {
+        "num": 50,
+        "clue": "Slippery swimmers"
+      },
+      {
+        "num": 53,
+        "clue": "Genealogist's chart"
+      },
+      {
+        "num": 54,
+        "clue": "Pause in a sentence"
+      },
+      {
+        "num": 56,
+        "clue": "Sixth sense, briefly"
+      },
+      {
+        "num": 59,
+        "clue": "Influential connections"
+      },
+      {
+        "num": 60,
+        "clue": "Kids blow them, then watch them pop"
+      },
+      {
+        "num": 63,
+        "clue": "Petty quibble"
+      },
+      {
+        "num": 64,
+        "clue": "Declare void"
+      },
+      {
+        "num": 65,
+        "clue": "Lets up"
+      },
+      {
+        "num": 66,
+        "clue": "It may be hidden under a doormat"
+      },
+      {
+        "num": 67,
+        "clue": "Honking flock"
+      },
+      {
+        "num": 68,
+        "clue": "Minimum"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Diplomat's asset"
+      },
+      {
+        "num": 2,
+        "clue": "Cupid's Greek counterpart"
+      },
+      {
+        "num": 3,
+        "clue": "Job bonus"
+      },
+      {
+        "num": 4,
+        "clue": "Stop on the road?"
+      },
+      {
+        "num": 5,
+        "clue": "Senegal's capital"
+      },
+      {
+        "num": 6,
+        "clue": "Walking briskly"
+      },
+      {
+        "num": 7,
+        "clue": "Yearn (for)"
+      },
+      {
+        "num": 8,
+        "clue": "Share one's feelings"
+      },
+      {
+        "num": 9,
+        "clue": "Painting medium"
+      },
+      {
+        "num": 10,
+        "clue": "Laptops and desktops, for short"
+      },
+      {
+        "num": 11,
+        "clue": "Mount of Moses"
+      },
+      {
+        "num": 12,
+        "clue": "Female friend, in Spanish"
+      },
+      {
+        "num": 13,
+        "clue": "Sulks"
+      },
+      {
+        "num": 18,
+        "clue": "\"Mr. Blue Sky\" band"
+      },
+      {
+        "num": 22,
+        "clue": "Ghostly figures"
+      },
+      {
+        "num": 23,
+        "clue": "Fellow player"
+      },
+      {
+        "num": 25,
+        "clue": "Engine booster"
+      },
+      {
+        "num": 26,
+        "clue": "Black-and-white treat"
+      },
+      {
+        "num": 27,
+        "clue": "Some Apple computers"
+      },
+      {
+        "num": 28,
+        "clue": "Arthur of tennis"
+      },
+      {
+        "num": 29,
+        "clue": "Pants-on-fire type"
+      },
+      {
+        "num": 31,
+        "clue": "Lord's estate"
+      },
+      {
+        "num": 33,
+        "clue": "\"Inferno\" poet"
+      },
+      {
+        "num": 35,
+        "clue": "Palindromic name"
+      },
+      {
+        "num": 36,
+        "clue": "Forearm bone"
+      },
+      {
+        "num": 37,
+        "clue": "Bartlett, for one"
+      },
+      {
+        "num": 39,
+        "clue": "Survey"
+      },
+      {
+        "num": 40,
+        "clue": "Outfit"
+      },
+      {
+        "num": 45,
+        "clue": "Known by few"
+      },
+      {
+        "num": 47,
+        "clue": "Fuss, informally"
+      },
+      {
+        "num": 48,
+        "clue": "Bert's buddy"
+      },
+      {
+        "num": 49,
+        "clue": "Irritable"
+      },
+      {
+        "num": 51,
+        "clue": "Big bird down under"
+      },
+      {
+        "num": 52,
+        "clue": "Record company"
+      },
+      {
+        "num": 55,
+        "clue": "Composer's work"
+      },
+      {
+        "num": 56,
+        "clue": "\"Frozen\" queen"
+      },
+      {
+        "num": 57,
+        "clue": "Dates"
+      },
+      {
+        "num": 58,
+        "clue": "\"Hey, over here!\""
+      },
+      {
+        "num": 60,
+        "clue": "Droop"
+      },
+      {
+        "num": 61,
+        "clue": "Last number before \"Happy New Year!\""
+      },
+      {
+        "num": 62,
+        "clue": "Sweetie, in slang"
+      }
+    ]
+  },
+  "theme": "Things that pop",
+  "publishedAt": "2026-12-30T20:11:19.538Z"
+}

@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2026-12-31-mini",
+  "date": "2026-12-31",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Pop-Up",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "#....",
+    ".....",
+    ".....",
+    ".....",
+    "....#"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:U+PdntB+koT9uUMnez3Z4Krh1smrdIfzpg==",
+  "checksum": "913dd60c",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Freebies at an event"
+      },
+      {
+        "num": 5,
+        "clue": "Heart chambers"
+      },
+      {
+        "num": 6,
+        "clue": "It pops up at breakfast (or gets raised at midnight)"
+      },
+      {
+        "num": 7,
+        "clue": "Championship"
+      },
+      {
+        "num": 8,
+        "clue": "Yearn (for)"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Unflappable"
+      },
+      {
+        "num": 2,
+        "clue": "Fury"
+      },
+      {
+        "num": 3,
+        "clue": "Grocery store lane"
+      },
+      {
+        "num": 4,
+        "clue": "Airport boarding spot"
+      },
+      {
+        "num": 5,
+        "clue": "\"___ boy!\""
+      }
+    ]
+  },
+  "theme": "Things that pop",
+  "publishedAt": "2026-12-30T20:11:19.280Z"
+}
