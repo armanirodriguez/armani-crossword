@@ -1,0 +1,155 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2027-01-01-midi",
+  "date": "2027-01-01",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Bowl Season",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "...###...",
+    "....#....",
+    "....#....",
+    ".........",
+    "###...###",
+    ".........",
+    "....#....",
+    "....#....",
+    "...###..."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:n1Da610vbDzQ8T70pqZHyCTCeKoUBytjQEKe8p4DLQN/21Rj8MmfPt3ZjwPcZqBJy7s6p6gkpsQIKPghoHEHYSBgpts4nBQ7OAJxRlffZX0v",
+  "checksum": "d441d7ef",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Furry alien of '80s TV"
+      },
+      {
+        "num": 4,
+        "clue": "Dissertation reward, briefly"
+      },
+      {
+        "num": 7,
+        "clue": "Scrabble piece"
+      },
+      {
+        "num": 9,
+        "clue": "Princess with famous buns"
+      },
+      {
+        "num": 10,
+        "clue": "Average"
+      },
+      {
+        "num": 11,
+        "clue": "Fine ___"
+      },
+      {
+        "num": 12,
+        "clue": "Buzz after a bag of candy"
+      },
+      {
+        "num": 14,
+        "clue": "\"Who, me?\" to Miss Piggy"
+      },
+      {
+        "num": 15,
+        "clue": "Fragrant flavoring in Turkish delight"
+      },
+      {
+        "num": 21,
+        "clue": "Subject of a teen's poster"
+      },
+      {
+        "num": 22,
+        "clue": "Canvas carryall"
+      },
+      {
+        "num": 23,
+        "clue": "Insta posts"
+      },
+      {
+        "num": 24,
+        "clue": "Phoenix squad"
+      },
+      {
+        "num": 25,
+        "clue": "Cry of fright"
+      },
+      {
+        "num": 26,
+        "clue": "Snitch"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Cash dispensers, briefly"
+      },
+      {
+        "num": 2,
+        "clue": "In ___ of"
+      },
+      {
+        "num": 3,
+        "clue": "Yellow thing tossed by a ref"
+      },
+      {
+        "num": 4,
+        "clue": "Machu Picchu's land"
+      },
+      {
+        "num": 5,
+        "clue": "Chart-toppers"
+      },
+      {
+        "num": 6,
+        "clue": "Pinch, as of salt"
+      },
+      {
+        "num": 8,
+        "clue": "Glossy paints"
+      },
+      {
+        "num": 9,
+        "clue": "Rodeo ropes"
+      },
+      {
+        "num": 13,
+        "clue": "Theater seating line"
+      },
+      {
+        "num": 15,
+        "clue": "Ready to eat, as a banana"
+      },
+      {
+        "num": 16,
+        "clue": "Garfield's canine pal"
+      },
+      {
+        "num": 17,
+        "clue": "Laundry item that vanishes"
+      },
+      {
+        "num": 18,
+        "clue": "Band's road trip"
+      },
+      {
+        "num": 19,
+        "clue": "Sicilian smoker"
+      },
+      {
+        "num": 20,
+        "clue": "Remainder"
+      }
+    ]
+  },
+  "theme": "Words and phrases that begin with the name of a college football bowl game",
+  "publishedAt": "2026-12-31T20:12:17.381Z"
+}

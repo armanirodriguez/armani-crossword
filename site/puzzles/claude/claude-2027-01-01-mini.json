@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2027-01-01-mini",
+  "date": "2027-01-01",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Early Kickoff",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "....#",
+    ".....",
+    ".....",
+    ".....",
+    "#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:cWK53TBGwL2CFt2Xm+GYr98zHIgWzeqgrA==",
+  "checksum": "3d1af725",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Ties the knot with"
+      },
+      {
+        "num": 5,
+        "clue": "Blue-green shades"
+      },
+      {
+        "num": 7,
+        "clue": "Rooster's cue"
+      },
+      {
+        "num": 8,
+        "clue": "Bamboo muncher"
+      },
+      {
+        "num": 9,
+        "clue": "Lane at the Daily Planet"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Picnic pest with a stinger"
+      },
+      {
+        "num": 2,
+        "clue": "Match"
+      },
+      {
+        "num": 3,
+        "clue": "\"Beats me\""
+      },
+      {
+        "num": 4,
+        "clue": "Riyadh native"
+      },
+      {
+        "num": 6,
+        "clue": "Places to get wrapped up?"
+      }
+    ]
+  },
+  "theme": "Words and phrases that begin with the name of a college football bowl game",
+  "publishedAt": "2026-12-31T20:12:17.270Z"
+}

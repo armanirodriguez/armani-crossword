@@ -1,0 +1,352 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2027-01-01",
+  "date": "2027-01-01",
+  "series": "claude",
+  "title": "Bowled Over",
+  "author": "Claude",
+  "note": "Kickoff hint: look at how the three longest answers begin.",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    "......#...#....",
+    "......#...#....",
+    "......#...#....",
+    "###........#...",
+    "...#.....#.....",
+    ".....#...#...##",
+    "........#......",
+    "....#.....#....",
+    "......#........",
+    "##...#...#.....",
+    ".....#.....#...",
+    "...#........###",
+    "....#...#......",
+    "....#...#......",
+    "....#...#......"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:8j+WDYZHFG0x7lxHMBaqB7C52ofI813n09slA3TdWIdm9CF2MgHYzsCjokYJJbLdZzrqxZ2ArBT2Ex4FK7c8sQxj+tUSq6OVOAXBTuzFz8n3QwZnnW2wBkqrX3kwYMtXXcB3mLlx/Fe50v23hChSR7dzJWePsVp3J1p7IduEaz9/UkYqCQE72+7Ue2oTS2JHMatpqaQkenWEoT6/C/ZSVeoEuy2hd/A3VZV4HMCk7pnKgZ7fWuP/SCX6m/x5jLCzAPMfOB1M5l0qciex8RkgYNnJPo1XWFpDqIWM2QUj8fQQ",
+  "checksum": "99b6fecf",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Floored, so to speak"
+      },
+      {
+        "num": 7,
+        "clue": "\"Come again?\""
+      },
+      {
+        "num": 10,
+        "clue": "Old man, affectionately"
+      },
+      {
+        "num": 14,
+        "clue": "Down that usually means a punt"
+      },
+      {
+        "num": 15,
+        "clue": "\"___ is the loneliest number\""
+      },
+      {
+        "num": 16,
+        "clue": "Zwei follower"
+      },
+      {
+        "num": 17,
+        "clue": "Teeter's playground partner"
+      },
+      {
+        "num": 18,
+        "clue": "Side away from the wind"
+      },
+      {
+        "num": 19,
+        "clue": "Barbershop request"
+      },
+      {
+        "num": 20,
+        "clue": "Things a server might rattle off"
+      },
+      {
+        "num": 23,
+        "clue": "Badger"
+      },
+      {
+        "num": 24,
+        "clue": "Business card abbr."
+      },
+      {
+        "num": 27,
+        "clue": "Coin-toss call"
+      },
+      {
+        "num": 28,
+        "clue": "Two under par"
+      },
+      {
+        "num": 30,
+        "clue": "Year-end hope at work"
+      },
+      {
+        "num": 32,
+        "clue": "For example"
+      },
+      {
+        "num": 33,
+        "clue": "Exist"
+      },
+      {
+        "num": 34,
+        "clue": "Suave sophistication"
+      },
+      {
+        "num": 36,
+        "clue": "Kind of horse found in malware?"
+      },
+      {
+        "num": 39,
+        "clue": "Wineglass part"
+      },
+      {
+        "num": 40,
+        "clue": "Model S maker"
+      },
+      {
+        "num": 42,
+        "clue": "Backless slipper"
+      },
+      {
+        "num": 43,
+        "clue": "Hedge material"
+      },
+      {
+        "num": 45,
+        "clue": "Studs on old boot soles"
+      },
+      {
+        "num": 47,
+        "clue": "Earl Grey, e.g."
+      },
+      {
+        "num": 48,
+        "clue": "Playing hard to get"
+      },
+      {
+        "num": 49,
+        "clue": "Royal racecourse in England"
+      },
+      {
+        "num": 50,
+        "clue": "Pastoral paradise"
+      },
+      {
+        "num": 52,
+        "clue": "October birthstones"
+      },
+      {
+        "num": 54,
+        "clue": "Saucer riders, for short"
+      },
+      {
+        "num": 55,
+        "clue": "Barbecue seasoning"
+      },
+      {
+        "num": 56,
+        "clue": "Beads of dew"
+      },
+      {
+        "num": 59,
+        "clue": "Mind"
+      },
+      {
+        "num": 61,
+        "clue": "Hit the slopes"
+      },
+      {
+        "num": 62,
+        "clue": "Loud summer buzzer"
+      },
+      {
+        "num": 66,
+        "clue": "Simba's mate"
+      },
+      {
+        "num": 67,
+        "clue": "Rouge or blanc, in Bordeaux"
+      },
+      {
+        "num": 68,
+        "clue": "All better"
+      },
+      {
+        "num": 69,
+        "clue": "What some worms spin"
+      },
+      {
+        "num": 70,
+        "clue": "Cribbage marker"
+      },
+      {
+        "num": 71,
+        "clue": "Trip to the post office, say"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Toward the stern"
+      },
+      {
+        "num": 2,
+        "clue": "Slime"
+      },
+      {
+        "num": 3,
+        "clue": "Quarterback's bark"
+      },
+      {
+        "num": 4,
+        "clue": "Liberal ___"
+      },
+      {
+        "num": 5,
+        "clue": "Curry or King"
+      },
+      {
+        "num": 6,
+        "clue": "Shot from beyond the arc"
+      },
+      {
+        "num": 7,
+        "clue": "December's mall crawl"
+      },
+      {
+        "num": 8,
+        "clue": "On edge"
+      },
+      {
+        "num": 9,
+        "clue": "Cad"
+      },
+      {
+        "num": 10,
+        "clue": "Common email attachment, briefly"
+      },
+      {
+        "num": 11,
+        "clue": "Breakfast pour"
+      },
+      {
+        "num": 12,
+        "clue": "Push on a bike"
+      },
+      {
+        "num": 13,
+        "clue": "Castle threat"
+      },
+      {
+        "num": 21,
+        "clue": "Rigid social class"
+      },
+      {
+        "num": 22,
+        "clue": "Brown quickly"
+      },
+      {
+        "num": 24,
+        "clue": "Roof support"
+      },
+      {
+        "num": 25,
+        "clue": "Third rock from the sun"
+      },
+      {
+        "num": 26,
+        "clue": "Philadelphia's cracked icon"
+      },
+      {
+        "num": 29,
+        "clue": "Kitchen wafts"
+      },
+      {
+        "num": 31,
+        "clue": "Brewer ___ Adams"
+      },
+      {
+        "num": 35,
+        "clue": "\"___ a Wonderful Life\""
+      },
+      {
+        "num": 36,
+        "clue": "Bar bill"
+      },
+      {
+        "num": 37,
+        "clue": "Dole out"
+      },
+      {
+        "num": 38,
+        "clue": "Fits inside, like measuring cups"
+      },
+      {
+        "num": 41,
+        "clue": "True-blue"
+      },
+      {
+        "num": 44,
+        "clue": "Like a cue ball"
+      },
+      {
+        "num": 46,
+        "clue": "Meaner"
+      },
+      {
+        "num": 48,
+        "clue": "Browser file"
+      },
+      {
+        "num": 50,
+        "clue": "Golf bag set"
+      },
+      {
+        "num": 51,
+        "clue": "Burj Khalifa's city"
+      },
+      {
+        "num": 53,
+        "clue": "Tres ___ cake"
+      },
+      {
+        "num": 57,
+        "clue": "Respond, on an invite"
+      },
+      {
+        "num": 58,
+        "clue": "Battle souvenir"
+      },
+      {
+        "num": 60,
+        "clue": "Chatter"
+      },
+      {
+        "num": 63,
+        "clue": "___ mode"
+      },
+      {
+        "num": 64,
+        "clue": "Lion's lair"
+      },
+      {
+        "num": 65,
+        "clue": "Tack on"
+      }
+    ]
+  },
+  "theme": "Words and phrases that begin with the name of a college football bowl game",
+  "publishedAt": "2026-12-31T20:12:17.500Z"
+}
