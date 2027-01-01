@@ -1,0 +1,360 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2027-01-02",
+  "date": "2027-01-02",
+  "series": "claude",
+  "title": "Blinded by Science",
+  "author": "Claude",
+  "note": "",
+  "width": 15,
+  "height": 15,
+  "layout": [
+    ".....#....#....",
+    ".....#....#....",
+    ".....#....#....",
+    "##............#",
+    "......##...#...",
+    "....#....#.....",
+    "...#....#......",
+    "###.........###",
+    "......#....#...",
+    ".....#....#....",
+    "...#...##......",
+    "#............##",
+    "....#....#.....",
+    "....#....#.....",
+    "....#....#....."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:5J9FWgmEIKrj7pxQuySvJZjRRhohvN5mOMFig5tw9pW/l1gvD2uk/q4tBbc8lAd30wQQgeFKXueoYoJrNMm9N7Ushb8CGpQsPhRIQE73fJD9h04J41LzNchptrM3BLi5j+ErqkF/soCDj7zKE7BJ5OxExU2NKC+8e13pJlIB6hMYl9TOvsLgrUYOjKfRuXr+FQtA95Xrh4Zzm8J3SzlJuJ+7LWk3yQ7d4lpI2OFtu0Fr6nXxiJD8IAoyoa3LDGNYs9tqQlo5mUyDNR+7RLcK6bDWWAGpolmmIoxgNJZOCFDP",
+  "checksum": "9b6e409b",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Tick relatives"
+      },
+      {
+        "num": 6,
+        "clue": "What's more"
+      },
+      {
+        "num": 10,
+        "clue": "Flow that may bury a town"
+      },
+      {
+        "num": 14,
+        "clue": "In pieces"
+      },
+      {
+        "num": 15,
+        "clue": "Stitch's human companion"
+      },
+      {
+        "num": 16,
+        "clue": "Level"
+      },
+      {
+        "num": 17,
+        "clue": "Backbend in a yoga class"
+      },
+      {
+        "num": 18,
+        "clue": "Gloom's rhyming partner"
+      },
+      {
+        "num": 19,
+        "clue": "Blow off steam"
+      },
+      {
+        "num": 20,
+        "clue": "Moment a simmering temper finally gives way"
+      },
+      {
+        "num": 23,
+        "clue": "Beehive or bob"
+      },
+      {
+        "num": 25,
+        "clue": "Sigh of relief"
+      },
+      {
+        "num": 26,
+        "clue": "Fellow"
+      },
+      {
+        "num": 28,
+        "clue": "Holds the deed to"
+      },
+      {
+        "num": 29,
+        "clue": "Sultanate whose capital is Muscat"
+      },
+      {
+        "num": 32,
+        "clue": "One of the five W's"
+      },
+      {
+        "num": 34,
+        "clue": "Tent anchor"
+      },
+      {
+        "num": 35,
+        "clue": "Related"
+      },
+      {
+        "num": 36,
+        "clue": "Dull rocks with dazzling insides"
+      },
+      {
+        "num": 37,
+        "clue": "Money pit, so to speak"
+      },
+      {
+        "num": 39,
+        "clue": "Deep blue"
+      },
+      {
+        "num": 42,
+        "clue": "Calm before the storm, maybe"
+      },
+      {
+        "num": 43,
+        "clue": "Bed that folds"
+      },
+      {
+        "num": 46,
+        "clue": "Unravels at the edges"
+      },
+      {
+        "num": 47,
+        "clue": "Highlight ___"
+      },
+      {
+        "num": 48,
+        "clue": "Morse, for one"
+      },
+      {
+        "num": 49,
+        "clue": "It's pulled in a shell"
+      },
+      {
+        "num": 50,
+        "clue": "Saison chaude"
+      },
+      {
+        "num": 52,
+        "clue": "Nation on Lake Victoria"
+      },
+      {
+        "num": 54,
+        "clue": "Enough support to keep a movement going on its own"
+      },
+      {
+        "num": 58,
+        "clue": "Extended family"
+      },
+      {
+        "num": 59,
+        "clue": "Body of legend"
+      },
+      {
+        "num": 60,
+        "clue": "Cram"
+      },
+      {
+        "num": 63,
+        "clue": "Quick kiss"
+      },
+      {
+        "num": 64,
+        "clue": "Day after Mon."
+      },
+      {
+        "num": 65,
+        "clue": "Fudd who hunts wabbits"
+      },
+      {
+        "num": 66,
+        "clue": "Inquires"
+      },
+      {
+        "num": 67,
+        "clue": "Places for mud masks"
+      },
+      {
+        "num": 68,
+        "clue": "Run-down"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Big ___ (fast-food order)"
+      },
+      {
+        "num": 2,
+        "clue": "Debut on the NYSE"
+      },
+      {
+        "num": 3,
+        "clue": "Jumping between browser windows, in a way"
+      },
+      {
+        "num": 4,
+        "clue": "Fielding stats no one wants"
+      },
+      {
+        "num": 5,
+        "clue": "Buttoned-up"
+      },
+      {
+        "num": 6,
+        "clue": "German discount grocer"
+      },
+      {
+        "num": 7,
+        "clue": "Member of a pride"
+      },
+      {
+        "num": 8,
+        "clue": "\"Just Do It,\" for one"
+      },
+      {
+        "num": 9,
+        "clue": "Pizzazz"
+      },
+      {
+        "num": 10,
+        "clue": "Strauss of denim fame"
+      },
+      {
+        "num": 11,
+        "clue": "Settled the score for"
+      },
+      {
+        "num": 12,
+        "clue": "Dare to go"
+      },
+      {
+        "num": 13,
+        "clue": "Uninvited picnic guest"
+      },
+      {
+        "num": 21,
+        "clue": "Regard"
+      },
+      {
+        "num": 22,
+        "clue": "\"Such is life\""
+      },
+      {
+        "num": 23,
+        "clue": "Short flight"
+      },
+      {
+        "num": 24,
+        "clue": "Wonder"
+      },
+      {
+        "num": 27,
+        "clue": "Word before \"and\" in improv"
+      },
+      {
+        "num": 30,
+        "clue": "Karaoke necessity"
+      },
+      {
+        "num": 31,
+        "clue": "Joint below the calf"
+      },
+      {
+        "num": 33,
+        "clue": "Weeding tool"
+      },
+      {
+        "num": 35,
+        "clue": "Good to go"
+      },
+      {
+        "num": 36,
+        "clue": "Tolkien creature obsessed with his \"precious\""
+      },
+      {
+        "num": 37,
+        "clue": "Tampa ___"
+      },
+      {
+        "num": 38,
+        "clue": "Tint"
+      },
+      {
+        "num": 39,
+        "clue": "Corporate bean counter, for short"
+      },
+      {
+        "num": 40,
+        "clue": "Sources of cryptic advice"
+      },
+      {
+        "num": 41,
+        "clue": "Building for troops"
+      },
+      {
+        "num": 43,
+        "clue": "Eat up"
+      },
+      {
+        "num": 44,
+        "clue": "Not divisible by two"
+      },
+      {
+        "num": 45,
+        "clue": "Earl Grey, e.g."
+      },
+      {
+        "num": 47,
+        "clue": "Win back"
+      },
+      {
+        "num": 48,
+        "clue": "Move a king two squares, say"
+      },
+      {
+        "num": 51,
+        "clue": "Leans"
+      },
+      {
+        "num": 53,
+        "clue": "Neon and argon"
+      },
+      {
+        "num": 55,
+        "clue": "Signs"
+      },
+      {
+        "num": 56,
+        "clue": "Square footage"
+      },
+      {
+        "num": 57,
+        "clue": "Minus"
+      },
+      {
+        "num": 58,
+        "clue": "Tax pro, briefly"
+      },
+      {
+        "num": 61,
+        "clue": "G-man"
+      },
+      {
+        "num": 62,
+        "clue": "Small ___"
+      }
+    ]
+  },
+  "theme": "Science terms used in everyday speech",
+  "publishedAt": "2027-01-01T20:08:53.273Z"
+}

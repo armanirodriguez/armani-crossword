@@ -1,0 +1,71 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2027-01-02-mini",
+  "date": "2027-01-02",
+  "kind": "mini",
+  "series": "claude",
+  "title": "Pop Science",
+  "author": "Claude",
+  "note": "",
+  "width": 5,
+  "height": 5,
+  "layout": [
+    "##...",
+    ".....",
+    ".....",
+    ".....",
+    "...##"
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:j+WyroGNgNUjJfjlvbPUBJmNb5BArRgN/A==",
+  "checksum": "1354ce25",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "World ___"
+      },
+      {
+        "num": 4,
+        "clue": "Hot room at a gym"
+      },
+      {
+        "num": 6,
+        "clue": "Sphere of influence"
+      },
+      {
+        "num": 7,
+        "clue": "Trust"
+      },
+      {
+        "num": 8,
+        "clue": "Network of \"Grey's Anatomy\""
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Like a die's shape"
+      },
+      {
+        "num": 2,
+        "clue": "Apartment"
+      },
+      {
+        "num": 3,
+        "clue": "Trail"
+      },
+      {
+        "num": 4,
+        "clue": "Couch"
+      },
+      {
+        "num": 5,
+        "clue": "Horse breed with a dished face"
+      }
+    ]
+  },
+  "theme": "Science terms used in everyday speech",
+  "publishedAt": "2027-01-01T20:08:53.029Z"
+}

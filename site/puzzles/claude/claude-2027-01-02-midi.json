@@ -1,0 +1,163 @@
+{
+  "format": "crossword/1",
+  "id": "claude-2027-01-02-midi",
+  "date": "2027-01-02",
+  "kind": "midi",
+  "series": "claude",
+  "title": "Lab Notes",
+  "author": "Claude",
+  "note": "",
+  "width": 9,
+  "height": 9,
+  "layout": [
+    "....#....",
+    "....#....",
+    ".........",
+    ".....#...",
+    "###...###",
+    "...#.....",
+    ".........",
+    "....#....",
+    "....#...."
+  ],
+  "circles": [],
+  "shaded": [],
+  "solution": "x1:O0yLCY9FO+0St6P0JPLItpjaOdwm9R3JVlN7A+nmCcxf/YRWE9C2R5Cx4cpy7o/JzCbCy0SOGniA0Mm65Wd+Mv9vDs2uPkEcPipWwRvgCeTv",
+  "checksum": "05f0744d",
+  "clues": {
+    "across": [
+      {
+        "num": 1,
+        "clue": "Its insides are often eaten first"
+      },
+      {
+        "num": 5,
+        "clue": "Baroque master who fathered 20 children"
+      },
+      {
+        "num": 9,
+        "clue": "Star ___"
+      },
+      {
+        "num": 10,
+        "clue": "Vibe"
+      },
+      {
+        "num": 11,
+        "clue": "Heart of the action, in seismic terms"
+      },
+      {
+        "num": 13,
+        "clue": "Bargain"
+      },
+      {
+        "num": 14,
+        "clue": "Peculiar"
+      },
+      {
+        "num": 15,
+        "clue": "Whistle blower?"
+      },
+      {
+        "num": 17,
+        "clue": "Foot the bill"
+      },
+      {
+        "num": 20,
+        "clue": "Sherpa, e.g."
+      },
+      {
+        "num": 24,
+        "clue": "Web of interdependent players, as in the startup world"
+      },
+      {
+        "num": 26,
+        "clue": "Like some steaks"
+      },
+      {
+        "num": 27,
+        "clue": "Jacob's twin"
+      },
+      {
+        "num": 28,
+        "clue": "Letter after Lima in the NATO alphabet"
+      },
+      {
+        "num": 29,
+        "clue": "Without, in Paris"
+      }
+    ],
+    "down": [
+      {
+        "num": 1,
+        "clue": "Is in the red"
+      },
+      {
+        "num": 2,
+        "clue": "Spellbound"
+      },
+      {
+        "num": 3,
+        "clue": "Great Lake near Buffalo"
+      },
+      {
+        "num": 4,
+        "clue": "Statuette holding a sword"
+      },
+      {
+        "num": 5,
+        "clue": "Prohibit"
+      },
+      {
+        "num": 6,
+        "clue": "Set it and forget it setting"
+      },
+      {
+        "num": 7,
+        "clue": "Street ___"
+      },
+      {
+        "num": 8,
+        "clue": "Tough"
+      },
+      {
+        "num": 12,
+        "clue": "Mournful poem"
+      },
+      {
+        "num": 16,
+        "clue": "Melds"
+      },
+      {
+        "num": 17,
+        "clue": "Salon curl job"
+      },
+      {
+        "num": 18,
+        "clue": "Purple berry in smoothie bowls"
+      },
+      {
+        "num": 19,
+        "clue": "Duke of ___"
+      },
+      {
+        "num": 21,
+        "clue": "\"___ deal!\""
+      },
+      {
+        "num": 22,
+        "clue": "College head"
+      },
+      {
+        "num": 23,
+        "clue": "Flightless birds"
+      },
+      {
+        "num": 25,
+        "clue": "Get it"
+      }
+    ]
+  },
+  "theme": "Science terms used in everyday speech",
+  "publishedAt": "2027-01-01T20:08:53.153Z"
+}
